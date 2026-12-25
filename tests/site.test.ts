@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import data from "../data/data.json";
 import placeholders from "../design/placeholders.json";
 import type { SiteData, SiteLibrary } from "../src/catalog/types.ts";
-import { normalizeBasePath } from "../src/site/base-path.ts";
+import { normalizeBasePath, siteAddress } from "../src/site/base-path.ts";
 import { toCards, toChips } from "../src/site/model/cards.ts";
 import { formatMonth, formatStars, platformBadge } from "../src/site/model/format.ts";
 import { type Filters, selectCards } from "../src/site/model/select.ts";
@@ -173,5 +173,16 @@ describe("design/placeholders.json", () => {
   it("has a drawing for every art name it uses", () => {
     const names = Object.values(placeholders.categories).map(({ art }) => art);
     expect(names.filter((name) => !(name in placeholders.art))).toEqual([]);
+  });
+});
+
+describe("siteAddress", () => {
+  it.each([
+    ["https://owner.github.io", "/repository", "https://owner.github.io/repository/"],
+    ["https://example.com", "", "https://example.com/"],
+    ["", undefined, "http://localhost:3000/"],
+    [undefined, "repository/", "http://localhost:3000/repository/"],
+  ])("joins %j and %j", (origin, basePath, address) => {
+    expect(siteAddress(origin, basePath)).toBe(address);
   });
 });

@@ -34,8 +34,8 @@ export function Catalog({ cards, chips, children }: Props) {
     [cards, query, category, sort],
   );
   const filtered = category !== null || query.trim() !== "";
-  const shown = filtered || showAll ? found : found.slice(0, FIRST_PAGE);
-  const hidden = found.length - shown.length;
+  const shown = filtered || showAll ? found.length : Math.min(found.length, FIRST_PAGE);
+  const hidden = found.length - shown;
 
   function clear() {
     setQuery("");
@@ -67,14 +67,15 @@ export function Catalog({ cards, chips, children }: Props) {
         <CategoryFilter chips={chips} selected={category} onSelect={setCategory} />
         <div className="bar">
           <p className="count" aria-live="polite">
-            <b>{shown.length}</b> of {cards.length} libraries
+            <b>{shown}</b> of {cards.length} libraries
           </p>
           <SortControl value={sort} onChange={setSort} />
         </div>
-        {shown.length > 0 ? (
+        {found.length > 0 ? (
           <div className="grid">
-            {shown.map((card) => (
-              <LibraryCard key={card.id} card={card} />
+            {/* The cards behind "Show more" are in the page too: crawlers don't press buttons. */}
+            {found.map((card, index) => (
+              <LibraryCard key={card.id} card={card} later={index >= shown} />
             ))}
           </div>
         ) : (

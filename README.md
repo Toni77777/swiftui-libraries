@@ -170,6 +170,18 @@ until README.md is fixed.
 | `unparsed-line` | no | a list line that is not `- [Name](url) - Description` |
 | `unchecked-link` | yes | the server gave no clear answer, run the check again |
 
+## Search engines and AI assistants
+
+- Every library is in the HTML of the page, also those behind "Show N more". Crawlers don't
+  press buttons, and most crawlers of AI assistants don't run scripts.
+- The page has a canonical link, and `sitemap.xml` is next to it. Both use `SITE_ORIGIN`.
+  Submit the sitemap in Google Search Console and Bing Webmaster Tools.
+- There is no `robots.txt`: crawlers read it only at the root of a domain, so on github.io it
+  would do nothing here. Without it everything may be crawled.
+- There is no `llms.txt`: Google
+  [ignores it](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide), and
+  [almost no AI crawler reads it](https://ahrefs.com/blog/llmstxt-study/).
+
 ## License
 
 [MIT](LICENSE)
