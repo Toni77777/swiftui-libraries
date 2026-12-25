@@ -69,6 +69,17 @@ change in the code.
 
 Publishing needs **Settings → Pages → Source: GitHub Actions**.
 
+### Social preview
+
+Chats and social networks show `app/opengraph-image.png` next to a link to the site. Its text
+for screen readers is in `app/opengraph-image.alt.txt`. The picture is a screenshot of
+`design/social-preview.html`. After a change there, take it again:
+
+```sh
+npx playwright screenshot --viewport-size=1200,630 --color-scheme=light \
+  design/social-preview.html app/opengraph-image.png
+```
+
 ## data/libraries.json
 
 ```json
