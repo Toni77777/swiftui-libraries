@@ -62,8 +62,11 @@ A real preview goes in the same field, centred, whole (`object-fit: contain`), u
   platforms in Package.swift has no badges.
 - "Copy SPM URL" reads "URL copied" for two seconds.
 - "Add" becomes "Added" with a solid fill, pressing again removes the library.
-- Empty result: "Nothing matches these filters", "Try another category or clear the search." and a
-  "Clear filters" button, in place of the grid.
+- Empty result: "Nothing matches these filters", "Try another category or clear the search. Know a library that
+  fits? Suggest it." and a "Clear filters" button, in place of the grid.
+- "Suggest a library" opens the form on GitHub. It is a quiet button in the header, the solid button in the footer
+  instead of "Add a library on GitHub" from the mockup, and stands next to "Clear filters" in the empty result.
+  Below 980 px the header has no room for it.
 - Empty builder: one comment line in the code, "Press Add on a library to put it here".
 - Cmd+K puts the focus in the search field.
 - Below 640 px the shortcut hint is hidden and the section links take a row of their own. Code and the table scroll sideways.

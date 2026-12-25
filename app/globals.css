@@ -247,6 +247,10 @@ button {
   font-size: 21px;
   white-space: nowrap;
 }
+/* The two buttons stand closer to each other than to the links. */
+.top .btn + .btn {
+  margin-left: -20px;
+}
 .top nav {
   display: flex;
   gap: 4px 28px;
@@ -424,6 +428,11 @@ a.chip {
   padding: 72px 0;
   display: grid;
   justify-items: start;
+  gap: 12px;
+}
+.empty .acts {
+  display: flex;
+  flex-wrap: wrap;
   gap: 12px;
 }
 
@@ -658,6 +667,12 @@ footer .in {
   }
   .hero {
     gap: 32px;
+  }
+}
+@container (max-width: 980px) {
+  /* No room for it here, the footer has the same button. */
+  .top .suggest {
+    display: none;
   }
 }
 @container (max-width: 860px) {
