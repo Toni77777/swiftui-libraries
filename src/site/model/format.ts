@@ -15,11 +15,15 @@ const SWIFTUI_SINCE: Record<string, string> = {
   "Mac Catalyst": "13",
 };
 
+/** Negative when `a` is older: "9" < "10.15" < "11". */
+export function compareVersions(a: string, b: string): number {
+  return a.localeCompare(b, "en", { numeric: true });
+}
+
 /** Some packages list a version older than SwiftUI, the first one with SwiftUI then replaces it. */
 function raiseToSwiftUI(name: string, minVersion: string): { version: string; raised: boolean } {
   const first = SWIFTUI_SINCE[name];
-  const raised =
-    first !== undefined && minVersion.localeCompare(first, "en", { numeric: true }) < 0;
+  const raised = first !== undefined && compareVersions(minVersion, first) < 0;
   return { version: raised ? first : minVersion, raised };
 }
 
@@ -33,10 +37,16 @@ export function platformBadge({ name, minVersion }: Platform): { label: string; 
   };
 }
 
+/** The minimum iOS such as "15", or null when Package.swift does not say. */
+export function iosVersion(platforms: Platform[]): string | null {
+  const minVersion = platforms.find(({ name }) => name === "iOS")?.minVersion ?? null;
+  return minVersion === null ? null : raiseToSwiftUI("iOS", minVersion).version;
+}
+
 /** "15+", or null when Package.swift does not say. */
 export function minimumIos(platforms: Platform[]): string | null {
-  const minVersion = platforms.find(({ name }) => name === "iOS")?.minVersion ?? null;
-  return minVersion === null ? null : `${raiseToSwiftUI("iOS", minVersion).version}+`;
+  const version = iosVersion(platforms);
+  return version === null ? null : `${version}+`;
 }
 
 const MONTH = new Intl.DateTimeFormat("en-US", { month: "short", year: "numeric", timeZone: "UTC" });

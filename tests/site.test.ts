@@ -7,7 +7,7 @@ import { activityOf } from "../src/site/model/activity.ts";
 import { toCards } from "../src/site/model/cards.ts";
 import { categoryCards, highlights, pagedChips, toChips } from "../src/site/model/categories.ts";
 import { formatDay, formatMonth, formatStars, minimumIos, platformBadge } from "../src/site/model/format.ts";
-import { type Filters, selectCards } from "../src/site/model/select.ts";
+import { type Filters, NO_FILTERS, isFiltered, selectCards, toFilterOptions } from "../src/site/model/select.ts";
 import { isStatic } from "../src/site/still.ts";
 
 const library = (
@@ -40,7 +40,7 @@ const site: SiteData = {
 };
 
 const select = (filters: Partial<Filters>) =>
-  selectCards(toCards(site), { query: "", category: null, sort: "stars", ...filters }).map(
+  selectCards(toCards(site), { ...NO_FILTERS, ...filters }).map(
     (card) => card.name,
   );
 
@@ -65,6 +65,71 @@ describe("selectCards", () => {
     expect(select({ sort: "stars" })).toEqual(["Lines", "Drawer", "bars", "Atlas"]);
     expect(select({ sort: "updated" })).toEqual(["bars", "Lines", "Atlas", "Drawer"]);
     expect(select({ sort: "name" })).toEqual(["Atlas", "bars", "Drawer", "Lines"]);
+  });
+});
+
+describe("filters by state, platform and minimum iOS", () => {
+  const on = (name: string, platforms: SiteLibrary["platforms"]): SiteLibrary => ({
+    ...library(name, "", null),
+    platforms,
+  });
+  const cards = toCards({
+    ...site,
+    categories: [
+      ...site.categories,
+      {
+        name: "Text",
+        slug: "text",
+        libraries: [
+          on("Old", [{ name: "iOS", minVersion: "9" }, { name: "macOS", minVersion: "10.15" }]),
+          on("Middle", [{ name: "iOS", minVersion: "15.4" }, { name: "tvOS", minVersion: "15" }]),
+          on("New", [{ name: "iOS", minVersion: "26" }, { name: "macOS", minVersion: "26" }]),
+          on("Mac", [{ name: "macOS", minVersion: "14" }]),
+          on("AnyVersion", [{ name: "iOS", minVersion: null }]),
+          on("Empty", []),
+        ],
+      },
+    ],
+  });
+  const names = (filters: Partial<Filters>) =>
+    selectCards(cards, { ...NO_FILTERS, sort: "name", ...filters }).map(({ name }) => name);
+
+  it("keeps one state and leaves out libraries whose state is not known", () => {
+    expect(names({ activity: "Active" })).toEqual(["bars"]);
+    expect(names({ activity: "Quiet" })).toEqual([]);
+    expect(names({ activity: "Unmaintained" })).toEqual(["Lines"]);
+  });
+
+  it("keeps libraries that list the platform", () => {
+    expect(names({ platform: "macOS" })).toEqual(["Mac", "New", "Old"]);
+    expect(names({ platform: "tvOS" })).toEqual(["Middle"]);
+  });
+
+  it("keeps libraries whose minimum iOS is the chosen version or lower", () => {
+    expect(names({ ios: "13" })).toEqual(["Old"]);
+    expect(names({ ios: "15" })).toEqual(["Old"]);
+    expect(names({ ios: "15.4" })).toEqual(["Middle", "Old"]);
+    expect(names({ ios: "26" })).toEqual(["Middle", "New", "Old"]);
+  });
+
+  it("combines the filters", () => {
+    expect(names({ platform: "macOS", ios: "18" })).toEqual(["Old"]);
+    expect(names({ category: "chart", activity: "Active", query: "bar" })).toEqual(["bars"]);
+    expect(names({ activity: "Active", platform: "macOS" })).toEqual([]);
+  });
+
+  it("offers only values from the data, versions in the order of numbers", () => {
+    expect(toFilterOptions(cards)).toEqual({
+      platforms: ["iOS", "macOS", "tvOS"],
+      iosVersions: ["13", "15.4", "26"],
+    });
+  });
+
+  it("knows when a filter is on", () => {
+    expect(isFiltered({ ...NO_FILTERS, query: "  ", sort: "name" })).toBe(false);
+    for (const one of [{ query: "a" }, { category: "map" }, { activity: "Quiet" }, { platform: "iOS" }, { ios: "15" }] as const) {
+      expect(isFiltered({ ...NO_FILTERS, ...one })).toBe(true);
+    }
   });
 });
 

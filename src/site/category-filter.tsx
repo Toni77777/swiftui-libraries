@@ -1,4 +1,5 @@
-import { type ReactNode, useState } from "react";
+import { useState } from "react";
+import { Chip } from "./chip.tsx";
 import type { CategoryChip } from "./model/categories.ts";
 
 /** The other categories are behind "+N more". */
@@ -44,13 +45,5 @@ export function CategoryFilter({ chips, selected, onSelect }: Props) {
         </button>
       )}
     </div>
-  );
-}
-
-function Chip({ on, onClick, children }: { on: boolean; onClick: () => void; children: ReactNode }) {
-  return (
-    <button type="button" className={on ? "chip on" : "chip"} aria-pressed={on} onClick={onClick}>
-      {children}
-    </button>
   );
 }

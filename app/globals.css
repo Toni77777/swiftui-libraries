@@ -141,11 +141,13 @@ a {
   text-underline-offset: 3px;
 }
 button,
-input {
+input,
+select {
   font: inherit;
   color: inherit;
 }
-button {
+button,
+select {
   cursor: pointer;
 }
 :focus-visible {
@@ -391,6 +393,32 @@ a.chip {
   text-decoration: underline;
   text-underline-offset: 4px;
 }
+.chips.narrow {
+  gap: 8px 16px;
+  margin-top: 16px;
+}
+.chip.dot {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.chip.pick {
+  appearance: none;
+  padding-right: 38px;
+  /* The arrow: two halves of a triangle. */
+  background-image:
+    linear-gradient(to top right, transparent 50%, currentColor 50%),
+    linear-gradient(to top left, transparent 50%, currentColor 50%);
+  background-position:
+    right 21px center,
+    right 16px center;
+  background-size: 5px 6px;
+  background-repeat: no-repeat;
+}
+.pick option {
+  background: var(--bg);
+  color: var(--ink);
+}
 .bar {
   display: flex;
   flex-wrap: wrap;
@@ -592,17 +620,20 @@ a.chip {
   font-weight: 600;
   white-space: nowrap;
 }
-.state::before {
+.state::before,
+.chip.dot::before {
   content: "";
   width: 8px;
   height: 8px;
   border-radius: 50%;
   background: var(--active);
 }
-.state.quiet::before {
+.state.quiet::before,
+.chip.quiet::before {
   background: var(--quiet);
 }
-.state.unmaintained::before {
+.state.unmaintained::before,
+.chip.unmaintained::before {
   background: var(--old);
 }
 .act {
