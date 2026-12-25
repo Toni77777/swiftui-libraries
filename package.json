@@ -1,0 +1,34 @@
+{
+  "name": "swiftui-libraries",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "parse": "node scripts/parse-readme.ts",
+    "update-data": "node scripts/update-data.ts",
+    "test": "vitest run",
+    "test:ui": "playwright test",
+    "lint": "oxlint",
+    "typecheck": "next typegen && tsc --noEmit",
+    "dev": "next dev",
+    "build": "next build"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "oxlint": "^1.99.0",
+    "oxlint-tsgolint": "^7.1.2000",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

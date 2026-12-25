@@ -1,0 +1,58 @@
+[
+  {
+    "kind": "not-repository-root",
+    "line": 80,
+    "category": "Animation",
+    "name": "SwiftUIPathAnimations",
+    "url": "https://github.com/adellibovi/SwiftUI-PathAnimations/blob/master/Package.swift",
+    "detail": "Link points inside the repository, expected https://github.com/adellibovi/SwiftUI-PathAnimations"
+  },
+  {
+    "kind": "broken-link",
+    "line": 140,
+    "category": "Chart",
+    "name": "stock-charts",
+    "url": "https://github.com/denniscm190/stock-charts",
+    "detail": "Repository is missing or private (HTTP 401)"
+  },
+  {
+    "kind": "broken-link",
+    "line": 274,
+    "category": "Navigation",
+    "name": "Helm",
+    "url": "https://github.com/valentinradu/Helm",
+    "detail": "Repository is missing or private (HTTP 401)"
+  },
+  {
+    "kind": "name-mismatch",
+    "line": 308,
+    "category": "Preview",
+    "name": "ZeplinPreviewSwiftUI",
+    "url": "https://github.com/eDeniska/figma-preview-swiftui",
+    "detail": "Name does not match repository eDeniska/figma-preview-swiftui"
+  },
+  {
+    "kind": "duplicate-url",
+    "line": 308,
+    "category": "Preview",
+    "name": "ZeplinPreviewSwiftUI",
+    "url": "https://github.com/eDeniska/figma-preview-swiftui",
+    "detail": "Same link as FigmaPreviewSwiftUI on line 307"
+  },
+  {
+    "kind": "name-mismatch",
+    "line": 314,
+    "category": "QRCode",
+    "name": "CodeScanner",
+    "url": "https://github.com/eDeniska/zeplin-preview-swiftui",
+    "detail": "Name does not match repository eDeniska/zeplin-preview-swiftui"
+  },
+  {
+    "kind": "broken-link",
+    "line": 353,
+    "category": "Sheet",
+    "name": "ActionOver",
+    "url": "https://github.com/AndreaMiotto/ActionOver",
+    "detail": "Repository is missing or private (HTTP 401)"
+  }
+]

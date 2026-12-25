@@ -1,0 +1,177 @@
+import { describe, expect, it } from "vitest";
+import data from "../data/data.json";
+import placeholders from "../design/placeholders.json";
+import type { SiteData, SiteLibrary } from "../src/catalog/types.ts";
+import { normalizeBasePath } from "../src/site/base-path.ts";
+import { toCards, toChips } from "../src/site/model/cards.ts";
+import { formatMonth, formatStars, platformBadge } from "../src/site/model/format.ts";
+import { type Filters, selectCards } from "../src/site/model/select.ts";
+import { isStatic } from "../src/site/still.ts";
+
+const library = (
+  name: string,
+  description: string,
+  stats: [stars: number, lastCommitAt: string | null] | null,
+): SiteLibrary => ({
+  name,
+  url: `https://github.com/a/${name}`,
+  description,
+  github: stats && { stars: stats[0], lastCommitAt: stats[1], license: "MIT" },
+  platforms: null,
+  preview: null,
+});
+
+const site: SiteData = {
+  updatedAt: "2026-12-25T03:17:42.000Z",
+  categories: [
+    { name: "Map", slug: "map", libraries: [library("Atlas", "Offline tiles", null)] },
+    {
+      name: "Chart",
+      slug: "chart",
+      libraries: [
+        library("bars", "Bar charts with animation", [10, "2026-05-01T00:00:00Z"]),
+        library("Lines", "Line charts", [900, "2024-01-01T00:00:00Z"]),
+      ],
+    },
+    { name: "Menu", slug: "menu", libraries: [library("Drawer", "Side menu", [50, null])] },
+  ],
+};
+
+const select = (filters: Partial<Filters>) =>
+  selectCards(toCards(site), { query: "", category: null, sort: "stars", ...filters }).map(
+    (card) => card.name,
+  );
+
+describe("selectCards", () => {
+  it("searches in the name, category and description", () => {
+    expect(select({ query: "ATLAS" })).toEqual(["Atlas"]);
+    expect(select({ query: "menu" })).toEqual(["Drawer"]);
+    expect(select({ query: "tiles" })).toEqual(["Atlas"]);
+  });
+
+  it("needs every word of the query, in any order", () => {
+    expect(select({ query: "  animation chart " })).toEqual(["bars"]);
+    expect(select({ query: "animation tiles" })).toEqual([]);
+  });
+
+  it("combines the search with a category", () => {
+    expect(select({ category: "chart" })).toEqual(["Lines", "bars"]);
+    expect(select({ category: "chart", query: "tiles" })).toEqual([]);
+  });
+
+  it("sorts by stars, last commit and name, with missing values last", () => {
+    expect(select({ sort: "stars" })).toEqual(["Lines", "Drawer", "bars", "Atlas"]);
+    expect(select({ sort: "updated" })).toEqual(["bars", "Lines", "Atlas", "Drawer"]);
+    expect(select({ sort: "name" })).toEqual(["Atlas", "bars", "Drawer", "Lines"]);
+  });
+});
+
+describe("toCards", () => {
+  it("takes the category from the list and leaves unknown values empty", () => {
+    expect(toCards(site)[0]).toEqual({
+      id: "map Atlas https://github.com/a/Atlas",
+      name: "Atlas",
+      url: "https://github.com/a/Atlas",
+      description: "Offline tiles",
+      category: "Map",
+      categorySlug: "map",
+      stars: null,
+      lastCommitAt: null,
+      platforms: [],
+      preview: null,
+    });
+  });
+});
+
+describe("isStatic", () => {
+  it.each([
+    ["demo.png", true],
+    ["demo.JPG?raw=true", true],
+    ["demo.avif#1", true],
+    ["demo.gif", false],
+    ["demo.webp", false],
+    // The format is not known.
+    ["user-attachments/assets/1234", false],
+    ["png/demo", false],
+  ])("%s -> %s", (file, result) => {
+    expect(isStatic(`https://example.com/${file}`)).toBe(result);
+  });
+});
+
+describe("toChips", () => {
+  it("puts the largest categories first and keeps the order of equal ones", () => {
+    expect(toChips(site)).toEqual([
+      { name: "Chart", slug: "chart", count: 2 },
+      { name: "Map", slug: "map", count: 1 },
+      { name: "Menu", slug: "menu", count: 1 },
+    ]);
+  });
+});
+
+describe("formatting", () => {
+  it.each([
+    [0, "0"],
+    [999, "999"],
+    [1000, "1k"],
+    [8214, "8.2k"],
+    [12040, "12k"],
+  ])("shows %i stars as %s", (stars, text) => {
+    expect(formatStars(stars)).toBe(text);
+  });
+
+  it("shows the month in UTC", () => {
+    expect(formatMonth("2026-08-31T23:30:00Z")).toBe("Aug 2026");
+  });
+});
+
+describe("platformBadge", () => {
+  it("shows the minimum version only on iOS and keeps every version in the hint", () => {
+    expect(platformBadge({ name: "iOS", minVersion: "15" })).toEqual({
+      label: "iOS 15+",
+      hint: "iOS 15 or later, from Package.swift",
+    });
+    expect(platformBadge({ name: "macOS", minVersion: "10.15" })).toEqual({
+      label: "macOS",
+      hint: "macOS 10.15 or later, from Package.swift",
+    });
+    expect(platformBadge({ name: "iOS", minVersion: null }).label).toBe("iOS");
+  });
+
+  it("raises a version older than SwiftUI to the first one that has it", () => {
+    expect(platformBadge({ name: "iOS", minVersion: "8" })).toEqual({
+      label: "iOS 13+",
+      hint: "iOS 13 or later, the first with SwiftUI",
+    });
+    const hint = (name: string, minVersion: string) => platformBadge({ name, minVersion }).hint;
+    expect(hint("macOS", "10.13")).toBe("macOS 10.15 or later, the first with SwiftUI");
+    expect(hint("macOS", "11")).toBe("macOS 11 or later, from Package.swift");
+    expect(hint("watchOS", "6.2")).toBe("watchOS 6.2 or later, from Package.swift");
+    expect(hint("visionOS", "1")).toBe("visionOS 1 or later, from Package.swift");
+  });
+});
+
+describe("normalizeBasePath", () => {
+  it.each([
+    [undefined, ""],
+    ["", ""],
+    ["/", ""],
+    ["repo", "/repo"],
+    ["/repo/", "/repo"],
+  ])("%s -> %s", (value, path) => {
+    expect(normalizeBasePath(value)).toBe(path);
+  });
+});
+
+describe("data/data.json", () => {
+  it("gives every card its own id", () => {
+    const ids = toCards(data).map((card) => card.id);
+    expect(new Set(ids).size).toBe(ids.length);
+  });
+});
+
+describe("design/placeholders.json", () => {
+  it("has a drawing for every art name it uses", () => {
+    const names = Object.values(placeholders.categories).map(({ art }) => art);
+    expect(names.filter((name) => !(name in placeholders.art))).toEqual([]);
+  });
+});

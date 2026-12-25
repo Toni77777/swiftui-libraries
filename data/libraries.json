@@ -1,0 +1,1303 @@
+{
+  "categories": [
+    {
+      "name": "Alert",
+      "slug": "alert",
+      "libraries": [
+        {
+          "name": "AlertToast",
+          "url": "https://github.com/elai950/AlertToast",
+          "description": "Create Apple-like alerts & toasts using SwiftUI"
+        },
+        {
+          "name": "AlertX",
+          "url": "https://github.com/neel-makhecha/AlertX",
+          "description": "A library for SwiftUI to create custom alerts with different appearances and animations."
+        },
+        {
+          "name": "SPAlert",
+          "url": "https://github.com/ivanvorobei/SPAlert",
+          "description": "Native alert from Apple Music & Feedback. Contains Done, Heart & Message and other presets. Support SwiftUI."
+        }
+      ]
+    },
+    {
+      "name": "Animation",
+      "slug": "animation",
+      "libraries": [
+        {
+          "name": "swiftui-animations",
+          "url": "https://github.com/amosgyamfi/swiftui-animation-library",
+          "description": "SwiftUI Animation Library. Useful SwiftUI animations including Loading/progress, Looping, On-off, Enter, Exit, Fade, Spin and Background animations that you can directly implement in your next iOS application or project. The library also contains huge examples of spring animations such as Inertial Bounce, Shake, Twirl, Jelly, Jiggle, Rubber Band…"
+        },
+        {
+          "name": "SwiftUI-Animation",
+          "url": "https://github.com/Arvindcs/SwiftUI-Animation",
+          "description": "SwiftUI Animation"
+        },
+        {
+          "name": "Liquid",
+          "url": "https://github.com/maustinstar/liquid",
+          "description": "Create a playful backsplash in SwiftUI"
+        },
+        {
+          "name": "shiny",
+          "url": "https://github.com/maustinstar/shiny",
+          "description": "Shiny uses your gyroscope to simulate lighting and motion effects on colors. Works on almost every SwiftUI View"
+        },
+        {
+          "name": "NavigationTransitions",
+          "url": "https://github.com/davdroman/swiftui-navigation-transitions",
+          "description": "Pure SwiftUI Navigation animated transitions"
+        },
+        {
+          "name": "ShipSwift",
+          "url": "https://github.com/signerlabs/ShipSwift",
+          "description": "SwiftUI animations, Metal shader backgrounds, charts and UI components from shipped apps. iOS 18+."
+        },
+        {
+          "name": "ExodeUI",
+          "url": "https://github.com/exodeUI/exode-swift",
+          "description": "SwiftUI runtime for the ExodeUI physics-driven animation engine, interactive mascots, and state-driven animated icons"
+        },
+        {
+          "name": "LiquidPhotos",
+          "url": "https://github.com/haplollc/LiquidPhotos",
+          "description": "Photos that flow into each other for SwiftUI: every pixel travels to its place in the next photo, same-scene photos align into a camera glide, one Metal pass at up to 120 Hz."
+        },
+        {
+          "name": "SiriGlass",
+          "url": "https://github.com/haplollc/SiriGlass",
+          "description": "Liquid Glass that pours out of the Dynamic Island and lights up with your voice, in one modifier."
+        },
+        {
+          "name": "KoiPond",
+          "url": "https://github.com/haplollc/KoiPond",
+          "description": "A living koi pond for SwiftUI: koi glide over any view, lily pads drift on top, and a Metal shader ripples and refracts it all. Tap to feed, drag to stir."
+        }
+      ]
+    },
+    {
+      "name": "Audio",
+      "slug": "audio",
+      "libraries": [
+        {
+          "name": "Subsonic",
+          "url": "https://github.com/twostraws/Subsonic",
+          "description": "A small library that makes it easier to play audio with SwiftUI"
+        }
+      ]
+    },
+    {
+      "name": "Bezier Path",
+      "slug": "bezier-path",
+      "libraries": [
+        {
+          "name": "SwiftUI-bez",
+          "url": "https://github.com/kieranb662/SwiftUI-bez",
+          "description": "Utilities for working with bezier curves in SwiftUI"
+        }
+      ]
+    },
+    {
+      "name": "Blur",
+      "slug": "blur",
+      "libraries": [
+        {
+          "name": "Colorful",
+          "url": "https://github.com/Co2333/Colorful",
+          "description": "A SwiftUI implementation of AppleCard's animated colorful blur background"
+        },
+        {
+          "name": "SwiftUIVisualEffects",
+          "url": "https://github.com/lucasbrown/swiftui-visual-effects",
+          "description": "View modifiers that wrap UIVisualEffectView, with environment integration."
+        }
+      ]
+    },
+    {
+      "name": "Button",
+      "slug": "button",
+      "libraries": [
+        {
+          "name": "buttoncraft",
+          "url": "https://github.com/atrinh0/buttoncraft",
+          "description": "Craft that perfect SwiftUI button effect"
+        },
+        {
+          "name": "CUIExpandableButton",
+          "url": "https://github.com/robhasacamera/CUIExpandableButton",
+          "description": "A SwiftUI button that expands to show more content"
+        },
+        {
+          "name": "FloatingButton",
+          "url": "https://github.com/exyte/FloatingButton",
+          "description": "Easily customizable floating button menu created with SwiftUI"
+        },
+        {
+          "name": "LoadingButton",
+          "url": "https://github.com/changemin/LoadingButton",
+          "description": "Loading Animation Button for SwiftUI"
+        }
+      ]
+    },
+    {
+      "name": "Calendar",
+      "slug": "calendar",
+      "libraries": [
+        {
+          "name": "SwiftUICalendar",
+          "url": "https://github.com/GGJJack/SwiftUICalendar",
+          "description": "SwiftUI base simple Calendar"
+        },
+        {
+          "name": "RKCalendar",
+          "url": "https://github.com/RaffiKian/RKCalendar",
+          "description": "SwiftUI Simple Calendar / Date Picker for iOS"
+        },
+        {
+          "name": "ElegantCalendar",
+          "url": "https://github.com/ThasianX/ElegantCalendar",
+          "description": "The elegant full screen calendar missed in SwiftUI."
+        },
+        {
+          "name": "DateGrid",
+          "url": "https://github.com/yodagamaheshan/DateGrid",
+          "description": "A customizable swiftui calendar"
+        },
+        {
+          "name": "ECWeekView",
+          "url": "https://github.com/EvanCooper9/swift-week-view",
+          "description": "An iOS calendar library for displaying calendar events in a week view"
+        }
+      ]
+    },
+    {
+      "name": "Camera",
+      "slug": "camera",
+      "libraries": [
+        {
+          "name": "Camera-SwiftUI",
+          "url": "https://github.com/rorodriguez116/Camera-SwiftUI",
+          "description": "A lightweight camera library for quick integration with SwiftUI - iOS/iPadOS only"
+        },
+        {
+          "name": "CameraView",
+          "url": "https://github.com/brettfazio/CameraView",
+          "description": "SwiftUI View for live camera output"
+        },
+        {
+          "name": "SwiftUICam",
+          "url": "https://github.com/pierreveron/SwiftUICam",
+          "description": "A Snapchat Style Camera View to use with a SwiftUI interface"
+        },
+        {
+          "name": "MijickCamera",
+          "url": "https://github.com/Mijick/Camera",
+          "description": "Camera made simple. Fully customizable camera library that significantly reduces implementation time and effort. Written with and for SwiftUI."
+        }
+      ]
+    },
+    {
+      "name": "Card",
+      "slug": "card",
+      "libraries": [
+        {
+          "name": "DeckKit",
+          "url": "https://github.com/danielsaidi/DeckKit",
+          "description": "DeckKit is a tiny library that helps you create card-based apps in SwiftUI."
+        },
+        {
+          "name": "SlideOverCard",
+          "url": "https://github.com/joogps/SlideOverCard",
+          "description": "A SwiftUI card view, made great for setup interactions."
+        },
+        {
+          "name": "SwiftUI-CardStackView",
+          "url": "https://github.com/dadalar/SwiftUI-CardStackView",
+          "description": "A easy-to-use SwiftUI view for Tinder like cards on iOS, macOS & watchOS"
+        },
+        {
+          "name": "RGStack",
+          "url": "https://github.com/terminatorover/RGStack",
+          "description": "This UI attempts to capture the Quibi Card Stack and the associated User Interaction"
+        },
+        {
+          "name": "swipeable-cards",
+          "url": "https://github.com/Volorf/swipeable-cards",
+          "description": "Swipeable Cards with SwiftUI"
+        }
+      ]
+    },
+    {
+      "name": "Chart",
+      "slug": "chart",
+      "libraries": [
+        {
+          "name": "SwiftUICharts",
+          "url": "https://github.com/mecid/SwiftUICharts",
+          "description": "A simple line and bar charting library that supports accessibility written using SwiftUI."
+        },
+        {
+          "name": "swiftui-charts",
+          "url": "https://github.com/spacenation/swiftui-charts",
+          "description": "SwiftUI Charts with custom styles"
+        },
+        {
+          "name": "SwiftSunburstDiagram",
+          "url": "https://github.com/lludo/SwiftSunburstDiagram",
+          "description": "SwiftUI library to easily render diagrams given a tree of objects. Similar to ring chart, sunburst chart, multilevel pie chart."
+        },
+        {
+          "name": "SwiftUIFourierSeries",
+          "url": "https://github.com/simonboots/SwiftUIFourierSeries",
+          "description": "A Fourier Series visualisation written in Swift/SwiftUI"
+        },
+        {
+          "name": "Rings",
+          "url": "https://github.com/chenhaiteng/Rings",
+          "description": "Rings provides some UI with the Ring, Circle or other similar shapes."
+        },
+        {
+          "name": "RHLinePlot",
+          "url": "https://github.com/aunnnn/RHLinePlot",
+          "description": "Line plot like in Robinhood app in SwiftUI"
+        },
+        {
+          "name": "BarChart",
+          "url": "https://github.com/romanbaitaliuk/BarChart",
+          "description": "SwiftUI Bar Chart"
+        },
+        {
+          "name": "LightChart",
+          "url": "https://github.com/pichukov/LightChart",
+          "description": "SwiftUI charts"
+        },
+        {
+          "name": "Liveline Swift",
+          "url": "https://github.com/ParthJadhav/liveline-swift",
+          "description": "Real-time charts for telemetry and prices with scrubbing, zoom and VoiceOver."
+        },
+        {
+          "name": "DSFSparkline",
+          "url": "https://github.com/dagronf/DSFSparkline",
+          "description": "A lightweight sparkline component for macOS, iOS and tvOS"
+        },
+        {
+          "name": "ChartView",
+          "url": "https://github.com/AppPear/ChartView",
+          "description": "ChartView made in SwiftUI"
+        }
+      ]
+    },
+    {
+      "name": "Carousel",
+      "slug": "carousel",
+      "libraries": [
+        {
+          "name": "ACarousel",
+          "url": "https://github.com/JWAutumn/ACarousel",
+          "description": "A carousel view for SwiftUI"
+        }
+      ]
+    },
+    {
+      "name": "Clock",
+      "slug": "clock",
+      "libraries": [
+        {
+          "name": "SwiftClockUI",
+          "url": "https://github.com/renaudjenny/SwiftClockUI",
+          "description": "SwiftUI library to display a clock. You can move the arms to change the time, change the style of the clock and customise some configurations."
+        },
+        {
+          "name": "SwiftClockKit",
+          "url": "https://github.com/ibvildthings/SwiftClockKit",
+          "description": "SwiftClockKit lets you effortlessly add beautiful, customizable clock faces to your iOS apps with just a few lines of code."
+        }
+      ]
+    },
+    {
+      "name": "Collection",
+      "slug": "collection",
+      "libraries": [
+        {
+          "name": "ASCollectionView",
+          "url": "https://github.com/apptekstudios/ASCollectionView",
+          "description": "A SwiftUI collection view with support for custom layouts, preloading, and more."
+        }
+      ]
+    },
+    {
+      "name": "Color",
+      "slug": "color",
+      "libraries": [
+        {
+          "name": "ColorPickerRing",
+          "url": "https://github.com/hendriku/ColorPicker",
+          "description": "Simple color picker. Looks like a wheel. Plain SwiftUI"
+        },
+        {
+          "name": "DynamicColor",
+          "url": "https://github.com/yannickl/DynamicColor",
+          "description": "Yet another extension to manipulate colors easily in Swift and SwiftUI"
+        },
+        {
+          "name": "SwiftUIColourWheel",
+          "url": "https://github.com/Priva28/SwiftUIColourWheel",
+          "description": "A colour wheel made all in SwiftUI"
+        }
+      ]
+    },
+    {
+      "name": "Confetti",
+      "slug": "confetti",
+      "libraries": [
+        {
+          "name": "ConfettiView",
+          "url": "https://github.com/ziligy/ConfettiView",
+          "description": "a Confetti View for SwiftUI"
+        },
+        {
+          "name": "ConfettiSwiftUI",
+          "url": "https://github.com/simibac/ConfettiSwiftUI",
+          "description": "SwiftUI Package for Configurable Confetti Animation"
+        },
+        {
+          "name": "SPConfetti",
+          "url": "https://github.com/ivanvorobei/SPConfetti",
+          "description": "Show the confetti only when the user is having fun, and if not having fun, don't show it"
+        }
+      ]
+    },
+    {
+      "name": "CoreData",
+      "slug": "coredata",
+      "libraries": [
+        {
+          "name": "PredicateKit",
+          "url": "https://github.com/ftchirou/PredicateKit",
+          "description": "PredicateKit allows Swift developers to write expressive and type-safe predicates for CoreData using key-paths, comparisons and logical operators, literal values, and functions."
+        },
+        {
+          "name": "SwiftDB",
+          "url": "https://github.com/vmanot/SwiftDB",
+          "description": "A modern database abstraction layer, batteries included."
+        }
+      ]
+    },
+    {
+      "name": "Debug",
+      "slug": "debug",
+      "libraries": [
+        {
+          "name": "LocalConsole",
+          "url": "https://github.com/duraidabdul/LocalConsole",
+          "description": "In-app console and debug tools for iOS developers"
+        },
+        {
+          "name": "EnvironmentOverrides",
+          "url": "https://github.com/nalexn/EnvironmentOverrides",
+          "description": "QA assistant for a SwiftUI app: change the color scheme, accessibility settings, and localization on the fly!"
+        }
+      ]
+    },
+    {
+      "name": "Extensions",
+      "slug": "extensions",
+      "libraries": [
+        {
+          "name": "SwiftUIX",
+          "url": "https://github.com/SwiftUIX/SwiftUIX",
+          "description": "An extension to the standard SwiftUI library."
+        },
+        {
+          "name": "ViewCondition",
+          "url": "https://github.com/tokijh/ViewCondition",
+          "description": "Super sweet syntactic sugar for SwiftUI.View initializers."
+        },
+        {
+          "name": "MijickTimer",
+          "url": "https://github.com/Mijick/Timer",
+          "description": "Modern API for Timer"
+        },
+        {
+          "name": "SwiftSafeUI",
+          "url": "https://github.com/BaherTamer/SwiftSafeUI",
+          "description": "Encapsulates your SwiftUI deprecation handling logic."
+        }
+      ]
+    },
+    {
+      "name": "Feedback",
+      "slug": "feedback",
+      "libraries": [
+        {
+          "name": "WishKit",
+          "url": "https://github.com/wishkit/wishkit-ios",
+          "description": "In-app feature request and feedback board where users submit and vote on features"
+        }
+      ]
+    },
+    {
+      "name": "Game",
+      "slug": "game",
+      "libraries": [
+        {
+          "name": "OctopusKit",
+          "url": "https://github.com/InvadingOctopus/octopuskit",
+          "description": "2D ECS game engine in 100% Swift + SwiftUI for iOS, macOS, tvOS"
+        }
+      ]
+    },
+    {
+      "name": "Gradient",
+      "slug": "gradient",
+      "libraries": [
+        {
+          "name": "IrregularGradient",
+          "url": "https://github.com/joogps/IrregularGradient",
+          "description": "Create animated irregular gradients in SwiftUI"
+        }
+      ]
+    },
+    {
+      "name": "Grid",
+      "slug": "grid",
+      "libraries": [
+        {
+          "name": "BSZoomGridScrollView",
+          "url": "https://github.com/boraseoksoon/BSZoomGridScrollView",
+          "description": "Fun GridScrollView written in SwiftUI + Combine, bridging between UIKit"
+        },
+        {
+          "name": "FlowStack",
+          "url": "https://github.com/johnsusek/FlowStack",
+          "description": "A grid layout view for SwiftUI"
+        },
+        {
+          "name": "WaterfallGrid",
+          "url": "https://github.com/paololeonardi/WaterfallGrid",
+          "description": "A waterfall grid layout view for SwiftUI."
+        },
+        {
+          "name": "QGrid",
+          "url": "https://github.com/Q-Mobile/QGrid",
+          "description": "🎛 QGrid: The missing SwiftUI collection view."
+        },
+        {
+          "name": "GridStack",
+          "url": "https://github.com/pietropizzi/GridStack",
+          "description": "A flexible grid layout view for SwiftUI"
+        },
+        {
+          "name": "Micro",
+          "url": "https://github.com/onmyway133/Micro",
+          "description": "Fast diffing and type safe SwiftUI style data source for UICollectionView"
+        },
+        {
+          "name": "Grid",
+          "url": "https://github.com/exyte/Grid",
+          "description": "The most powerful Grid container missed in SwiftUI"
+        },
+        {
+          "name": "MijickGridView",
+          "url": "https://github.com/Mijick/GridView",
+          "description": "Easy Grids with SwiftUI"
+        },
+        {
+          "name": "SDFlowLayout",
+          "url": "https://github.com/sanhee16/SDFlowLayout",
+          "description": "Flow Layout for iOS 14+ with SwiftUI"
+        }
+      ]
+    },
+    {
+      "name": "Image",
+      "slug": "image",
+      "libraries": [
+        {
+          "name": "AnimatedImage",
+          "url": "https://github.com/krzyzanowskim/SwiftUI.AnimatedImage",
+          "description": "SwiftUI AnimatedImage View"
+        },
+        {
+          "name": "SDWebImageSwiftUI",
+          "url": "https://github.com/SDWebImage/SDWebImageSwiftUI",
+          "description": "SwiftUI Image loading and Animation framework powered by SDWebImage"
+        },
+        {
+          "name": "url-image",
+          "url": "https://github.com/dmytro-anokhin/url-image",
+          "description": "AsyncImage before iOS 15. Lightweight, pure SwiftUI Image view, that displays an image downloaded from URL, with auxiliary views and local cache."
+        },
+        {
+          "name": "Longinus",
+          "url": "https://github.com/KittenYang/Longinus",
+          "description": "A pure Swift high-performance asynchronous image loading framework."
+        },
+        {
+          "name": "NukeUI",
+          "url": "https://github.com/kean/NukeUI",
+          "description": "Lazy image loading for SwiftUI"
+        },
+        {
+          "name": "SwURL",
+          "url": "https://github.com/cmtrounce/SwURL",
+          "description": "Lightweight asynchronous image loading in SwiftUI. Fetch and display images from URLs."
+        },
+        {
+          "name": "CachedAsyncImage",
+          "url": "https://github.com/lorenzofiamingo/SwiftUI-CachedAsyncImage",
+          "description": "🗃️ The simplest way to add cache to your AsyncImage."
+        },
+        {
+          "name": "swiftui-image-viewer",
+          "url": "https://github.com/Jake-Short/swiftui-image-viewer",
+          "description": "Image viewer built in SwiftUI for both local and remote images"
+        },
+        {
+          "name": "CropImage",
+          "url": "https://github.com/laosb/CropImage",
+          "description": "A pure SwiftUI view where user can move and resize an image to a pre-defined size."
+        }
+      ]
+    },
+    {
+      "name": "List",
+      "slug": "list",
+      "libraries": [
+        {
+          "name": "AdvancedList",
+          "url": "https://github.com/crelies/AdvancedList",
+          "description": "Advanced List View for SwiftUI with pagination & different states"
+        },
+        {
+          "name": "EmptyList",
+          "url": "https://github.com/Toni77777/EmptyList",
+          "description": "EmptyList - List(SwiftUI) supports displaying Empty ListView for empty state"
+        },
+        {
+          "name": "SwipeCell",
+          "url": "https://github.com/EnesKaraosman/SwipeCell",
+          "description": "Swipe Left2Right & Right2Left, pure SwiftUI implementation"
+        }
+      ]
+    },
+    {
+      "name": "Loading Indicator",
+      "slug": "loading-indicator",
+      "libraries": [
+        {
+          "name": "ActivityIndicatorView",
+          "url": "https://github.com/exyte/ActivityIndicatorView",
+          "description": "A number of preset loading indicators created with SwiftUI"
+        },
+        {
+          "name": "TTProgressHUD",
+          "url": "https://github.com/honkmaster/TTProgressHUD",
+          "description": "TTProgressHUD is a light weight HUD written in SwiftUI meant to display the progress of an ongoing task on iOS"
+        },
+        {
+          "name": "LoaderUI",
+          "url": "https://github.com/ninjaprox/LoaderUI",
+          "description": "NVActivityIndicatorView implemented in SwiftUI"
+        },
+        {
+          "name": "JGProgressHUD-SwiftUI",
+          "url": "https://github.com/JonasGessner/JGProgressHUD-SwiftUI",
+          "description": "Easily show HUDs with SwiftUI! Lightweight SwiftUI wrapper for JGProgressHUD for iOS, tvOS, Catalyst"
+        },
+        {
+          "name": "iActivityIndicator",
+          "url": "https://github.com/MojtabaHs/iActivityIndicator",
+          "description": "A Native SwiftUI Activity Indicator Pack"
+        },
+        {
+          "name": "ThinkingOrbs",
+          "url": "https://github.com/haplollc/ThinkingOrbs",
+          "description": "Dotted, honestly-3D loading indicators for AI and agent interfaces. Nine hand-tuned designs in two tuned sizes."
+        },
+        {
+          "name": "ProcessingField",
+          "url": "https://github.com/haplollc/ProcessingField",
+          "description": "A progress field: a grid of marks whose sizes describe one soft shape that drifts, folds and breathes while the app is busy."
+        }
+      ]
+    },
+    {
+      "name": "Markdown",
+      "slug": "markdown",
+      "libraries": [
+        {
+          "name": "Parma",
+          "url": "https://github.com/dasautoooo/Parma",
+          "description": "A SwiftUI view for displaying Markdown with customizable appearances."
+        },
+        {
+          "name": "MarkdownUI",
+          "url": "https://github.com/gonzalezreal/MarkdownUI",
+          "description": "Render Markdown text in SwiftUI"
+        },
+        {
+          "name": "MDText",
+          "url": "https://github.com/Lambdo-Labs/MDText",
+          "description": "s a markdown render library built in and for SwiftUI"
+        },
+        {
+          "name": "SwiftDown",
+          "url": "https://github.com/qeude/SwiftDown",
+          "description": "A themable markdown editor component for your SwiftUI apps."
+        }
+      ]
+    },
+    {
+      "name": "Map",
+      "slug": "map",
+      "libraries": [
+        {
+          "name": "InteractiveMap",
+          "url": "https://github.com/grandsir/InteractiveMap",
+          "description": "A Library to draw interactive maps and SVGs in SwiftUI"
+        },
+        {
+          "name": "DotGlobe",
+          "url": "https://github.com/inventhq/dot-globe",
+          "description": "A Library to that draws a dotted earth map to a globe and allows you to interract with it"
+        },
+        {
+          "name": "ImmersiveMap",
+          "url": "https://github.com/artembobkin/ImmersiveMap",
+          "description": "A native Swift + Metal vector-tile map engine for SwiftUI with a 3D globe, starfield and labels"
+        },
+        {
+          "name": "ClayGlobe",
+          "url": "https://github.com/haplollc/ClayGlobe",
+          "description": "A claymorphic 3D globe that plants a waving flag on every country you visit."
+        }
+      ]
+    },
+    {
+      "name": "Messaging",
+      "slug": "messaging",
+      "libraries": [
+        {
+          "name": "swiftui-messaging-ui",
+          "url": "https://github.com/FluidGroup/swiftui-messaging-ui",
+          "description": "A SwiftUI chat UI component with stable prepending for loading older messages without scroll jumps."
+        }
+      ]
+    },
+    {
+      "name": "Menu",
+      "slug": "menu",
+      "libraries": [
+        {
+          "name": "SideMenu",
+          "url": "https://github.com/akardas16/SideMenu",
+          "description": "This repository shows Side Menu written with SwiftUI"
+        }
+      ]
+    },
+    {
+      "name": "Navigation",
+      "slug": "navigation",
+      "libraries": [
+        {
+          "name": "Coordinator",
+          "url": "https://github.com/SwiftUIX/Coordinator",
+          "description": "A declarative navigation API for SwiftUI."
+        },
+        {
+          "name": "FlowStacks",
+          "url": "https://github.com/johnpatrickmorgan/FlowStacks",
+          "description": "FlowStacks allows you to hoist SwiftUI navigation and presentation state into a Coordinator"
+        },
+        {
+          "name": "SwiftUIRouter",
+          "url": "https://github.com/frzi/SwiftUIRouter",
+          "description": "Path based routing in SwiftUI"
+        },
+        {
+          "name": "Swift Composable Navigator",
+          "url": "https://github.com/Bahn-X/swift-composable-navigator",
+          "description": "An open source library for building deep-linkable SwiftUI applications with composition, testing and ergonomics in mind"
+        },
+        {
+          "name": "stinsen",
+          "url": "https://github.com/rundfunk47/stinsen",
+          "description": "Coordinators in SwiftUI. Simple, powerful and elegant."
+        },
+        {
+          "name": "NavigationStack",
+          "url": "https://github.com/matteopuc/swiftui-navigation-stack",
+          "description": "An alternative SwiftUI NavigationView implementing classic stack-based navigation giving also some more control on animations and programmatic navigation."
+        },
+        {
+          "name": "NavigationKit",
+          "url": "https://github.com/rebeloper/NavigationKit",
+          "description": "SwiftUI navigation done right"
+        },
+        {
+          "name": "Router",
+          "url": "https://github.com/1amageek/Router",
+          "description": "Router is a library that assists with SwiftUI view transitions."
+        },
+        {
+          "name": "MijickNavigattie",
+          "url": "https://github.com/Mijick/Navigattie",
+          "description": "Easy navigation with SwiftUI"
+        }
+      ]
+    },
+    {
+      "name": "Pages",
+      "slug": "pages",
+      "libraries": [
+        {
+          "name": "SwiftUIPager",
+          "url": "https://github.com/fermoya/SwiftUIPager",
+          "description": "Native Pager in SwiftUI"
+        },
+        {
+          "name": "ConcentricOnboarding",
+          "url": "https://github.com/exyte/ConcentricOnboarding",
+          "description": "SwiftUI library for a walkthrough or onboarding flow with tap actions"
+        },
+        {
+          "name": "Pages",
+          "url": "https://github.com/nachonavarro/Pages",
+          "description": "A lightweight, paging view solution for SwiftUI"
+        },
+        {
+          "name": "fredyshox/PageView",
+          "url": "https://github.com/fredyshox/PageView",
+          "description": "SwiftUI view enabling navigation between pages of content, imitating the behaviour of UIPageViewController for iOS and watchOS"
+        },
+        {
+          "name": "PagerTabStripView",
+          "url": "https://github.com/xmartlabs/PagerTabStripView",
+          "description": "Elegant Pager View fully written in pure SwiftUI"
+        }
+      ]
+    },
+    {
+      "name": "Payment",
+      "slug": "payment",
+      "libraries": [
+        {
+          "name": "TypeYouCard",
+          "url": "https://github.com/alexejn/TypeYouCard",
+          "description": "SwiftUI Paycard form"
+        }
+      ]
+    },
+    {
+      "name": "Permission",
+      "slug": "permission",
+      "libraries": [
+        {
+          "name": "PermissionsSwiftUI",
+          "url": "https://github.com/jevonmao/PermissionsSwiftUI",
+          "description": "A SwiftUI package to beautifully display and handle permissions."
+        }
+      ]
+    },
+    {
+      "name": "Photo Picker",
+      "slug": "photo-picker",
+      "libraries": [
+        {
+          "name": "PhotoLibraryPicker",
+          "url": "https://github.com/moifort/swiftUI-photo-library-picker",
+          "description": "Photo Library Picker for SwiftUI"
+        },
+        {
+          "name": "MediaPicker",
+          "url": "https://github.com/exyte/mediapicker",
+          "description": "Customizable media picker written with SwiftUI"
+        }
+      ]
+    },
+    {
+      "name": "Picker",
+      "slug": "picker",
+      "libraries": [
+        {
+          "name": "SwiftUIWheelPicker",
+          "url": "https://github.com/GGJJack/SwiftUIWheelPicker",
+          "description": "Custom horizontal wheel picker for SwiftUI"
+        }
+      ]
+    },
+    {
+      "name": "Preview",
+      "slug": "preview",
+      "libraries": [
+        {
+          "name": "PreviewDevice",
+          "url": "https://github.com/Toni77777/PreviewDevice",
+          "description": "PreviewDevice - library with elegant syntax for Preview Device in SwiftUI"
+        },
+        {
+          "name": "PreviewView",
+          "url": "https://github.com/theoriginalbit/PreviewView",
+          "description": "Make use of SwiftUI Previews for UIKit"
+        },
+        {
+          "name": "SafePreviewDevice",
+          "url": "https://github.com/posix88/SafePreviewDevice",
+          "description": "Safe and fast access to SwiftUI PreviewDevice."
+        },
+        {
+          "name": "FigmaPreviewSwiftUI",
+          "url": "https://github.com/eDeniska/figma-preview-swiftui",
+          "description": "Figma component preview for your SwiftUI views"
+        },
+        {
+          "name": "Gala",
+          "url": "https://github.com/finestructure/Gala",
+          "description": "Create SwiftUI preview variants for macOS, iOS, tvOS, and watchOS with ease"
+        }
+      ]
+    },
+    {
+      "name": "QRCode",
+      "slug": "qrcode",
+      "libraries": [
+        {
+          "name": "CarBode",
+          "url": "https://github.com/heart/CarBode-Barcode-Scanner-For-SwiftUI",
+          "description": "CarBode : Free & Opensource barcode scanner & generator for SwiftUI"
+        }
+      ]
+    },
+    {
+      "name": "Ratings",
+      "slug": "ratings",
+      "libraries": [
+        {
+          "name": "StarRating",
+          "url": "https://github.com/dkk/StarRating",
+          "description": "A customizable star rating control"
+        }
+      ]
+    },
+    {
+      "name": "Search",
+      "slug": "search",
+      "libraries": [
+        {
+          "name": "ShopSavvy",
+          "url": "https://github.com/shopsavvy/swiftui-shopsavvy",
+          "description": "SwiftUI views and @Observable view models for product search, price comparison, and deal discovery"
+        },
+        {
+          "name": "SwiftlySearch",
+          "url": "https://github.com/thislooksfun/SwiftlySearch",
+          "description": "A small, lightweight UISearchController wrapper for SwiftUI"
+        }
+      ]
+    },
+    {
+      "name": "Settings",
+      "slug": "settings",
+      "libraries": [
+        {
+          "name": "RRSettingsKit",
+          "url": "https://github.com/rryam/RRSettingsKit",
+          "description": "A beautiful customizable settings screen created in SwiftUI"
+        }
+      ]
+    },
+    {
+      "name": "State",
+      "slug": "state",
+      "libraries": [
+        {
+          "name": "Pigeon",
+          "url": "https://github.com/fmo91/Pigeon",
+          "description": "Async state management for SwiftUI"
+        },
+        {
+          "name": "Verge",
+          "url": "https://github.com/VergeGroup/Verge",
+          "description": "Verge is a very tunable state-management engine on iOS App"
+        },
+        {
+          "name": "SwiftDux",
+          "url": "https://github.com/StevenLambion/SwiftDux",
+          "description": "Predictable state management for SwiftUI applications."
+        }
+      ]
+    },
+    {
+      "name": "Scroll",
+      "slug": "scroll",
+      "libraries": [
+        {
+          "name": "FancyScrollView",
+          "url": "https://github.com/nerdsupremacist/FancyScrollView",
+          "description": "A SwiftUI ScrollView Designed to imitate the App Store and Apple Music ScrollViews (with or without a Parallax Header)"
+        },
+        {
+          "name": "SwiftUITrackableScrollView",
+          "url": "https://github.com/maxnatchanon/trackable-scroll-view",
+          "description": "A SwiftUI custom scroll view with content offset binding"
+        },
+        {
+          "name": "ScrollViewIfNeeded",
+          "url": "https://github.com/dkk/ScrollViewIfNeeded",
+          "description": "A SwiftUI ScrollView that only scrolls if the content doesn't fit in the View"
+        }
+      ]
+    },
+    {
+      "name": "Shapes",
+      "slug": "shapes",
+      "libraries": [
+        {
+          "name": "SwiftUI Shapes",
+          "url": "https://github.com/spacenation/swiftui-shapes",
+          "description": "Collection of SwiftUI shapes"
+        },
+        {
+          "name": "morphi",
+          "url": "https://github.com/phimage/morphi",
+          "description": "Shapes for SwiftUI"
+        },
+        {
+          "name": "SwiftUI-Shapes",
+          "url": "https://github.com/kieranb662/SwiftUI-Shapes",
+          "description": "Commonly Used Shapes and Utilities In SwiftUI"
+        }
+      ]
+    },
+    {
+      "name": "Sheet",
+      "slug": "sheet",
+      "libraries": [
+        {
+          "name": "BottomSheet",
+          "url": "https://github.com/weitieda/bottom-sheet",
+          "description": "A SwiftUI view component sliding in from bottom"
+        },
+        {
+          "name": "SwiftUI Drawer",
+          "url": "https://github.com/maustinstar/swiftui-drawer",
+          "description": "A SwiftUI bottom-up"
+        },
+        {
+          "name": "Snap",
+          "url": "https://github.com/nerdsupremacist/Snap",
+          "description": "A customizable Snapping Drawer à la Apple Maps. 100% in SwiftUI."
+        },
+        {
+          "name": "BottomSheet (LucasMucGH)",
+          "url": "https://github.com/LucasMucGH/BottomSheet",
+          "description": "A sliding Sheet from the bottom of the Screen with 3 States build with SwiftUI."
+        },
+        {
+          "name": "BetterSheet",
+          "url": "https://github.com/egeniq/BetterSheet",
+          "description": "A powerful SwiftUI sheet replacement"
+        }
+      ]
+    },
+    {
+      "name": "Skeleton",
+      "slug": "skeleton",
+      "libraries": [
+        {
+          "name": "SkeletonUI",
+          "url": "https://github.com/CSolanaM/SkeletonUI",
+          "description": "Elegant skeleton loading animation in SwiftUI and Combine."
+        }
+      ]
+    },
+    {
+      "name": "Slider",
+      "slug": "slider",
+      "libraries": [
+        {
+          "name": "Swiftui sliders",
+          "url": "https://github.com/spacenation/swiftui-sliders",
+          "description": "SwiftUI Sliders with custom styles"
+        },
+        {
+          "name": "SlidingRuler",
+          "url": "https://github.com/Pyroh/SlidingRuler",
+          "description": "A sliding ruler control for SwiftUI"
+        },
+        {
+          "name": "Sliders SwiftUI",
+          "url": "https://github.com/kieranb662/Sliders-SwiftUI",
+          "description": "Collection of unique fully customizable SwiftUI sliders, joysticks, trackpads and more"
+        },
+        {
+          "name": "SwiftUI Value Slider",
+          "url": "https://github.com/sanhee16/SwiftUIValueSlider",
+          "description": "SwiftUI Sliders with current value of thumb"
+        },
+        {
+          "name": "Scrubbers",
+          "url": "https://github.com/haplollc/Scrubbers",
+          "description": "Twelve sliders you'll want to touch: Liquid Glass, jelly, elastic, fluid, squiggle, thermostat, swing, mood and more."
+        }
+      ]
+    },
+    {
+      "name": "Speech",
+      "slug": "speech",
+      "libraries": [
+        {
+          "name": "SwiftSpeech",
+          "url": "https://github.com/Cay-Zhang/SwiftSpeech",
+          "description": "A speech recognition framework designed for SwiftUI."
+        }
+      ]
+    },
+    {
+      "name": "Stack",
+      "slug": "stack",
+      "libraries": [
+        {
+          "name": "WrappingHStack",
+          "url": "https://github.com/dkk/WrappingHStack",
+          "description": "Like HStack, but automatically positions overflowing elements on next lines."
+        }
+      ]
+    },
+    {
+      "name": "Step",
+      "slug": "step",
+      "libraries": [
+        {
+          "name": "StepperView",
+          "url": "https://github.com/badrinathvm/StepperView",
+          "description": "SwiftUI iOS component for Step Indications."
+        }
+      ]
+    },
+    {
+      "name": "SVG",
+      "slug": "svg",
+      "libraries": [
+        {
+          "name": "SVGView",
+          "url": "https://github.com/exyte/SVGView",
+          "description": "SVG parser and renderer written in SwiftUI"
+        },
+        {
+          "name": "Minted",
+          "url": "https://github.com/haplollc/Minted",
+          "description": "Turn any SVG into a physically-lit 3D gold medallion, with cloisonne enamel and engraved lettering."
+        }
+      ]
+    },
+    {
+      "name": "TabBar and Tabs",
+      "slug": "tabbar-and-tabs",
+      "libraries": [
+        {
+          "name": "AnimatedTabBar",
+          "url": "https://github.com/exyte/AnimatedTabBar",
+          "description": "A tabbar with number of preset animations written in pure SwiftU"
+        },
+        {
+          "name": "SSCustomTabbar",
+          "url": "https://github.com/SimformSolutionsPvtLtd/SSCustomTabbar",
+          "description": "Simple Animated tabbar with native control"
+        },
+        {
+          "name": "FloatingTabBar",
+          "url": "https://github.com/10011co/FloatingTabBar",
+          "description": "Aesthetic floating tab bar"
+        },
+        {
+          "name": "StatefulTabView",
+          "url": "https://github.com/NicholasBellucci/StatefulTabView",
+          "description": "A SwiftUI TabView that retains the state of each tab as well as some other goodies."
+        },
+        {
+          "name": "SlidingTabView",
+          "url": "https://github.com/QuynhNguyen/SlidingTabView",
+          "description": "SwiftUI - Sliding Tab View"
+        }
+      ]
+    },
+    {
+      "name": "TextField",
+      "slug": "textfield",
+      "libraries": [
+        {
+          "name": "CurrencyText",
+          "url": "https://github.com/marinofelipe/CurrencyText",
+          "description": "Currency text field formatter"
+        },
+        {
+          "name": "FloatingLabelTextFieldSwiftUI",
+          "url": "https://github.com/kishanraja/FloatingLabelTextFieldSwiftUI",
+          "description": "Floating Label TextField for SwiftUI. FloatingLabelTextFieldSwiftUI"
+        },
+        {
+          "name": "iPhoneNumberField",
+          "url": "https://github.com/MojtabaHs/iPhoneNumberField",
+          "description": "Elegant SwiftUI phone number textField"
+        },
+        {
+          "name": "OmenTextField",
+          "url": "https://github.com/kitlangton/OmenTextField",
+          "description": "A better TextField for SwiftUI. A growing, multiline, auto-focusable TextField supporting bindable focus"
+        },
+        {
+          "name": "Focuser",
+          "url": "https://github.com/art-technologies/swift-focuser",
+          "description": "Focus text field in SwiftUI dynamically and progress through form using iOS keyboard"
+        },
+        {
+          "name": "KeyboardAvoider",
+          "url": "https://github.com/michaelhenry/KeyboardAvoider",
+          "description": "The missing interactive keyboard in SwiftUI for iOS"
+        }
+      ]
+    },
+    {
+      "name": "TextView",
+      "slug": "textview",
+      "libraries": [
+        {
+          "name": "TextView",
+          "url": "https://github.com/kenmueller/TextView",
+          "description": "The missing TextView in SwiftUI"
+        }
+      ]
+    },
+    {
+      "name": "Text",
+      "slug": "text",
+      "libraries": [
+        {
+          "name": "TextBuilder",
+          "url": "https://github.com/davdroman/TextBuilder",
+          "description": "Like a SwiftUI ViewBuilder, but for Text"
+        },
+        {
+          "name": "MarqueeText",
+          "url": "https://github.com/joekndy/MarqueeText",
+          "description": "Marquee or \"scrolling text\" effect in SwiftUI"
+        }
+      ]
+    },
+    {
+      "name": "Toast and Popup",
+      "slug": "toast-and-popup",
+      "libraries": [
+        {
+          "name": "Drops",
+          "url": "https://github.com/omaralbeik/Drops",
+          "description": "A µFramework for showing alerts like the one used when copying from pasteboard or connecting Apple pencil"
+        },
+        {
+          "name": "ExytePopupView",
+          "url": "https://github.com/exyte/PopupView",
+          "description": "Toasts and popups library written with SwiftUI"
+        },
+        {
+          "name": "ToastUI",
+          "url": "https://github.com/quanshousio/ToastUI",
+          "description": "A simple way to show toast in SwiftUI."
+        },
+        {
+          "name": "SSToastMessage",
+          "url": "https://github.com/SimformSolutionsPvtLtd/SSToastMessage",
+          "description": "SSToastMessage is written purely in SwiftUI. It will add toast, alert, and floating message view over the top of any view. It is intended to be simple, lightweight, and easy to use. It will be a popup with a single line of code."
+        },
+        {
+          "name": "SimpleToast",
+          "url": "https://github.com/sanzaru/SimpleToast",
+          "description": "SimpleToast is a simple, lightweight and easy to use library to show toasts / pop-ups inside your iOS application in SwiftUI"
+        },
+        {
+          "name": "SwiftUI-Tooltip",
+          "url": "https://github.com/quassum/SwiftUI-Tooltip",
+          "description": "Easy Tooltip for your SwiftUI Project"
+        },
+        {
+          "name": "MijickPopups",
+          "url": "https://github.com/Mijick/Popups",
+          "description": "Popups, popovers, sheets, alerts, toasts, banners, (...) presentation made simple. Written with and for SwiftUI"
+        },
+        {
+          "name": "LucidBanner",
+          "url": "https://github.com/marinofaggiana/LucidBanner",
+          "description": "Banners, toasts and progress HUDs written as SwiftUI views, presented above the whole app with queueing and live updates."
+        }
+      ]
+    },
+    {
+      "name": "Unit-testing",
+      "slug": "unit-testing",
+      "libraries": [
+        {
+          "name": "ViewInspector",
+          "url": "https://github.com/nalexn/ViewInspector",
+          "description": "Runtime introspection and unit testing of SwiftUI views"
+        }
+      ]
+    },
+    {
+      "name": "Video",
+      "slug": "video",
+      "libraries": [
+        {
+          "name": "VideoPlayer",
+          "url": "https://github.com/wxxsw/VideoPlayer",
+          "description": "A video player for SwiftUI, support for caching, preload and custom control view"
+        },
+        {
+          "name": "YouTubePlayerKit",
+          "url": "https://github.com/SvenTiigi/YouTubePlayerKit",
+          "description": "A Swift Package to easily play YouTube videos"
+        },
+        {
+          "name": "SwiftUIBackgroundVideo",
+          "url": "https://github.com/ivan-magda/swiftui-background-video",
+          "description": "A SwiftUI view that loops a video behind your content without a gap"
+        }
+      ]
+    },
+    {
+      "name": "Whats New",
+      "slug": "whats-new",
+      "libraries": [
+        {
+          "name": "WhatsNewKit",
+          "url": "https://github.com/SvenTiigi/WhatsNewKit",
+          "description": "Showcase your awesome new app features"
+        }
+      ]
+    },
+    {
+      "name": "Web",
+      "slug": "web",
+      "libraries": [
+        {
+          "name": "BetterSafariView",
+          "url": "https://github.com/stleamist/BetterSafariView",
+          "description": "A better way to present a SFSafariViewController or start a ASWebAuthenticationSession in SwiftUI."
+        },
+        {
+          "name": "Tokamak",
+          "url": "https://github.com/TokamakUI/Tokamak",
+          "description": "SwiftUI-compatible framework for building browser apps with WebAssembly and native apps for other platforms."
+        },
+        {
+          "name": "SwiftWebUI",
+          "url": "https://github.com/carson-katri/SwiftWebUI",
+          "description": "SwiftUI with support for WebAssembly"
+        }
+      ]
+    }
+  ]
+}
