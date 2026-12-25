@@ -1,7 +1,9 @@
+import type { Metadata } from "next";
 import data from "../data/data.json";
 import { LIST_URL } from "../src/catalog/source.ts";
 import type { SiteData } from "../src/catalog/types.ts";
 import { Art } from "../src/site/art.tsx";
+import { siteAddress } from "../src/site/base-path.ts";
 import { Catalog } from "../src/site/catalog.tsx";
 import { StarIcon } from "../src/site/icons.tsx";
 import { toCards, toChips } from "../src/site/model/cards.ts";
@@ -16,8 +18,19 @@ const MOSAIC = [
   { art: "rating", tile: "yellow h" },
 ];
 
+const site: SiteData = data;
+const cards = toCards(site);
+const chips = toChips(site);
+const largest = chips.slice(0, 3).map(({ name }) => name);
+
+export const metadata: Metadata = {
+  title: "Awesome SwiftUI Libraries: a visual catalog with previews",
+  description: `Browse ${cards.length} SwiftUI libraries in ${chips.length} categories, such as ${largest.join(", ")}. See previews, GitHub stars, last commits and platforms before you add one.`,
+  // The same page opens with any query string, this is its only address for search engines.
+  alternates: { canonical: siteAddress(process.env.SITE_ORIGIN, process.env.SITE_BASE_PATH) },
+};
+
 export default function Home() {
-  const site: SiteData = data;
   return (
     <div className="page">
       <div className="in">
@@ -35,7 +48,7 @@ export default function Home() {
         </header>
       </div>
       <main>
-        <Catalog cards={toCards(site)} chips={toChips(site)}>
+        <Catalog cards={cards} chips={chips}>
           <div className="mos" aria-hidden="true">
             {MOSAIC.map(({ art, tile }) => (
               <div key={art} className={`t ${tile}`}>

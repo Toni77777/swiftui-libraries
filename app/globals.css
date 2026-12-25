@@ -428,6 +428,9 @@ kbd {
   background: var(--soft);
   border-radius: 28px;
 }
+.lib.later {
+  display: none;
+}
 .lib > :not(.pv) {
   margin-inline: 14px;
 }

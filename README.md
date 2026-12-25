@@ -58,12 +58,13 @@ by the site itself.
 
 `SITE_BASE_PATH` sets the path the site is served from, for example
 `SITE_BASE_PATH=/swiftui-libraries npm run build`. Without it the site
-expects to be at the root of a domain.
+expects to be at the root of a domain. `SITE_ORIGIN` is the rest of the address, for example
+`https://toni77777.github.io`. Full addresses need it, such as the one of the social preview.
 
 The "Site" workflow runs the type check, the linter, the unit tests, the build and the UI
 tests on every pull request. On `main` it also publishes to
-GitHub Pages: after each push and after each successful "Update library data" run. The base
-path comes from the Pages settings, so another repository name or a custom domain needs no
+GitHub Pages: after each push and after each successful "Update library data" run. The address
+comes from the Pages settings, so another repository name or a custom domain needs no
 change in the code.
 
 Publishing needs **Settings → Pages → Source: GitHub Actions**.
@@ -157,6 +158,17 @@ until README.md is fixed.
 | `missing-description` | yes | no text after the link |
 | `unparsed-line` | no | a list line that is not `- [Name](url) - Description` |
 | `unchecked-link` | yes | the server gave no clear answer, run the check again |
+
+## Search engines and AI assistants
+
+- Every library is in the HTML of the page, also those behind "Show N more". Crawlers don't
+  press buttons, and most crawlers of AI assistants don't run scripts.
+- The page has a canonical link, and `sitemap.xml` is next to it. Both use `SITE_ORIGIN`. Submit the sitemap in Google
+  Search Console and Bing Webmaster Tools: on github.io it can't be announced in `robots.txt`,
+  which works only at the root of a domain.
+- There is no `robots.txt`, so everything may be crawled. There is no `llms.txt`: Google
+  [ignores it](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide), and
+  [almost no AI crawler reads it](https://ahrefs.com/blog/llmstxt-study/).
 
 ## License
 

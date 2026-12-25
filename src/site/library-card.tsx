@@ -5,11 +5,19 @@ import type { Card } from "./model/cards.ts";
 import { formatMonth, formatStars, platformBadge } from "./model/format.ts";
 import { Preview } from "./preview.tsx";
 
+interface Props {
+  card: Card;
+  /** The card waits for "Show more": it is in the page without its picture and is not visible. */
+  later: boolean;
+}
+
 /** Memoized: a key press in the search would otherwise render every card on the page again. */
-export const LibraryCard = memo(function LibraryCard({ card }: { card: Card }) {
+export const LibraryCard = memo(function LibraryCard({ card, later }: Props) {
   return (
-    <article className="lib">
-      <Preview name={card.name} categorySlug={card.categorySlug} src={card.preview} />
+    <article className={later ? "lib later" : "lib"}>
+      {!later && (
+        <Preview name={card.name} categorySlug={card.categorySlug} src={card.preview} />
+      )}
       <div className="hd">
         <h3>
           <a href={card.url} target="_blank" rel="noopener">
