@@ -1,0 +1,60 @@
+# The buttons on the site open this form by its file name, see src/site/suggest-link.tsx.
+name: Suggest a library
+description: Tell us about a SwiftUI library that is missing from the catalog.
+title: "Add library: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping the catalog grow! Stars, the license, platforms and the preview are
+        collected from the repository, so a few fields are enough.
+  - type: input
+    id: name
+    attributes:
+      label: Library name
+      description: As it is written in the repository.
+      placeholder: ExampleKit
+    validations:
+      required: true
+  - type: input
+    id: repository
+    attributes:
+      label: GitHub repository
+      description: The link to the repository itself, not to a file or a folder inside it.
+      placeholder: https://github.com/owner/ExampleKit
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: Short description
+      description: One sentence in English about what the library does. It is shown on the card.
+      placeholder: Animated bar and line charts for SwiftUI
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      description: >-
+        One of the [categories in the list](https://github.com/Toni77777/awesome-swiftui-libraries#content),
+        or a new one if none fits.
+      placeholder: Chart
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: For example, how it differs from similar libraries, or a link to a demo.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: The repository is public and the library works with SwiftUI.
+          required: true
+        - label: I searched the [catalog](https://toni77777.github.io/swiftui-libraries/) and the library is not there yet.
+          required: true

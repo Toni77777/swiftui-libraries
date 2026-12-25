@@ -8,6 +8,7 @@ import type { CategoryChip } from "./model/categories.ts";
 import { type Sort, selectCards } from "./model/select.ts";
 import { SearchForm } from "./search-form.tsx";
 import { SortControl } from "./sort-control.tsx";
+import { SuggestLink } from "./suggest-link.tsx";
 import { useScrollingClass } from "./use-scrolling-class.ts";
 
 /** The first card spans two columns, so 11 cards fill the grid at every width. */
@@ -82,10 +83,13 @@ export function Catalog({ cards, chips, children }: Props) {
         ) : (
           <div className="empty">
             <h2>Nothing matches these filters</h2>
-            <p>Try another category or clear the search.</p>
-            <button type="button" className="btn solid" onClick={clear}>
-              Clear filters
-            </button>
+            <p>Try another category or clear the search. Know a library that fits? Suggest it.</p>
+            <div className="acts">
+              <button type="button" className="btn solid" onClick={clear}>
+                Clear filters
+              </button>
+              <SuggestLink />
+            </div>
           </div>
         )}
         {hidden > 0 && (

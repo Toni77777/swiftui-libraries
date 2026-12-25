@@ -88,6 +88,25 @@ npx playwright screenshot --viewport-size=1200,630 --color-scheme=light \
   design/social-preview.html app/opengraph-image.png
 ```
 
+## Suggesting a library
+
+"Suggest a library" on the site opens a
+[form](https://github.com/Toni77777/swiftui-libraries/issues/new?template=suggest-library.yml) that creates an
+issue in this repository. The form is `.github/ISSUE_TEMPLATE/suggest-library.yml`. The site finds
+it by the file name, so rename it together with the link in `src/site/suggest-link.tsx`. GitHub
+shows changes to the form only after they are on `main`.
+
+An issue changes nothing on the site. To accept a suggestion, add the library to its category in
+the README.md of [awesome-swiftui-libraries](https://github.com/Toni77777/awesome-swiftui-libraries):
+
+```md
+- [Name](https://github.com/owner/repository) - Description
+```
+
+The next "Update library data" run puts it on the site. It runs once a day and can also be
+started by hand in the Actions tab. If the library does not appear, look for it in
+`data/readme-issues.json`.
+
 ## data/libraries.json
 
 ```json
