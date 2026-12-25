@@ -1,6 +1,7 @@
 import { memo } from "react";
 import { CopyUrlButton } from "./copy-button.tsx";
 import { StarIcon } from "./icons.tsx";
+import { ACTIVITY_HINT } from "./model/activity.ts";
 import type { Card } from "./model/cards.ts";
 import { formatMonth, formatStars, platformBadge } from "./model/format.ts";
 import { Preview } from "./preview.tsx";
@@ -49,7 +50,17 @@ export const LibraryCard = memo(function LibraryCard({ card, later }: Props) {
         )}
       </div>
       {card.lastCommitAt !== null && (
-        <p className="upd">Updated {formatMonth(card.lastCommitAt)}</p>
+        <p className="upd">
+          {card.activity !== null && (
+            <span
+              className={`state ${card.activity.toLowerCase()}`}
+              title={ACTIVITY_HINT[card.activity]}
+            >
+              {card.activity}
+            </span>
+          )}
+          <span>Updated {formatMonth(card.lastCommitAt)}</span>
+        </p>
       )}
       <div className="act">
         <CopyUrlButton name={card.name} url={card.url} />

@@ -27,7 +27,9 @@ JetBrains Mono for code.
 | `--dim` | `#5f606c` | `#a6a7b4` | secondary text |
 | `--soft` | `#f1f1f4` | `#212129` | search, chips, quiet buttons, footer |
 | `--line` | `#dedee4` | `#34343f` | table lines, hover |
-| `--old` | `#b02a12` | `#ff9b85` | "may be abandoned" |
+| `--active` | `#16855a` | `#5fd6a3` | dot of the "Active" label |
+| `--quiet` | `#b87700` | `#e3b341` | dot of the "Quiet" label |
+| `--old` | `#b02a12` | `#ff9b85` | dot of the "Unmaintained" label |
 | `--focus` | `#2f6bff` | `#8fb0ff` | focus ring |
 | `--star` | `#eac54f` | `#e3b341` | star icon next to the number of stars, the colour GitHub uses |
 
@@ -60,6 +62,9 @@ A real preview goes in the same field, centred, whole (`object-fit: contain`), u
   "tvOS". Only iOS shows its minimum version, the others have it in the hint. A version older than
   SwiftUI is shown as the first one with SwiftUI: "iOS 13+" instead of "iOS 11+". A library that lists no
   platforms in Package.swift has no badges.
+- A label before "Updated …" gives the state of the library: "Active", "Quiet" or "Unmaintained". It replaces
+  "may be abandoned" from the mockup. It is a badge on `--bg` with a coloured dot, the text is always `--ink`, so the state
+  never depends on the colour alone. The rule is in the hint. Without a known last commit there is no label.
 - "Copy SPM URL" reads "URL copied" for two seconds.
 - "Add" becomes "Added" with a solid fill, pressing again removes the library.
 - Empty result: "Nothing matches these filters", "Try another category or clear the search. Know a library that
@@ -80,7 +85,7 @@ It has no mockup of its own. It reuses the blocks of the home page, in this orde
   field. Below 860 px the art is hidden, so that the cards start higher.
 - The card grid with all libraries, most stars first. When their number divides by four, the first card
   does not span two columns: the rows are full without it.
-- The comparison table from the mockup, in the same order. It has no "may be abandoned" mark. An unknown value is
+- The comparison table from the mockup, in the same order. It has no state label. An unknown value is
   written out, such as "Not listed" for platforms.
 - Links to the other categories, which look like the chips of the filter. The home page has the same block under the
   gallery.

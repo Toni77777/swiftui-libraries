@@ -77,6 +77,20 @@ their lines in `sitemap.xml` are made from `data/data.json` during the build. So
 its page on the day it gets the fourth library, and loses it when it has fewer. The limit is
 `MIN_LIBRARIES` in `src/site/model/categories.ts`.
 
+### State of a library
+
+A card shows a label made from the date of the last commit in the default branch:
+
+| Label | Last commit |
+|---|---|
+| Active | within a year |
+| Quiet | one to two years ago |
+| Unmaintained | more than two years ago |
+
+The age is counted from `updatedAt` in `data/data.json`, so the labels change with the daily data
+update. The limits are in `src/site/model/activity.ts`. A library without a known last commit has
+no label.
+
 ### Social preview
 
 Chats and social networks show `app/opengraph-image.png` next to a link to the site. Its text

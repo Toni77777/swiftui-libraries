@@ -3,6 +3,7 @@ import data from "../data/data.json";
 import placeholders from "../design/placeholders.json";
 import type { SiteData, SiteLibrary } from "../src/catalog/types.ts";
 import { normalizeBasePath, siteAddress } from "../src/site/base-path.ts";
+import { activityOf } from "../src/site/model/activity.ts";
 import { toCards } from "../src/site/model/cards.ts";
 import { categoryCards, highlights, pagedChips, toChips } from "../src/site/model/categories.ts";
 import { formatDay, formatMonth, formatStars, minimumIos, platformBadge } from "../src/site/model/format.ts";
@@ -78,10 +79,31 @@ describe("toCards", () => {
       categorySlug: "map",
       stars: null,
       lastCommitAt: null,
+      activity: null,
       platforms: [],
       license: null,
       preview: null,
     });
+  });
+});
+
+describe("activityOf", () => {
+  it.each([
+    ["2026-12-25T00:00:00Z", "Active"],
+    ["2025-12-25T03:00:00Z", "Active"],
+    ["2025-12-25T02:59:59Z", "Quiet"],
+    ["2024-12-25T03:00:00Z", "Quiet"],
+    ["2024-12-25T02:59:59Z", "Unmaintained"],
+    // A commit made after the data was collected, or with a wrong clock.
+    ["2027-01-01T00:00:00Z", "Active"],
+    [null, null],
+  ])("last commit %s -> %s", (lastCommitAt, activity) => {
+    expect(activityOf(lastCommitAt, "2026-12-25T03:00:00Z")).toBe(activity);
+  });
+
+  it("is counted from the date of the data", () => {
+    const activity = Object.fromEntries(toCards(site).map((card) => [card.name, card.activity]));
+    expect(activity).toEqual({ Atlas: null, bars: "Active", Lines: "Unmaintained", Drawer: null });
   });
 });
 

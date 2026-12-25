@@ -9,6 +9,10 @@
   --focus: #2f6bff;
   /* The star of a starred repository on GitHub. */
   --star: #eac54f;
+  /* Dots of the state labels. */
+  --active: #16855a;
+  --quiet: #b87700;
+  --old: #b02a12;
   --inv: #fff;
   --body: var(--font-figtree), system-ui, sans-serif;
   --disp: var(--font-gabarito), "Arial Rounded MT Bold", sans-serif;
@@ -60,6 +64,9 @@
     --line: #34343f;
     --focus: #8fb0ff;
     --star: #e3b341;
+    --active: #5fd6a3;
+    --quiet: #e3b341;
+    --old: #ff9b85;
     --inv: #121217;
     --s: #f4f4f7;
   }
@@ -566,8 +573,37 @@ a.chip {
   white-space: nowrap;
 }
 .upd {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
   font-size: 15px;
   color: var(--dim);
+}
+.state {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 8px;
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.state::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--active);
+}
+.state.quiet::before {
+  background: var(--quiet);
+}
+.state.unmaintained::before {
+  background: var(--old);
 }
 .act {
   display: flex;
