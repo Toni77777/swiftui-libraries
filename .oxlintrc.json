@@ -1,0 +1,177 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": [
+    "eslint",
+    "typescript",
+    "unicorn",
+    "oxc",
+    "import",
+    "promise",
+    "react",
+    "jsx-a11y",
+    "nextjs"
+  ],
+  "options": { "typeAware": true },
+  "categories": {
+    "correctness": "error",
+    "suspicious": "error",
+    "perf": "error"
+  },
+  "env": { "browser": true, "node": true, "es2024": true },
+  "ignorePatterns": ["design/**", "data/**"],
+  "rules": {
+    "eslint/eqeqeq": "error",
+    "eslint/max-lines": ["error", { "max": 200, "skipBlankLines": true, "skipComments": true }],
+    "eslint/max-lines-per-function": [
+      "error",
+      { "max": 90, "skipBlankLines": true, "skipComments": true }
+    ],
+    "import/no-cycle": "error",
+    "react/exhaustive-deps": "error",
+    "react/rules-of-hooks": "error",
+    "typescript/no-explicit-any": "error",
+    "typescript/switch-exhaustiveness-check": "error",
+
+    // JSX is compiled without React in scope.
+    "react/react-in-jsx-scope": "off",
+    // Pictures come from other sites, and a static export has no image server.
+    "nextjs/no-img-element": "off",
+    // The markup is the one from design/.
+    "jsx-a11y/prefer-tag-over-role": "off",
+    // Retries, batches and workers wait in a loop on purpose.
+    "eslint/no-await-in-loop": "off",
+    // Only arrays that were just made are sorted, a copy would be waste.
+    "unicorn/no-array-sort": "off",
+    // An effect returns a cleanup only when it has something to clean up.
+    "typescript/consistent-return": "off",
+    // JSON from files and from GitHub gets its type by an assertion.
+    "typescript/no-unsafe-type-assertion": "off",
+    "promise/always-return": "off",
+    "import/no-unassigned-import": ["error", { "allow": ["**/*.css"] }]
+  },
+  "overrides": [
+    // Boundaries of the layers, see "Code" in README.md.
+    {
+      "files": ["src/shared/**"],
+      "rules": {
+        "eslint/no-restricted-imports": [
+          "error",
+          {
+            "patterns": [
+              {
+                "group": ["**/catalog/**", "**/readme/**", "**/stats/**", "**/preview/**", "**/site/**", "**/scripts/**", "node:*", "node:*/**"],
+                "message": "src/shared knows nothing about the catalog."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "files": ["src/catalog/**"],
+      "rules": {
+        "eslint/no-restricted-imports": [
+          "error",
+          {
+            "patterns": [
+              {
+                "group": ["**/shared/http.ts", "**/readme/**", "**/stats/**", "**/preview/**", "**/site/**", "**/scripts/**", "node:*", "node:*/**"],
+                "message": "src/catalog is the core: no network, no files, no other part of the project."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "files": ["src/readme/**"],
+      "rules": {
+        "eslint/no-restricted-imports": [
+          "error",
+          {
+            "patterns": [
+              {
+                "group": ["**/stats/**", "**/preview/**", "**/site/**", "**/scripts/**", "node:*", "node:*/**"],
+                "message": "Sources of data do not depend on each other, on the site or on files."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "files": ["src/stats/**"],
+      "rules": {
+        "eslint/no-restricted-imports": [
+          "error",
+          {
+            "patterns": [
+              {
+                "group": ["**/readme/**", "**/preview/**", "**/site/**", "**/scripts/**", "node:*", "node:*/**"],
+                "message": "Sources of data do not depend on each other, on the site or on files."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "files": ["src/preview/**"],
+      "rules": {
+        "eslint/no-restricted-imports": [
+          "error",
+          {
+            "patterns": [
+              {
+                "group": ["**/readme/**", "**/stats/**", "**/site/**", "**/scripts/**", "node:*", "node:*/**"],
+                "message": "Sources of data do not depend on each other, on the site or on files."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "files": ["app/**", "src/site/**"],
+      "rules": {
+        "eslint/no-restricted-imports": [
+          "error",
+          {
+            "patterns": [
+              {
+                "group": ["**/shared/**", "**/readme/**", "**/stats/**", "**/src/preview/**", "**/scripts/**", "node:*", "node:*/**"],
+                "message": "The site reads data/data.json and does not know how it is collected."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "files": ["src/site/model/**"],
+      "rules": {
+        "eslint/no-restricted-imports": [
+          "error",
+          {
+            "patterns": [
+              {
+                "group": ["react", "react-dom", "next", "next/**", "**/*.tsx", "../*.ts", "**/shared/**", "**/readme/**", "**/stats/**", "**/scripts/**", "node:*", "node:*/**"],
+                "message": "src/site/model is plain logic without React."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "files": ["tests/**"],
+      "rules": {
+        "eslint/max-lines": "off",
+        "eslint/max-lines-per-function": "off",
+        "typescript/no-base-to-string": "off",
+        "typescript/no-misused-spread": "off",
+        "unicorn/consistent-function-scoping": "off"
+      }
+    }
+  ]
+}

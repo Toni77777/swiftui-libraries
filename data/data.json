@@ -1,0 +1,4502 @@
+{
+  "updatedAt": "2026-12-25T09:28:39.378Z",
+  "categories": [
+    {
+      "name": "Alert",
+      "slug": "alert",
+      "libraries": [
+        {
+          "name": "AlertToast",
+          "url": "https://github.com/elai950/AlertToast",
+          "description": "Create Apple-like alerts & toasts using SwiftUI",
+          "github": {
+            "stars": 2444,
+            "lastCommitAt": "2024-11-12T11:46:40Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "11"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/elai950/AlertToast/master/Assets/GithubCoverNew.png"
+        },
+        {
+          "name": "AlertX",
+          "url": "https://github.com/neel-makhecha/AlertX",
+          "description": "A library for SwiftUI to create custom alerts with different appearances and animations.",
+          "github": {
+            "stars": 255,
+            "lastCommitAt": "2021-05-27T10:05:17Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "SPAlert",
+          "url": "https://github.com/ivanvorobei/SPAlert",
+          "description": "Native alert from Apple Music & Feedback. Contains Done, Heart & Message and other presets. Support SwiftUI.",
+          "github": {
+            "stars": 2646,
+            "lastCommitAt": "2026-10-31T09:25:01Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "visionOS",
+              "minVersion": "1"
+            }
+          ],
+          "preview": "https://cdn.sparrowcode.io/github/alertkit/v5/preview-v1_2.png"
+        }
+      ]
+    },
+    {
+      "name": "Animation",
+      "slug": "animation",
+      "libraries": [
+        {
+          "name": "swiftui-animations",
+          "url": "https://github.com/amosgyamfi/swiftui-animation-library",
+          "description": "SwiftUI Animation Library. Useful SwiftUI animations including Loading/progress, Looping, On-off, Enter, Exit, Fade, Spin and Background animations that you can directly implement in your next iOS application or project. The library also contains huge examples of spring animations such as Inertial Bounce, Shake, Twirl, Jelly, Jiggle, Rubber Band…",
+          "github": {
+            "stars": 5713,
+            "lastCommitAt": "2026-08-14T21:11:39Z",
+            "license": "Unlicense"
+          },
+          "platforms": null,
+          "preview": "https://raw.githubusercontent.com/amosgyamfi/swiftui-animation-library/HEAD/GIF_Previews/jiggleAndJelloGithub.gif"
+        },
+        {
+          "name": "SwiftUI-Animation",
+          "url": "https://github.com/Arvindcs/SwiftUI-Animation",
+          "description": "SwiftUI Animation",
+          "github": {
+            "stars": 1078,
+            "lastCommitAt": "2025-07-12T10:58:23Z",
+            "license": "MIT"
+          },
+          "platforms": null,
+          "preview": "https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif"
+        },
+        {
+          "name": "Liquid",
+          "url": "https://github.com/maustinstar/liquid",
+          "description": "Create a playful backsplash in SwiftUI",
+          "github": {
+            "stars": 854,
+            "lastCommitAt": "2022-01-11T21:31:06Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "6"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/maustinstar/liquid/master/Docs/Media/liquid-circle.gif"
+        },
+        {
+          "name": "shiny",
+          "url": "https://github.com/maustinstar/shiny",
+          "description": "Shiny uses your gyroscope to simulate lighting and motion effects on colors. Works on almost every SwiftUI View",
+          "github": {
+            "stars": 1093,
+            "lastCommitAt": "2021-04-28T04:09:46Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "11"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/maustinstar/shiny/master/Images/shiny-rainbow.gif"
+        },
+        {
+          "name": "NavigationTransitions",
+          "url": "https://github.com/davdroman/swiftui-navigation-transitions",
+          "description": "Pure SwiftUI Navigation animated transitions",
+          "github": {
+            "stars": 1096,
+            "lastCommitAt": "2026-12-10T19:09:49Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "16"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "16"
+            },
+            {
+              "name": "visionOS",
+              "minVersion": "1"
+            },
+            {
+              "name": "Mac Catalyst",
+              "minVersion": "16"
+            }
+          ],
+          "preview": "https://user-images.githubusercontent.com/2538074/201549712-4234ca45-bdeb-42c4-9ee9-8d44b346ecdd.gif"
+        },
+        {
+          "name": "ShipSwift",
+          "url": "https://github.com/signerlabs/ShipSwift",
+          "description": "SwiftUI animations, Metal shader backgrounds, charts and UI components from shipped apps. iOS 18+.",
+          "github": {
+            "stars": 3315,
+            "lastCommitAt": "2026-12-24T00:23:18Z",
+            "license": "MIT"
+          },
+          "platforms": null,
+          "preview": null
+        },
+        {
+          "name": "ExodeUI",
+          "url": "https://github.com/exodeUI/exode-swift",
+          "description": "SwiftUI runtime for the ExodeUI physics-driven animation engine, interactive mascots, and state-driven animated icons",
+          "github": {
+            "stars": 0,
+            "lastCommitAt": "2026-12-11T04:54:34Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "11"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "LiquidPhotos",
+          "url": "https://github.com/haplollc/LiquidPhotos",
+          "description": "Photos that flow into each other for SwiftUI: every pixel travels to its place in the next photo, same-scene photos align into a camera glide, one Metal pass at up to 120 Hz.",
+          "github": {
+            "stars": 15,
+            "lastCommitAt": "2026-11-04T23:33:41Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "17"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/haplollc/LiquidPhotos/HEAD/assets/shelf.webp"
+        },
+        {
+          "name": "SiriGlass",
+          "url": "https://github.com/haplollc/SiriGlass",
+          "description": "Liquid Glass that pours out of the Dynamic Island and lights up with your voice, in one modifier.",
+          "github": {
+            "stars": 31,
+            "lastCommitAt": "2026-11-06T00:55:05Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "17"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/haplollc/SiriGlass/HEAD/assets/island-light.gif"
+        },
+        {
+          "name": "KoiPond",
+          "url": "https://github.com/haplollc/KoiPond",
+          "description": "A living koi pond for SwiftUI: koi glide over any view, lily pads drift on top, and a Metal shader ripples and refracts it all. Tap to feed, drag to stir.",
+          "github": {
+            "stars": 4,
+            "lastCommitAt": "2026-11-06T00:40:19Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "17"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/haplollc/KoiPond/HEAD/assets/feed.webp"
+        }
+      ]
+    },
+    {
+      "name": "Audio",
+      "slug": "audio",
+      "libraries": [
+        {
+          "name": "Subsonic",
+          "url": "https://github.com/twostraws/Subsonic",
+          "description": "A small library that makes it easier to play audio with SwiftUI",
+          "github": {
+            "stars": 372,
+            "lastCommitAt": "2026-04-02T06:24:26Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "11"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "7"
+            }
+          ],
+          "preview": null
+        }
+      ]
+    },
+    {
+      "name": "Bezier Path",
+      "slug": "bezier-path",
+      "libraries": [
+        {
+          "name": "SwiftUI-bez",
+          "url": "https://github.com/kieranb662/SwiftUI-bez",
+          "description": "Utilities for working with bezier curves in SwiftUI",
+          "github": {
+            "stars": 108,
+            "lastCommitAt": "2020-12-17T04:05:11Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "6"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/kieranb662/kieranb662.github.io/master/assets/bezeditorPreview.gif"
+        }
+      ]
+    },
+    {
+      "name": "Blur",
+      "slug": "blur",
+      "libraries": [
+        {
+          "name": "Colorful",
+          "url": "https://github.com/Co2333/Colorful",
+          "description": "A SwiftUI implementation of AppleCard's animated colorful blur background",
+          "github": {
+            "stars": 388,
+            "lastCommitAt": "2024-07-03T18:17:32Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "6"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/Co2333/Colorful/HEAD/Preview.png"
+        },
+        {
+          "name": "SwiftUIVisualEffects",
+          "url": "https://github.com/lucasbrown/swiftui-visual-effects",
+          "description": "View modifiers that wrap UIVisualEffectView, with environment integration.",
+          "github": {
+            "stars": 341,
+            "lastCommitAt": "2020-06-30T21:44:32Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": "https://user-images.githubusercontent.com/49323986/85805691-a2fceb00-b712-11ea-859d-bd0c3d93c878.png"
+        }
+      ]
+    },
+    {
+      "name": "Button",
+      "slug": "button",
+      "libraries": [
+        {
+          "name": "buttoncraft",
+          "url": "https://github.com/atrinh0/buttoncraft",
+          "description": "Craft that perfect SwiftUI button effect",
+          "github": {
+            "stars": 448,
+            "lastCommitAt": "2024-11-13T11:00:48Z",
+            "license": "MIT"
+          },
+          "platforms": null,
+          "preview": "https://raw.githubusercontent.com/atrinh0/buttoncraft/HEAD/images/taphere.gif"
+        },
+        {
+          "name": "CUIExpandableButton",
+          "url": "https://github.com/robhasacamera/CUIExpandableButton",
+          "description": "A SwiftUI button that expands to show more content",
+          "github": {
+            "stars": 19,
+            "lastCommitAt": "2022-09-03T19:49:35Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "15"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "12"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/robhasacamera/CUIExpandableButton/HEAD/Assets/demo.gif"
+        },
+        {
+          "name": "FloatingButton",
+          "url": "https://github.com/exyte/FloatingButton",
+          "description": "Easily customizable floating button menu created with SwiftUI",
+          "github": {
+            "stars": 1273,
+            "lastCommitAt": "2026-11-06T09:58:49Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "11"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "7"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/exyte/media/master/FloatingButton/demo.gif"
+        },
+        {
+          "name": "LoadingButton",
+          "url": "https://github.com/changemin/LoadingButton",
+          "description": "Loading Animation Button for SwiftUI",
+          "github": {
+            "stars": 121,
+            "lastCommitAt": "2021-12-05T05:21:45Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "11"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/changemin/LoadingButton/HEAD/imgs/Preview-zoom.gif"
+        }
+      ]
+    },
+    {
+      "name": "Calendar",
+      "slug": "calendar",
+      "libraries": [
+        {
+          "name": "SwiftUICalendar",
+          "url": "https://github.com/GGJJack/SwiftUICalendar",
+          "description": "SwiftUI base simple Calendar",
+          "github": {
+            "stars": 254,
+            "lastCommitAt": "2023-04-19T08:32:50Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/GGJJack/SwiftUICalendar/master/img/basic_use.gif"
+        },
+        {
+          "name": "RKCalendar",
+          "url": "https://github.com/RaffiKian/RKCalendar",
+          "description": "SwiftUI Simple Calendar / Date Picker for iOS",
+          "github": {
+            "stars": 585,
+            "lastCommitAt": "2020-02-05T20:32:35Z",
+            "license": "MIT"
+          },
+          "platforms": null,
+          "preview": "https://raw.githubusercontent.com/RaffiKian/RKCalendar/master/RKCalendar/Images/demo-app-light-mode-1.png"
+        },
+        {
+          "name": "ElegantCalendar",
+          "url": "https://github.com/ThasianX/ElegantCalendar",
+          "description": "The elegant full screen calendar missed in SwiftUI.",
+          "github": {
+            "stars": 1093,
+            "lastCommitAt": "2022-10-09T03:12:58Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/ThasianX/ElegantCalendar/HEAD/Screenshots/royalblue.PNG"
+        },
+        {
+          "name": "DateGrid",
+          "url": "https://github.com/yodagamaheshan/DateGrid",
+          "description": "A customizable swiftui calendar",
+          "github": {
+            "stars": 201,
+            "lastCommitAt": "2022-12-03T15:51:03Z",
+            "license": null
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/yodagamaheshan/DateGrid/HEAD/ScreenShots/iPhone_screenShot.png"
+        },
+        {
+          "name": "ECWeekView",
+          "url": "https://github.com/EvanCooper9/swift-week-view",
+          "description": "An iOS calendar library for displaying calendar events in a week view",
+          "github": {
+            "stars": 214,
+            "lastCommitAt": "2021-04-22T13:16:13Z",
+            "license": null
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "12"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/EvanCooper9/swift-week-view/HEAD/Media/screen1.png"
+        }
+      ]
+    },
+    {
+      "name": "Camera",
+      "slug": "camera",
+      "libraries": [
+        {
+          "name": "Camera-SwiftUI",
+          "url": "https://github.com/rorodriguez116/Camera-SwiftUI",
+          "description": "A lightweight camera library for quick integration with SwiftUI - iOS/iPadOS only",
+          "github": {
+            "stars": 266,
+            "lastCommitAt": "2023-09-23T16:09:35Z",
+            "license": null
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "11"
+            }
+          ],
+          "preview": "https://cdn-images-1.medium.com/max/2600/1*dQ6PJ2f9GfIO3iuKDNZxqA.png"
+        },
+        {
+          "name": "CameraView",
+          "url": "https://github.com/brettfazio/CameraView",
+          "description": "SwiftUI View for live camera output",
+          "github": {
+            "stars": 80,
+            "lastCommitAt": "2020-10-07T13:46:20Z",
+            "license": "Apache-2.0"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "SwiftUICam",
+          "url": "https://github.com/pierreveron/SwiftUICam",
+          "description": "A Snapchat Style Camera View to use with a SwiftUI interface",
+          "github": {
+            "stars": 95,
+            "lastCommitAt": "2020-06-03T09:53:23Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "MijickCamera",
+          "url": "https://github.com/Mijick/Camera",
+          "description": "Camera made simple. Fully customizable camera library that significantly reduces implementation time and effort. Written with and for SwiftUI.",
+          "github": {
+            "stars": 662,
+            "lastCommitAt": "2025-09-30T15:17:18Z",
+            "license": "Apache-2.0"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/Mijick/Assets/main/Camera/Gifs/Camera-1.gif"
+        }
+      ]
+    },
+    {
+      "name": "Card",
+      "slug": "card",
+      "libraries": [
+        {
+          "name": "DeckKit",
+          "url": "https://github.com/danielsaidi/DeckKit",
+          "description": "DeckKit is a tiny library that helps you create card-based apps in SwiftUI.",
+          "github": {
+            "stars": 891,
+            "lastCommitAt": "2026-06-09T08:07:42Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "17"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "17"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "10"
+            },
+            {
+              "name": "visionOS",
+              "minVersion": "1"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/danielsaidi/DeckKit/HEAD/Resources/Demo.gif"
+        },
+        {
+          "name": "SlideOverCard",
+          "url": "https://github.com/joogps/SlideOverCard",
+          "description": "A SwiftUI card view, made great for setup interactions.",
+          "github": {
+            "stars": 1218,
+            "lastCommitAt": "2024-03-29T20:08:03Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/joogps/SlideOverCard/assets/demo-clear-spaces.gif"
+        },
+        {
+          "name": "SwiftUI-CardStackView",
+          "url": "https://github.com/dadalar/SwiftUI-CardStackView",
+          "description": "A easy-to-use SwiftUI view for Tinder like cards on iOS, macOS & watchOS",
+          "github": {
+            "stars": 640,
+            "lastCommitAt": "2025-02-11T11:45:22Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "6"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/dadalar/SwiftUI-CardStackView/HEAD/Example/example.gif?raw=true"
+        },
+        {
+          "name": "RGStack",
+          "url": "https://github.com/terminatorover/RGStack",
+          "description": "This UI attempts to capture the Quibi Card Stack and the associated User Interaction",
+          "github": {
+            "stars": 128,
+            "lastCommitAt": "2021-03-06T04:11:43Z",
+            "license": "MIT"
+          },
+          "platforms": null,
+          "preview": "https://raw.githubusercontent.com/terminatorover/RGStack/HEAD/RGStack.gif"
+        },
+        {
+          "name": "swipeable-cards",
+          "url": "https://github.com/Volorf/swipeable-cards",
+          "description": "Swipeable Cards with SwiftUI",
+          "github": {
+            "stars": 228,
+            "lastCommitAt": "2021-07-05T07:17:00Z",
+            "license": null
+          },
+          "platforms": null,
+          "preview": "https://raw.githubusercontent.com/Volorf/swipeable-cards/HEAD/demo.gif"
+        }
+      ]
+    },
+    {
+      "name": "Chart",
+      "slug": "chart",
+      "libraries": [
+        {
+          "name": "SwiftUICharts",
+          "url": "https://github.com/mecid/SwiftUICharts",
+          "description": "A simple line and bar charting library that supports accessibility written using SwiftUI.",
+          "github": {
+            "stars": 1575,
+            "lastCommitAt": "2023-07-05T17:39:53Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "11"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "7"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/mecid/SwiftUICharts/HEAD/screenshots.png"
+        },
+        {
+          "name": "swiftui-charts",
+          "url": "https://github.com/spacenation/swiftui-charts",
+          "description": "SwiftUI Charts with custom styles",
+          "github": {
+            "stars": 812,
+            "lastCommitAt": "2021-10-06T23:45:40Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "6"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/spacenation/swiftui-charts/HEAD/Resources/customChart.png"
+        },
+        {
+          "name": "SwiftSunburstDiagram",
+          "url": "https://github.com/lludo/SwiftSunburstDiagram",
+          "description": "SwiftUI library to easily render diagrams given a tree of objects. Similar to ring chart, sunburst chart, multilevel pie chart.",
+          "github": {
+            "stars": 552,
+            "lastCommitAt": "2026-10-12T05:08:49Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "26"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "26"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "26"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "26"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/lludo/SwiftSunburstDiagram/master/Docs/diagram-icons-only.png"
+        },
+        {
+          "name": "SwiftUIFourierSeries",
+          "url": "https://github.com/simonboots/SwiftUIFourierSeries",
+          "description": "A Fourier Series visualisation written in Swift/SwiftUI",
+          "github": {
+            "stars": 254,
+            "lastCommitAt": "2021-03-05T07:19:36Z",
+            "license": null
+          },
+          "platforms": null,
+          "preview": "https://raw.githubusercontent.com/simonboots/SwiftUIFourierSeries/master/Images/sim_demo.gif"
+        },
+        {
+          "name": "Rings",
+          "url": "https://github.com/chenhaiteng/Rings",
+          "description": "Rings provides some UI with the Ring, Circle or other similar shapes.",
+          "github": {
+            "stars": 67,
+            "lastCommitAt": "2025-04-29T07:17:49Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "6"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/chenhaiteng/Rings/HEAD/Sources/Rings/Documentation.docc/Resources/RingStack.gif"
+        },
+        {
+          "name": "RHLinePlot",
+          "url": "https://github.com/aunnnn/RHLinePlot",
+          "description": "Line plot like in Robinhood app in SwiftUI",
+          "github": {
+            "stars": 282,
+            "lastCommitAt": "2020-07-24T07:19:17Z",
+            "license": "MIT"
+          },
+          "platforms": null,
+          "preview": "https://raw.githubusercontent.com/aunnnn/RHLinePlot/master/rhlineplot-demo.gif"
+        },
+        {
+          "name": "BarChart",
+          "url": "https://github.com/romanbaitaliuk/BarChart",
+          "description": "SwiftUI Bar Chart",
+          "github": {
+            "stars": 164,
+            "lastCommitAt": "2021-05-31T01:02:27Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "6"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/romanbaitaliuk/BarChart/HEAD/Resources/bar-chart-screenshot.png"
+        },
+        {
+          "name": "LightChart",
+          "url": "https://github.com/pichukov/LightChart",
+          "description": "SwiftUI charts",
+          "github": {
+            "stars": 187,
+            "lastCommitAt": "2023-07-12T06:33:46Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "6"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/pichukov/PublicAssets/master/lightChartExample.png"
+        },
+        {
+          "name": "Liveline Swift",
+          "url": "https://github.com/ParthJadhav/liveline-swift",
+          "description": "Real-time charts for telemetry and prices with scrubbing, zoom and VoiceOver.",
+          "github": {
+            "stars": 33,
+            "lastCommitAt": "2026-12-24T18:56:11Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "15"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "12"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "16"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "8"
+            },
+            {
+              "name": "visionOS",
+              "minVersion": "1"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/ParthJadhav/liveline-swift/HEAD/Media/readme/charts/line-basic-dark.png"
+        },
+        {
+          "name": "DSFSparkline",
+          "url": "https://github.com/dagronf/DSFSparkline",
+          "description": "A lightweight sparkline component for macOS, iOS and tvOS",
+          "github": {
+            "stars": 164,
+            "lastCommitAt": "2025-05-21T21:35:03Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.13"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "14"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/dagronf/dagronf.github.io/master/art/projects/DSFSparkline/reportview.png"
+        },
+        {
+          "name": "ChartView",
+          "url": "https://github.com/AppPear/ChartView",
+          "description": "ChartView made in SwiftUI",
+          "github": {
+            "stars": 5649,
+            "lastCommitAt": "2026-03-02T08:41:32Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "6"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/AppPear/ChartView/HEAD/Resources/linevid2.gif"
+        }
+      ]
+    },
+    {
+      "name": "Carousel",
+      "slug": "carousel",
+      "libraries": [
+        {
+          "name": "ACarousel",
+          "url": "https://github.com/JWAutumn/ACarousel",
+          "description": "A carousel view for SwiftUI",
+          "github": {
+            "stars": 537,
+            "lastCommitAt": "2021-10-12T01:52:02Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "11"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/JWAutumn/ACarousel/HEAD/Resource/iPhoneDemo.gif"
+        }
+      ]
+    },
+    {
+      "name": "Clock",
+      "slug": "clock",
+      "libraries": [
+        {
+          "name": "SwiftClockUI",
+          "url": "https://github.com/renaudjenny/SwiftClockUI",
+          "description": "SwiftUI library to display a clock. You can move the arms to change the time, change the style of the clock and customise some configurations.",
+          "github": {
+            "stars": 304,
+            "lastCommitAt": "2023-03-05T10:09:15Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/renaudjenny/SwiftClockUI/HEAD/docs/assets/ClockViewClassic.png"
+        },
+        {
+          "name": "SwiftClockKit",
+          "url": "https://github.com/ibvildthings/SwiftClockKit",
+          "description": "SwiftClockKit lets you effortlessly add beautiful, customizable clock faces to your iOS apps with just a few lines of code.",
+          "github": {
+            "stars": 4,
+            "lastCommitAt": "2025-11-12T15:20:24Z",
+            "license": null
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "17"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "11"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/ibvildthings/SwiftClockKit/HEAD/Screenshots/braun-light.gif"
+        }
+      ]
+    },
+    {
+      "name": "Collection",
+      "slug": "collection",
+      "libraries": [
+        {
+          "name": "ASCollectionView",
+          "url": "https://github.com/apptekstudios/ASCollectionView",
+          "description": "A SwiftUI collection view with support for custom layouts, preloading, and more.",
+          "github": {
+            "stars": 1376,
+            "lastCommitAt": "2022-11-03T23:29:51Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "11"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/apptekstudios/ASCollectionView/HEAD/readmeAssets/demo1.jpeg"
+        }
+      ]
+    },
+    {
+      "name": "Color",
+      "slug": "color",
+      "libraries": [
+        {
+          "name": "ColorPickerRing",
+          "url": "https://github.com/hendriku/ColorPicker",
+          "description": "Simple color picker. Looks like a wheel. Plain SwiftUI",
+          "github": {
+            "stars": 77,
+            "lastCommitAt": "2020-08-27T15:07:19Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            }
+          ],
+          "preview": "https://user-images.githubusercontent.com/8998518/78367183-f6531780-75c1-11ea-8829-f288241c0d49.gif"
+        },
+        {
+          "name": "DynamicColor",
+          "url": "https://github.com/yannickl/DynamicColor",
+          "description": "Yet another extension to manipulate colors easily in Swift and SwiftUI",
+          "github": {
+            "stars": 3072,
+            "lastCommitAt": "2020-07-16T12:19:01Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "11"
+            }
+          ],
+          "preview": "https://yannickloriot.com/resources/dynamiccolor-sample-screenshot.png"
+        },
+        {
+          "name": "SwiftUIColourWheel",
+          "url": "https://github.com/Priva28/SwiftUIColourWheel",
+          "description": "A colour wheel made all in SwiftUI",
+          "github": {
+            "stars": 84,
+            "lastCommitAt": "2020-06-12T07:18:59Z",
+            "license": null
+          },
+          "platforms": null,
+          "preview": "https://raw.githubusercontent.com/Priva28/SwiftUIColourWheel/master/preview.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Confetti",
+      "slug": "confetti",
+      "libraries": [
+        {
+          "name": "ConfettiView",
+          "url": "https://github.com/ziligy/ConfettiView",
+          "description": "a Confetti View for SwiftUI",
+          "github": {
+            "stars": 135,
+            "lastCommitAt": "2021-01-26T20:24:12Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "11"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/ziligy/ConfettiView/master/docs/assets/example.gif"
+        },
+        {
+          "name": "ConfettiSwiftUI",
+          "url": "https://github.com/simibac/ConfettiSwiftUI",
+          "description": "SwiftUI Package for Configurable Confetti Animation",
+          "github": {
+            "stars": 2475,
+            "lastCommitAt": "2026-01-05T21:41:19Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "11"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "7"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/simibac/ConfettiSwiftUI/HEAD/Gifs/native_default_iphone.png"
+        },
+        {
+          "name": "SPConfetti",
+          "url": "https://github.com/ivanvorobei/SPConfetti",
+          "description": "Show the confetti only when the user is having fun, and if not having fun, don't show it",
+          "github": {
+            "stars": 309,
+            "lastCommitAt": "2024-03-20T13:39:06Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "11"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "11"
+            }
+          ],
+          "preview": null
+        }
+      ]
+    },
+    {
+      "name": "CoreData",
+      "slug": "coredata",
+      "libraries": [
+        {
+          "name": "PredicateKit",
+          "url": "https://github.com/ftchirou/PredicateKit",
+          "description": "PredicateKit allows Swift developers to write expressive and type-safe predicates for CoreData using key-paths, comparisons and logical operators, literal values, and functions.",
+          "github": {
+            "stars": 409,
+            "lastCommitAt": "2024-04-05T18:16:50Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "11"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "11"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "5"
+            }
+          ],
+          "preview": "https://dl.dropboxusercontent.com/s/h8yeg34jb68vxfy/predicate-kit.png"
+        },
+        {
+          "name": "SwiftDB",
+          "url": "https://github.com/vmanot/SwiftDB",
+          "description": "A modern database abstraction layer, batteries included.",
+          "github": {
+            "stars": 339,
+            "lastCommitAt": "2025-08-06T07:53:23Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "16"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "16"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "9"
+            }
+          ],
+          "preview": null
+        }
+      ]
+    },
+    {
+      "name": "Debug",
+      "slug": "debug",
+      "libraries": [
+        {
+          "name": "LocalConsole",
+          "url": "https://github.com/duraidabdul/LocalConsole",
+          "description": "In-app console and debug tools for iOS developers",
+          "github": {
+            "stars": 827,
+            "lastCommitAt": "2022-12-04T23:19:33Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/duraidabdul/Demos/main/Demo_Pan.gif"
+        },
+        {
+          "name": "EnvironmentOverrides",
+          "url": "https://github.com/nalexn/EnvironmentOverrides",
+          "description": "QA assistant for a SwiftUI app: change the color scheme, accessibility settings, and localization on the fly!",
+          "github": {
+            "stars": 340,
+            "lastCommitAt": "2021-08-02T09:26:43Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/nalexn/blob_files/master/images/EnvironmentOverrides.gif"
+        }
+      ]
+    },
+    {
+      "name": "Extensions",
+      "slug": "extensions",
+      "libraries": [
+        {
+          "name": "SwiftUIX",
+          "url": "https://github.com/SwiftUIX/SwiftUIX",
+          "description": "An extension to the standard SwiftUI library.",
+          "github": {
+            "stars": 8214,
+            "lastCommitAt": "2026-08-20T13:13:16Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "11"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "6"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "ViewCondition",
+          "url": "https://github.com/tokijh/ViewCondition",
+          "description": "Super sweet syntactic sugar for SwiftUI.View initializers.",
+          "github": {
+            "stars": 105,
+            "lastCommitAt": "2021-09-30T14:28:26Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "6"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "MijickTimer",
+          "url": "https://github.com/Mijick/Timer",
+          "description": "Modern API for Timer",
+          "github": {
+            "stars": 203,
+            "lastCommitAt": "2025-05-14T15:27:20Z",
+            "license": "Apache-2.0"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "visionOS",
+              "minVersion": "1"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/Mijick/Assets/main/Timer/GIFs/Timer-1.gif"
+        },
+        {
+          "name": "SwiftSafeUI",
+          "url": "https://github.com/BaherTamer/SwiftSafeUI",
+          "description": "Encapsulates your SwiftUI deprecation handling logic.",
+          "github": {
+            "stars": 38,
+            "lastCommitAt": "2025-07-16T19:15:59Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            }
+          ],
+          "preview": "https://github.com/user-attachments/assets/7383a58d-fdf8-4a03-a1e0-1b3b1c811f22"
+        }
+      ]
+    },
+    {
+      "name": "Feedback",
+      "slug": "feedback",
+      "libraries": [
+        {
+          "name": "WishKit",
+          "url": "https://github.com/wishkit/wishkit-ios",
+          "description": "In-app feature request and feedback board where users submit and vote on features",
+          "github": {
+            "stars": 200,
+            "lastCommitAt": "2026-10-06T19:29:34Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "16"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "17"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "10"
+            },
+            {
+              "name": "visionOS",
+              "minVersion": "1"
+            }
+          ],
+          "preview": null
+        }
+      ]
+    },
+    {
+      "name": "Game",
+      "slug": "game",
+      "libraries": [
+        {
+          "name": "OctopusKit",
+          "url": "https://github.com/InvadingOctopus/octopuskit",
+          "description": "2D ECS game engine in 100% Swift + SwiftUI for iOS, macOS, tvOS",
+          "github": {
+            "stars": 490,
+            "lastCommitAt": "2024-06-19T10:13:48Z",
+            "license": "Apache-2.0"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "17"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "17"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/InvadingOctopus/octopuskit/develop/QuickStart/Images/OctopusKitQuickStartDemo.gif"
+        }
+      ]
+    },
+    {
+      "name": "Gradient",
+      "slug": "gradient",
+      "libraries": [
+        {
+          "name": "IrregularGradient",
+          "url": "https://github.com/joogps/IrregularGradient",
+          "description": "Create animated irregular gradients in SwiftUI",
+          "github": {
+            "stars": 231,
+            "lastCommitAt": "2024-02-22T18:22:26Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "6"
+            },
+            {
+              "name": "visionOS",
+              "minVersion": "1"
+            }
+          ],
+          "preview": null
+        }
+      ]
+    },
+    {
+      "name": "Grid",
+      "slug": "grid",
+      "libraries": [
+        {
+          "name": "BSZoomGridScrollView",
+          "url": "https://github.com/boraseoksoon/BSZoomGridScrollView",
+          "description": "Fun GridScrollView written in SwiftUI + Combine, bridging between UIKit",
+          "github": {
+            "stars": 159,
+            "lastCommitAt": "2021-04-06T20:43:19Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": "https://media.giphy.com/media/gF23Vtbn9bCTosr1yn/giphy.gif"
+        },
+        {
+          "name": "FlowStack",
+          "url": "https://github.com/johnsusek/FlowStack",
+          "description": "A grid layout view for SwiftUI",
+          "github": {
+            "stars": 149,
+            "lastCommitAt": "2020-07-22T21:26:24Z",
+            "license": null
+          },
+          "platforms": [],
+          "preview": "https://user-images.githubusercontent.com/611996/60149560-b7727480-979a-11e9-8759-cc9ec2eea01b.png"
+        },
+        {
+          "name": "WaterfallGrid",
+          "url": "https://github.com/paololeonardi/WaterfallGrid",
+          "description": "A waterfall grid layout view for SwiftUI.",
+          "github": {
+            "stars": 2660,
+            "lastCommitAt": "2024-07-25T22:20:42Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "6"
+            },
+            {
+              "name": "visionOS",
+              "minVersion": "1"
+            }
+          ],
+          "preview": "https://paololeonardi.github.io/waterfallgrid/resources/demo1.png"
+        },
+        {
+          "name": "QGrid",
+          "url": "https://github.com/Q-Mobile/QGrid",
+          "description": "🎛 QGrid: The missing SwiftUI collection view.",
+          "github": {
+            "stars": 1646,
+            "lastCommitAt": "2020-08-05T19:44:44Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/Q-Mobile/QGrid/HEAD/QGridTestApp/Screenshots/People3.png"
+        },
+        {
+          "name": "GridStack",
+          "url": "https://github.com/pietropizzi/GridStack",
+          "description": "A flexible grid layout view for SwiftUI",
+          "github": {
+            "stars": 657,
+            "lastCommitAt": "2022-02-21T13:56:07Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "6"
+            }
+          ],
+          "preview": "https://user-images.githubusercontent.com/410305/61183368-de58f380-a640-11e9-9025-1c174c040c6e.png"
+        },
+        {
+          "name": "Micro",
+          "url": "https://github.com/onmyway133/Micro",
+          "description": "Fast diffing and type safe SwiftUI style data source for UICollectionView",
+          "github": {
+            "stars": 77,
+            "lastCommitAt": "2020-06-11T06:25:19Z",
+            "license": "Other"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "8"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/onmyway133/Micro/HEAD/Screenshots/demo.gif"
+        },
+        {
+          "name": "Grid",
+          "url": "https://github.com/exyte/Grid",
+          "description": "The most powerful Grid container missed in SwiftUI",
+          "github": {
+            "stars": 2130,
+            "lastCommitAt": "2026-11-06T09:50:48Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "14"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/exyte/Grid/media/Assets/calc-animation-mock-iPhone-XS-Max.gif"
+        },
+        {
+          "name": "MijickGridView",
+          "url": "https://github.com/Mijick/GridView",
+          "description": "Easy Grids with SwiftUI",
+          "github": {
+            "stars": 124,
+            "lastCommitAt": "2025-05-14T15:38:43Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/Mijick/Assets/main/GridView/GIFs/GridView.gif"
+        },
+        {
+          "name": "SDFlowLayout",
+          "url": "https://github.com/sanhee16/SDFlowLayout",
+          "description": "Flow Layout for iOS 14+ with SwiftUI",
+          "github": {
+            "stars": 5,
+            "lastCommitAt": "2024-11-07T12:10:56Z",
+            "license": null
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "11"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/sanhee16/SDFlowLayout/HEAD/Resources/Sample.png"
+        }
+      ]
+    },
+    {
+      "name": "Image",
+      "slug": "image",
+      "libraries": [
+        {
+          "name": "AnimatedImage",
+          "url": "https://github.com/krzyzanowskim/SwiftUI.AnimatedImage",
+          "description": "SwiftUI AnimatedImage View",
+          "github": {
+            "stars": 57,
+            "lastCommitAt": "2021-07-31T00:53:11Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "SDWebImageSwiftUI",
+          "url": "https://github.com/SDWebImage/SDWebImageSwiftUI",
+          "description": "SwiftUI Image loading and Animation framework powered by SDWebImage",
+          "github": {
+            "stars": 2564,
+            "lastCommitAt": "2026-02-25T06:43:20Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "11"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "7"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/SDWebImage/SDWebImageSwiftUI/master/Example/Screenshot/Demo-iOS.jpg"
+        },
+        {
+          "name": "url-image",
+          "url": "https://github.com/dmytro-anokhin/url-image",
+          "description": "AsyncImage before iOS 15. Lightweight, pure SwiftUI Image view, that displays an image downloaded from URL, with auxiliary views and local cache.",
+          "github": {
+            "stars": 1153,
+            "lastCommitAt": "2021-12-17T02:47:35Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "12"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.13"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "12"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "4"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "Longinus",
+          "url": "https://github.com/KittenYang/Longinus",
+          "description": "A pure Swift high-performance asynchronous image loading framework.",
+          "github": {
+            "stars": 326,
+            "lastCommitAt": "2022-12-03T10:35:59Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "10"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "NukeUI",
+          "url": "https://github.com/kean/NukeUI",
+          "description": "Lazy image loading for SwiftUI",
+          "github": {
+            "stars": 25,
+            "lastCommitAt": "2022-10-01T14:11:25Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "12"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.14"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "12"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "5"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "SwURL",
+          "url": "https://github.com/cmtrounce/SwURL",
+          "description": "Lightweight asynchronous image loading in SwiftUI. Fetch and display images from URLs.",
+          "github": {
+            "stars": 199,
+            "lastCommitAt": "2023-07-06T21:28:13Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "CachedAsyncImage",
+          "url": "https://github.com/lorenzofiamingo/SwiftUI-CachedAsyncImage",
+          "description": "🗃️ The simplest way to add cache to your AsyncImage.",
+          "github": {
+            "stars": 712,
+            "lastCommitAt": "2026-07-01T10:07:15Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "6"
+            },
+            {
+              "name": "visionOS",
+              "minVersion": "1"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "swiftui-image-viewer",
+          "url": "https://github.com/Jake-Short/swiftui-image-viewer",
+          "description": "Image viewer built in SwiftUI for both local and remote images",
+          "github": {
+            "stars": 496,
+            "lastCommitAt": "2021-03-31T21:29:30Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": "https://media2.giphy.com/media/LSKUWsW9KogOLIS2ZS/giphy.gif?cid=4d1e4f29cacda6de9a149bb9b7a2717faec03a9ebd6d5fdd&rid=giphy.gif"
+        },
+        {
+          "name": "CropImage",
+          "url": "https://github.com/laosb/CropImage",
+          "description": "A pure SwiftUI view where user can move and resize an image to a pre-defined size.",
+          "github": {
+            "stars": 14,
+            "lastCommitAt": "2024-12-24T06:18:08Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "visionOS",
+              "minVersion": "1"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/laosb/CropImage/HEAD/Sources/CropImage/Documentation.docc/Resources/macos.png"
+        }
+      ]
+    },
+    {
+      "name": "List",
+      "slug": "list",
+      "libraries": [
+        {
+          "name": "AdvancedList",
+          "url": "https://github.com/crelies/AdvancedList",
+          "description": "Advanced List View for SwiftUI with pagination & different states",
+          "github": {
+            "stars": 301,
+            "lastCommitAt": "2022-06-06T19:13:41Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "EmptyList",
+          "url": "https://github.com/Toni77777/EmptyList",
+          "description": "EmptyList - List(SwiftUI) supports displaying Empty ListView for empty state",
+          "github": {
+            "stars": 7,
+            "lastCommitAt": "2020-07-13T11:58:38Z",
+            "license": "MIT"
+          },
+          "platforms": null,
+          "preview": "https://raw.githubusercontent.com/Toni77777/EmptyList/HEAD/Assets/countries_iphone11.png"
+        },
+        {
+          "name": "SwipeCell",
+          "url": "https://github.com/EnesKaraosman/SwipeCell",
+          "description": "Swipe Left2Right & Right2Left, pure SwiftUI implementation",
+          "github": {
+            "stars": 275,
+            "lastCommitAt": "2026-11-04T04:21:33Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/EnesKaraosman/SwipeCell/master/Sources/SwipeCell/Resources/swipe_cell_both.png"
+        }
+      ]
+    },
+    {
+      "name": "Loading Indicator",
+      "slug": "loading-indicator",
+      "libraries": [
+        {
+          "name": "ActivityIndicatorView",
+          "url": "https://github.com/exyte/ActivityIndicatorView",
+          "description": "A number of preset loading indicators created with SwiftUI",
+          "github": {
+            "stars": 1681,
+            "lastCommitAt": "2026-11-06T10:01:22Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "15"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "12"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "15"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "8"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/exyte/media/master/ActivityIndicatorView/demo.gif"
+        },
+        {
+          "name": "TTProgressHUD",
+          "url": "https://github.com/honkmaster/TTProgressHUD",
+          "description": "TTProgressHUD is a light weight HUD written in SwiftUI meant to display the progress of an ongoing task on iOS",
+          "github": {
+            "stars": 245,
+            "lastCommitAt": "2022-05-31T10:06:36Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/honkmaster/TTProgressHUD/master/Sample.jpg"
+        },
+        {
+          "name": "LoaderUI",
+          "url": "https://github.com/ninjaprox/LoaderUI",
+          "description": "NVActivityIndicatorView implemented in SwiftUI",
+          "github": {
+            "stars": 245,
+            "lastCommitAt": "2026-06-28T07:36:09Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/ninjaprox/LoaderUI/master/Demo.gif"
+        },
+        {
+          "name": "JGProgressHUD-SwiftUI",
+          "url": "https://github.com/JonasGessner/JGProgressHUD-SwiftUI",
+          "description": "Easily show HUDs with SwiftUI! Lightweight SwiftUI wrapper for JGProgressHUD for iOS, tvOS, Catalyst",
+          "github": {
+            "stars": 124,
+            "lastCommitAt": "2020-10-20T21:54:49Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "14"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/JonasGessner/JGProgressHUD/master/Examples/Screenshots/Presentation.png"
+        },
+        {
+          "name": "iActivityIndicator",
+          "url": "https://github.com/MojtabaHs/iActivityIndicator",
+          "description": "A Native SwiftUI Activity Indicator Pack",
+          "github": {
+            "stars": 98,
+            "lastCommitAt": "2024-08-12T07:33:21Z",
+            "license": null
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            }
+          ],
+          "preview": "https://i.sstatic.net/kVFyr.gif"
+        },
+        {
+          "name": "ThinkingOrbs",
+          "url": "https://github.com/haplollc/ThinkingOrbs",
+          "description": "Dotted, honestly-3D loading indicators for AI and agent interfaces. Nine hand-tuned designs in two tuned sizes.",
+          "github": {
+            "stars": 448,
+            "lastCommitAt": "2026-11-06T00:49:56Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "17"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "17"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "10"
+            },
+            {
+              "name": "visionOS",
+              "minVersion": "1"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/haplollc/ThinkingOrbs/HEAD/assets/designs/working-regular-light.gif"
+        },
+        {
+          "name": "ProcessingField",
+          "url": "https://github.com/haplollc/ProcessingField",
+          "description": "A progress field: a grid of marks whose sizes describe one soft shape that drifts, folds and breathes while the app is busy.",
+          "github": {
+            "stars": 45,
+            "lastCommitAt": "2026-11-06T00:29:08Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "15"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "12"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "15"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "8"
+            },
+            {
+              "name": "visionOS",
+              "minVersion": "1"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/haplollc/ProcessingField/HEAD/Docs/demo.gif"
+        }
+      ]
+    },
+    {
+      "name": "Markdown",
+      "slug": "markdown",
+      "libraries": [
+        {
+          "name": "Parma",
+          "url": "https://github.com/dasautoooo/Parma",
+          "description": "A SwiftUI view for displaying Markdown with customizable appearances.",
+          "github": {
+            "stars": 796,
+            "lastCommitAt": "2021-05-18T15:54:23Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "7"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "MarkdownUI",
+          "url": "https://github.com/gonzalezreal/MarkdownUI",
+          "description": "Render Markdown text in SwiftUI",
+          "github": {
+            "stars": 3947,
+            "lastCommitAt": "2025-12-28T07:33:47Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "15"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "12"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "15"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "8"
+            },
+            {
+              "name": "Mac Catalyst",
+              "minVersion": "15"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/gonzalezreal/MarkdownUI/HEAD/Sources/MarkdownUI/Documentation.docc/Resources/MarkdownUI@2x.png"
+        },
+        {
+          "name": "MDText",
+          "url": "https://github.com/Lambdo-Labs/MDText",
+          "description": "s a markdown render library built in and for SwiftUI",
+          "github": {
+            "stars": 132,
+            "lastCommitAt": "2020-07-13T16:10:32Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "SwiftDown",
+          "url": "https://github.com/qeude/SwiftDown",
+          "description": "A themable markdown editor component for your SwiftUI apps.",
+          "github": {
+            "stars": 566,
+            "lastCommitAt": "2024-02-19T08:40:08Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "12"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/qeude/SwiftDown/HEAD/resources/demo.gif"
+        }
+      ]
+    },
+    {
+      "name": "Map",
+      "slug": "map",
+      "libraries": [
+        {
+          "name": "InteractiveMap",
+          "url": "https://github.com/grandsir/InteractiveMap",
+          "description": "A Library to draw interactive maps and SVGs in SwiftUI",
+          "github": {
+            "stars": 120,
+            "lastCommitAt": "2023-12-06T10:00:20Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/grandsir/InteractiveMap/HEAD/Assets/interactiveMap.png"
+        },
+        {
+          "name": "DotGlobe",
+          "url": "https://github.com/inventhq/dot-globe",
+          "description": "A Library to that draws a dotted earth map to a globe and allows you to interract with it",
+          "github": {
+            "stars": 128,
+            "lastCommitAt": "2023-08-22T10:36:23Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "12"
+            }
+          ],
+          "preview": "https://github.com/inventhq/dot-globe/assets/69051988/44fd8847-66ea-43ca-84dd-1865a6ddb53b"
+        },
+        {
+          "name": "ImmersiveMap",
+          "url": "https://github.com/artembobkin/ImmersiveMap",
+          "description": "A native Swift + Metal vector-tile map engine for SwiftUI with a 3D globe, starfield and labels",
+          "github": {
+            "stars": 298,
+            "lastCommitAt": "2026-12-25T07:24:14Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "18"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "15"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/artembobkin/ImmersiveMap/HEAD/Assets/readme-globe-europe.avif"
+        },
+        {
+          "name": "ClayGlobe",
+          "url": "https://github.com/haplollc/ClayGlobe",
+          "description": "A claymorphic 3D globe that plants a waving flag on every country you visit.",
+          "github": {
+            "stars": 36,
+            "lastCommitAt": "2026-11-06T01:04:02Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "17"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/haplollc/ClayGlobe/HEAD/assets/demo.gif"
+        }
+      ]
+    },
+    {
+      "name": "Messaging",
+      "slug": "messaging",
+      "libraries": [
+        {
+          "name": "swiftui-messaging-ui",
+          "url": "https://github.com/FluidGroup/swiftui-messaging-ui",
+          "description": "A SwiftUI chat UI component with stable prepending for loading older messages without scroll jumps.",
+          "github": {
+            "stars": 92,
+            "lastCommitAt": "2026-06-24T10:12:01Z",
+            "license": "Apache-2.0"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "17"
+            }
+          ],
+          "preview": "https://github.com/user-attachments/assets/e21ff76e-5b39-45b2-b13b-c608d15414e7"
+        }
+      ]
+    },
+    {
+      "name": "Menu",
+      "slug": "menu",
+      "libraries": [
+        {
+          "name": "SideMenu",
+          "url": "https://github.com/akardas16/SideMenu",
+          "description": "This repository shows Side Menu written with SwiftUI",
+          "github": {
+            "stars": 51,
+            "lastCommitAt": "2022-10-08T09:08:59Z",
+            "license": null
+          },
+          "platforms": [],
+          "preview": "https://user-images.githubusercontent.com/28716129/185779303-b833211b-07e0-4bc5-b01a-723352ccf49b.gif"
+        }
+      ]
+    },
+    {
+      "name": "Navigation",
+      "slug": "navigation",
+      "libraries": [
+        {
+          "name": "Coordinator",
+          "url": "https://github.com/SwiftUIX/Coordinator",
+          "description": "A declarative navigation API for SwiftUI.",
+          "github": {
+            "stars": 299,
+            "lastCommitAt": "2024-08-22T05:50:59Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "6"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "FlowStacks",
+          "url": "https://github.com/johnpatrickmorgan/FlowStacks",
+          "description": "FlowStacks allows you to hoist SwiftUI navigation and presentation state into a Coordinator",
+          "github": {
+            "stars": 969,
+            "lastCommitAt": "2025-10-10T23:18:06Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "11"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "7"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "SwiftUIRouter",
+          "url": "https://github.com/frzi/SwiftUIRouter",
+          "description": "Path based routing in SwiftUI",
+          "github": {
+            "stars": 949,
+            "lastCommitAt": "2024-08-01T15:56:09Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "11"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "7"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "Swift Composable Navigator",
+          "url": "https://github.com/Bahn-X/swift-composable-navigator",
+          "description": "An open source library for building deep-linkable SwiftUI applications with composition, testing and ergonomics in mind",
+          "github": {
+            "stars": 590,
+            "lastCommitAt": "2022-02-18T20:36:34Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "6"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/Bahn-X/swift-composable-navigator/HEAD/Documentation/exampleapp.gif"
+        },
+        {
+          "name": "stinsen",
+          "url": "https://github.com/rundfunk47/stinsen",
+          "description": "Coordinators in SwiftUI. Simple, powerful and elegant.",
+          "github": {
+            "stars": 953,
+            "lastCommitAt": "2026-03-28T07:03:27Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "7"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/rundfunk47/stinsen/HEAD/Images/stinsenapp-ios.gif"
+        },
+        {
+          "name": "NavigationStack",
+          "url": "https://github.com/matteopuc/swiftui-navigation-stack",
+          "description": "An alternative SwiftUI NavigationView implementing classic stack-based navigation giving also some more control on animations and programmatic navigation.",
+          "github": {
+            "stars": 1003,
+            "lastCommitAt": "2022-12-05T12:51:29Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "6"
+            }
+          ],
+          "preview": "https://user-images.githubusercontent.com/5569047/71903303-12cae980-3164-11ea-939e-f2abcd869484.gif"
+        },
+        {
+          "name": "NavigationKit",
+          "url": "https://github.com/rebeloper/NavigationKit",
+          "description": "SwiftUI navigation done right",
+          "github": {
+            "stars": 226,
+            "lastCommitAt": "2026-03-22T09:17:34Z",
+            "license": null
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "Router",
+          "url": "https://github.com/1amageek/Router",
+          "description": "Router is a library that assists with SwiftUI view transitions.",
+          "github": {
+            "stars": 75,
+            "lastCommitAt": "2021-02-13T07:03:02Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "MijickNavigattie",
+          "url": "https://github.com/Mijick/Navigattie",
+          "description": "Easy navigation with SwiftUI",
+          "github": {
+            "stars": 319,
+            "lastCommitAt": "2025-05-14T15:36:53Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "15"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/Mijick/Assets/main/NavigationView/GIFs/NavigationView-1.gif"
+        }
+      ]
+    },
+    {
+      "name": "Pages",
+      "slug": "pages",
+      "libraries": [
+        {
+          "name": "SwiftUIPager",
+          "url": "https://github.com/fermoya/SwiftUIPager",
+          "description": "Native Pager in SwiftUI",
+          "github": {
+            "stars": 1471,
+            "lastCommitAt": "2023-09-01T08:17:46Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "6"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/fermoya/SwiftUIPager/HEAD/resources/usage/example-of-usage.gif"
+        },
+        {
+          "name": "ConcentricOnboarding",
+          "url": "https://github.com/exyte/ConcentricOnboarding",
+          "description": "SwiftUI library for a walkthrough or onboarding flow with tap actions",
+          "github": {
+            "stars": 1572,
+            "lastCommitAt": "2026-07-08T08:22:38Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/exyte/media/master/ConcentricOnboarding/demo.gif"
+        },
+        {
+          "name": "Pages",
+          "url": "https://github.com/nachonavarro/Pages",
+          "description": "A lightweight, paging view solution for SwiftUI",
+          "github": {
+            "stars": 883,
+            "lastCommitAt": "2025-12-30T17:33:36Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/nachonavarro/PagesDemo/master/Screenshots/art-demo.gif"
+        },
+        {
+          "name": "fredyshox/PageView",
+          "url": "https://github.com/fredyshox/PageView",
+          "description": "SwiftUI view enabling navigation between pages of content, imitating the behaviour of UIPageViewController for iOS and watchOS",
+          "github": {
+            "stars": 653,
+            "lastCommitAt": "2023-03-11T22:53:50Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "7"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/fredyshox/PageView/HEAD/Images/PageViews_watchOS.png"
+        },
+        {
+          "name": "PagerTabStripView",
+          "url": "https://github.com/xmartlabs/PagerTabStripView",
+          "description": "Elegant Pager View fully written in pure SwiftUI",
+          "github": {
+            "stars": 845,
+            "lastCommitAt": "2025-02-26T17:00:21Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "16"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/xmartlabs/PagerTabStripView/HEAD/Example/Media/twitterStyleExample.gif"
+        }
+      ]
+    },
+    {
+      "name": "Payment",
+      "slug": "payment",
+      "libraries": [
+        {
+          "name": "TypeYouCard",
+          "url": "https://github.com/alexejn/TypeYouCard",
+          "description": "SwiftUI Paycard form",
+          "github": {
+            "stars": 444,
+            "lastCommitAt": "2020-01-16T14:22:38Z",
+            "license": null
+          },
+          "platforms": null,
+          "preview": null
+        }
+      ]
+    },
+    {
+      "name": "Permission",
+      "slug": "permission",
+      "libraries": [
+        {
+          "name": "PermissionsSwiftUI",
+          "url": "https://github.com/jevonmao/PermissionsSwiftUI",
+          "description": "A SwiftUI package to beautifully display and handle permissions.",
+          "github": {
+            "stars": 1574,
+            "lastCommitAt": "2024-02-26T20:53:56Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/jevonmao/PermissionsSwiftUI/main/Resources/Main-screenshot.png"
+        }
+      ]
+    },
+    {
+      "name": "Photo Picker",
+      "slug": "photo-picker",
+      "libraries": [
+        {
+          "name": "PhotoLibraryPicker",
+          "url": "https://github.com/moifort/swiftUI-photo-library-picker",
+          "description": "Photo Library Picker for SwiftUI",
+          "github": {
+            "stars": 68,
+            "lastCommitAt": "2021-02-20T14:52:30Z",
+            "license": null
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/moifort/swiftUI-photo-library-picker/HEAD/static/sample.png"
+        },
+        {
+          "name": "MediaPicker",
+          "url": "https://github.com/exyte/mediapicker",
+          "description": "Customizable media picker written with SwiftUI",
+          "github": {
+            "stars": 493,
+            "lastCommitAt": "2026-11-06T09:48:36Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "17"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/exyte/media/master/MediaPicker/2.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Picker",
+      "slug": "picker",
+      "libraries": [
+        {
+          "name": "SwiftUIWheelPicker",
+          "url": "https://github.com/GGJJack/SwiftUIWheelPicker",
+          "description": "Custom horizontal wheel picker for SwiftUI",
+          "github": {
+            "stars": 151,
+            "lastCommitAt": "2022-02-11T01:57:17Z",
+            "license": "MIT"
+          },
+          "platforms": null,
+          "preview": "https://raw.githubusercontent.com/GGJJack/SwiftUIWheelPicker/master/img/basic.gif"
+        }
+      ]
+    },
+    {
+      "name": "Preview",
+      "slug": "preview",
+      "libraries": [
+        {
+          "name": "PreviewDevice",
+          "url": "https://github.com/Toni77777/PreviewDevice",
+          "description": "PreviewDevice - library with elegant syntax for Preview Device in SwiftUI",
+          "github": {
+            "stars": 51,
+            "lastCommitAt": "2024-11-02T20:26:21Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "6"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/Toni77777/PreviewDevice/HEAD/Assets/Iphone12ColorSchemes.png"
+        },
+        {
+          "name": "PreviewView",
+          "url": "https://github.com/theoriginalbit/PreviewView",
+          "description": "Make use of SwiftUI Previews for UIKit",
+          "github": {
+            "stars": 145,
+            "lastCommitAt": "2024-05-19T03:10:39Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "11"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "SafePreviewDevice",
+          "url": "https://github.com/posix88/SafePreviewDevice",
+          "description": "Safe and fast access to SwiftUI PreviewDevice.",
+          "github": {
+            "stars": 12,
+            "lastCommitAt": "2022-01-17T14:05:31Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "6"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "FigmaPreviewSwiftUI",
+          "url": "https://github.com/eDeniska/figma-preview-swiftui",
+          "description": "Figma component preview for your SwiftUI views",
+          "github": {
+            "stars": 60,
+            "lastCommitAt": "2021-05-21T11:20:12Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "7"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "Gala",
+          "url": "https://github.com/finestructure/Gala",
+          "description": "Create SwiftUI preview variants for macOS, iOS, tvOS, and watchOS with ease",
+          "github": {
+            "stars": 87,
+            "lastCommitAt": "2020-08-21T21:04:25Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "6"
+            }
+          ],
+          "preview": "https://f000.backblazeb2.com/file/finestructure-public-images/posts/gala%20demo.png"
+        }
+      ]
+    },
+    {
+      "name": "QRCode",
+      "slug": "qrcode",
+      "libraries": [
+        {
+          "name": "CarBode",
+          "url": "https://github.com/heart/CarBode-Barcode-Scanner-For-SwiftUI",
+          "description": "CarBode : Free & Opensource barcode scanner & generator for SwiftUI",
+          "github": {
+            "stars": 302,
+            "lastCommitAt": "2025-05-06T04:01:31Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/heart/CarBode-Barcode-Scanner-For-SwiftUI/master/logo/demo.gif"
+        }
+      ]
+    },
+    {
+      "name": "Ratings",
+      "slug": "ratings",
+      "libraries": [
+        {
+          "name": "StarRating",
+          "url": "https://github.com/dkk/StarRating",
+          "description": "A customizable star rating control",
+          "github": {
+            "stars": 29,
+            "lastCommitAt": "2022-11-29T16:52:03Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/dkk/StarRating/HEAD/example.png?raw=true"
+        }
+      ]
+    },
+    {
+      "name": "Search",
+      "slug": "search",
+      "libraries": [
+        {
+          "name": "ShopSavvy",
+          "url": "https://github.com/shopsavvy/swiftui-shopsavvy",
+          "description": "SwiftUI views and @Observable view models for product search, price comparison, and deal discovery",
+          "github": {
+            "stars": 0,
+            "lastCommitAt": "2026-04-03T07:35:19Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "17"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "17"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "10"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "SwiftlySearch",
+          "url": "https://github.com/thislooksfun/SwiftlySearch",
+          "description": "A small, lightweight UISearchController wrapper for SwiftUI",
+          "github": {
+            "stars": 218,
+            "lastCommitAt": "2021-06-08T02:53:35Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": null
+        }
+      ]
+    },
+    {
+      "name": "Settings",
+      "slug": "settings",
+      "libraries": [
+        {
+          "name": "RRSettingsKit",
+          "url": "https://github.com/rryam/RRSettingsKit",
+          "description": "A beautiful customizable settings screen created in SwiftUI",
+          "github": {
+            "stars": 148,
+            "lastCommitAt": "2026-12-22T02:35:12Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "15"
+            }
+          ],
+          "preview": null
+        }
+      ]
+    },
+    {
+      "name": "State",
+      "slug": "state",
+      "libraries": [
+        {
+          "name": "Pigeon",
+          "url": "https://github.com/fmo91/Pigeon",
+          "description": "Async state management for SwiftUI",
+          "github": {
+            "stars": 433,
+            "lastCommitAt": "2020-11-23T14:03:12Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "Verge",
+          "url": "https://github.com/VergeGroup/Verge",
+          "description": "Verge is a very tunable state-management engine on iOS App",
+          "github": {
+            "stars": 814,
+            "lastCommitAt": "2026-12-14T14:19:38Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "16"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "6"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "SwiftDux",
+          "url": "https://github.com/StevenLambion/SwiftDux",
+          "description": "Predictable state management for SwiftUI applications.",
+          "github": {
+            "stars": 152,
+            "lastCommitAt": "2021-07-10T16:36:58Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "11"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "7"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/StevenLambion/SwiftDux/HEAD/Guides/Images/architecture.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Scroll",
+      "slug": "scroll",
+      "libraries": [
+        {
+          "name": "FancyScrollView",
+          "url": "https://github.com/nerdsupremacist/FancyScrollView",
+          "description": "A SwiftUI ScrollView Designed to imitate the App Store and Apple Music ScrollViews (with or without a Parallax Header)",
+          "github": {
+            "stars": 1024,
+            "lastCommitAt": "2021-10-29T15:07:37Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/nerdsupremacist/FancyScrollView/HEAD/Demo/FancyScrollView.gif"
+        },
+        {
+          "name": "SwiftUITrackableScrollView",
+          "url": "https://github.com/maxnatchanon/trackable-scroll-view",
+          "description": "A SwiftUI custom scroll view with content offset binding",
+          "github": {
+            "stars": 229,
+            "lastCommitAt": "2020-10-30T10:51:59Z",
+            "license": null
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "ScrollViewIfNeeded",
+          "url": "https://github.com/dkk/ScrollViewIfNeeded",
+          "description": "A SwiftUI ScrollView that only scrolls if the content doesn't fit in the View",
+          "github": {
+            "stars": 48,
+            "lastCommitAt": "2025-04-04T08:33:08Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            }
+          ],
+          "preview": null
+        }
+      ]
+    },
+    {
+      "name": "Shapes",
+      "slug": "shapes",
+      "libraries": [
+        {
+          "name": "SwiftUI Shapes",
+          "url": "https://github.com/spacenation/swiftui-shapes",
+          "description": "Collection of SwiftUI shapes",
+          "github": {
+            "stars": 302,
+            "lastCommitAt": "2024-08-01T06:52:38Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "6"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/spacenation/swiftui-shapes/HEAD/Resources/regularRectangles.png"
+        },
+        {
+          "name": "morphi",
+          "url": "https://github.com/phimage/morphi",
+          "description": "Shapes for SwiftUI",
+          "github": {
+            "stars": 75,
+            "lastCommitAt": "2019-11-08T09:31:40Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/phimage/morphi/HEAD/Example/Screen.png"
+        },
+        {
+          "name": "SwiftUI-Shapes",
+          "url": "https://github.com/kieranb662/SwiftUI-Shapes",
+          "description": "Commonly Used Shapes and Utilities In SwiftUI",
+          "github": {
+            "stars": 106,
+            "lastCommitAt": "2020-11-15T19:30:40Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "6"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/kieranb662/Shapes-Examples/master/Media/ShapesCollage.PNG"
+        }
+      ]
+    },
+    {
+      "name": "Sheet",
+      "slug": "sheet",
+      "libraries": [
+        {
+          "name": "BottomSheet",
+          "url": "https://github.com/weitieda/bottom-sheet",
+          "description": "A SwiftUI view component sliding in from bottom",
+          "github": {
+            "stars": 866,
+            "lastCommitAt": "2022-11-14T02:13:07Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/weitieda/bottom-sheet/HEAD/Asset/demo1.gif"
+        },
+        {
+          "name": "SwiftUI Drawer",
+          "url": "https://github.com/maustinstar/swiftui-drawer",
+          "description": "A SwiftUI bottom-up",
+          "github": {
+            "stars": 1055,
+            "lastCommitAt": "2021-04-28T04:08:08Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/maustinstar/swiftui-drawer/master/Docs/Media/white-drawer.gif"
+        },
+        {
+          "name": "Snap",
+          "url": "https://github.com/nerdsupremacist/Snap",
+          "description": "A customizable Snapping Drawer à la Apple Maps. 100% in SwiftUI.",
+          "github": {
+            "stars": 792,
+            "lastCommitAt": "2021-09-19T10:16:24Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/nerdsupremacist/Snap/develop/Images/demo.gif"
+        },
+        {
+          "name": "BottomSheet (LucasMucGH)",
+          "url": "https://github.com/LucasMucGH/BottomSheet",
+          "description": "A sliding Sheet from the bottom of the Screen with 3 States build with SwiftUI.",
+          "github": {
+            "stars": 1245,
+            "lastCommitAt": "2026-07-18T09:58:03Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "visionOS",
+              "minVersion": "1"
+            },
+            {
+              "name": "Mac Catalyst",
+              "minVersion": "13"
+            }
+          ],
+          "preview": "https://user-images.githubusercontent.com/63545066/132514316-c0d723c6-37fc-4104-b04c-6cf7bbcb0899.gif"
+        },
+        {
+          "name": "BetterSheet",
+          "url": "https://github.com/egeniq/BetterSheet",
+          "description": "A powerful SwiftUI sheet replacement",
+          "github": {
+            "stars": 109,
+            "lastCommitAt": "2019-10-09T14:16:06Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": null
+        }
+      ]
+    },
+    {
+      "name": "Skeleton",
+      "slug": "skeleton",
+      "libraries": [
+        {
+          "name": "SkeletonUI",
+          "url": "https://github.com/CSolanaM/SkeletonUI",
+          "description": "Elegant skeleton loading animation in SwiftUI and Combine.",
+          "github": {
+            "stars": 968,
+            "lastCommitAt": "2024-05-20T22:00:04Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "6"
+            }
+          ],
+          "preview": null
+        }
+      ]
+    },
+    {
+      "name": "Slider",
+      "slug": "slider",
+      "libraries": [
+        {
+          "name": "Swiftui sliders",
+          "url": "https://github.com/spacenation/swiftui-sliders",
+          "description": "SwiftUI Sliders with custom styles",
+          "github": {
+            "stars": 942,
+            "lastCommitAt": "2025-08-01T18:04:26Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "11"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/spacenation/swiftui-sliders/HEAD/Resources/sliders.png"
+        },
+        {
+          "name": "SlidingRuler",
+          "url": "https://github.com/Pyroh/SlidingRuler",
+          "description": "A sliding ruler control for SwiftUI",
+          "github": {
+            "stars": 454,
+            "lastCommitAt": "2020-07-06T16:33:21Z",
+            "license": null
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/Pyroh/SlidingRuler/main/Resources/lowerbound.png"
+        },
+        {
+          "name": "Sliders SwiftUI",
+          "url": "https://github.com/kieranb662/Sliders-SwiftUI",
+          "description": "Collection of unique fully customizable SwiftUI sliders, joysticks, trackpads and more",
+          "github": {
+            "stars": 746,
+            "lastCommitAt": "2026-03-13T22:16:15Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "26"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "26"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "26"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/kieranb662/SlidersExamples/master/Sliders%20Media/SlidersCollage.PNG"
+        },
+        {
+          "name": "SwiftUI Value Slider",
+          "url": "https://github.com/sanhee16/SwiftUIValueSlider",
+          "description": "SwiftUI Sliders with current value of thumb",
+          "github": {
+            "stars": 5,
+            "lastCommitAt": "2023-04-12T05:44:14Z",
+            "license": "MIT"
+          },
+          "platforms": null,
+          "preview": "https://raw.githubusercontent.com/sanhee16/SwiftUIValueSlider/HEAD/resources/main.png"
+        },
+        {
+          "name": "Scrubbers",
+          "url": "https://github.com/haplollc/Scrubbers",
+          "description": "Twelve sliders you'll want to touch: Liquid Glass, jelly, elastic, fluid, squiggle, thermostat, swing, mood and more.",
+          "github": {
+            "stars": 33,
+            "lastCommitAt": "2026-11-06T00:49:18Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "17"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/haplollc/Scrubbers/HEAD/assets/styles/ruler-light.gif"
+        }
+      ]
+    },
+    {
+      "name": "Speech",
+      "slug": "speech",
+      "libraries": [
+        {
+          "name": "SwiftSpeech",
+          "url": "https://github.com/Cay-Zhang/SwiftSpeech",
+          "description": "A speech recognition framework designed for SwiftUI.",
+          "github": {
+            "stars": 527,
+            "lastCommitAt": "2021-07-27T11:32:57Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/Cay-Zhang/SwiftSpeech/HEAD/Readme%20Assets/Pitch.gif"
+        }
+      ]
+    },
+    {
+      "name": "Stack",
+      "slug": "stack",
+      "libraries": [
+        {
+          "name": "WrappingHStack",
+          "url": "https://github.com/dkk/WrappingHStack",
+          "description": "Like HStack, but automatically positions overflowing elements on next lines.",
+          "github": {
+            "stars": 562,
+            "lastCommitAt": "2023-10-11T07:19:54Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/dkk/WrappingHStack/HEAD/example.png?raw=true"
+        }
+      ]
+    },
+    {
+      "name": "Step",
+      "slug": "step",
+      "libraries": [
+        {
+          "name": "StepperView",
+          "url": "https://github.com/badrinathvm/StepperView",
+          "description": "SwiftUI iOS component for Step Indications.",
+          "github": {
+            "stars": 1363,
+            "lastCommitAt": "2026-02-25T05:29:45Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "7"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/badrinathvm/StepperView/master/images/stepperView_with_usecases.gif"
+        }
+      ]
+    },
+    {
+      "name": "SVG",
+      "slug": "svg",
+      "libraries": [
+        {
+          "name": "SVGView",
+          "url": "https://github.com/exyte/SVGView",
+          "description": "SVG parser and renderer written in SwiftUI",
+          "github": {
+            "stars": 862,
+            "lastCommitAt": "2026-07-08T08:24:43Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "11"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "7"
+            }
+          ],
+          "preview": "https://i.imgur.com/Ij0Xn4A.gif"
+        },
+        {
+          "name": "Minted",
+          "url": "https://github.com/haplollc/Minted",
+          "description": "Turn any SVG into a physically-lit 3D gold medallion, with cloisonne enamel and engraved lettering.",
+          "github": {
+            "stars": 178,
+            "lastCommitAt": "2026-11-06T00:41:37Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "17"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/haplollc/Minted/HEAD/assets/demo.gif"
+        }
+      ]
+    },
+    {
+      "name": "TabBar and Tabs",
+      "slug": "tabbar-and-tabs",
+      "libraries": [
+        {
+          "name": "AnimatedTabBar",
+          "url": "https://github.com/exyte/AnimatedTabBar",
+          "description": "A tabbar with number of preset animations written in pure SwiftU",
+          "github": {
+            "stars": 564,
+            "lastCommitAt": "2026-11-06T09:55:52Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "16"
+            }
+          ],
+          "preview": "https://user-images.githubusercontent.com/9447630/217482148-8594b3ce-e6be-4e84-a65d-29915566a61a.gif"
+        },
+        {
+          "name": "SSCustomTabbar",
+          "url": "https://github.com/SimformSolutionsPvtLtd/SSCustomTabbar",
+          "description": "Simple Animated tabbar with native control",
+          "github": {
+            "stars": 616,
+            "lastCommitAt": "2022-11-30T05:21:39Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "11"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/simformsolutions/SSCustomTabbar/master/SSCustomTabBar/Screenshots/customTabbar.gif"
+        },
+        {
+          "name": "FloatingTabBar",
+          "url": "https://github.com/10011co/FloatingTabBar",
+          "description": "Aesthetic floating tab bar",
+          "github": {
+            "stars": 251,
+            "lastCommitAt": "2023-02-28T13:48:28Z",
+            "license": null
+          },
+          "platforms": [],
+          "preview": "https://raw.githubusercontent.com/10011co/FloatingTabBar/HEAD/Screenshots/screen1.png"
+        },
+        {
+          "name": "StatefulTabView",
+          "url": "https://github.com/NicholasBellucci/StatefulTabView",
+          "description": "A SwiftUI TabView that retains the state of each tab as well as some other goodies.",
+          "github": {
+            "stars": 321,
+            "lastCommitAt": "2022-10-31T17:00:29Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "SlidingTabView",
+          "url": "https://github.com/QuynhNguyen/SlidingTabView",
+          "description": "SwiftUI - Sliding Tab View",
+          "github": {
+            "stars": 257,
+            "lastCommitAt": "2019-08-03T21:44:26Z",
+            "license": null
+          },
+          "platforms": [],
+          "preview": "https://i.imgur.com/jQBLzkg.gif"
+        }
+      ]
+    },
+    {
+      "name": "TextField",
+      "slug": "textfield",
+      "libraries": [
+        {
+          "name": "CurrencyText",
+          "url": "https://github.com/marinofelipe/CurrencyText",
+          "description": "Currency text field formatter",
+          "github": {
+            "stars": 233,
+            "lastCommitAt": "2025-11-27T14:30:32Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "11"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "FloatingLabelTextFieldSwiftUI",
+          "url": "https://github.com/kishanraja/FloatingLabelTextFieldSwiftUI",
+          "description": "Floating Label TextField for SwiftUI. FloatingLabelTextFieldSwiftUI",
+          "github": {
+            "stars": 491,
+            "lastCommitAt": "2022-12-31T10:08:42Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "15"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "12"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "15"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/kishanraja/FloatingLabelTextFieldSwiftUI/master/Graphics/FloatingLabelTextFieldSwiftUI.gif"
+        },
+        {
+          "name": "iPhoneNumberField",
+          "url": "https://github.com/MojtabaHs/iPhoneNumberField",
+          "description": "Elegant SwiftUI phone number textField",
+          "github": {
+            "stars": 580,
+            "lastCommitAt": "2025-02-28T07:30:24Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/AlexFine/SwiftUICode/master/ASSETS/gifygifytwo.gif"
+        },
+        {
+          "name": "OmenTextField",
+          "url": "https://github.com/kitlangton/OmenTextField",
+          "description": "A better TextField for SwiftUI. A growing, multiline, auto-focusable TextField supporting bindable focus",
+          "github": {
+            "stars": 134,
+            "lastCommitAt": "2021-05-30T15:17:38Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "11"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/kitlangton/OmenTextField/HEAD/OmenTextFieldExample/iOS-version.gif"
+        },
+        {
+          "name": "Focuser",
+          "url": "https://github.com/art-technologies/swift-focuser",
+          "description": "Focus text field in SwiftUI dynamically and progress through form using iOS keyboard",
+          "github": {
+            "stars": 163,
+            "lastCommitAt": "2022-02-22T19:57:15Z",
+            "license": null
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/art-technologies/swift-focuser/HEAD/public/preview.gif"
+        },
+        {
+          "name": "KeyboardAvoider",
+          "url": "https://github.com/michaelhenry/KeyboardAvoider",
+          "description": "The missing interactive keyboard in SwiftUI for iOS",
+          "github": {
+            "stars": 138,
+            "lastCommitAt": "2020-01-29T03:28:26Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/michaelhenry/KeyboardAvoider/HEAD/images/screenshot.gif"
+        }
+      ]
+    },
+    {
+      "name": "TextView",
+      "slug": "textview",
+      "libraries": [
+        {
+          "name": "TextView",
+          "url": "https://github.com/kenmueller/TextView",
+          "description": "The missing TextView in SwiftUI",
+          "github": {
+            "stars": 247,
+            "lastCommitAt": "2021-01-22T06:26:31Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": null
+        }
+      ]
+    },
+    {
+      "name": "Text",
+      "slug": "text",
+      "libraries": [
+        {
+          "name": "TextBuilder",
+          "url": "https://github.com/davdroman/TextBuilder",
+          "description": "Like a SwiftUI ViewBuilder, but for Text",
+          "github": {
+            "stars": 247,
+            "lastCommitAt": "2026-11-23T12:04:22Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "15"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "12"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "15"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "8"
+            },
+            {
+              "name": "visionOS",
+              "minVersion": "1"
+            },
+            {
+              "name": "Mac Catalyst",
+              "minVersion": "15"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "MarqueeText",
+          "url": "https://github.com/joekndy/MarqueeText",
+          "description": "Marquee or \"scrolling text\" effect in SwiftUI",
+          "github": {
+            "stars": 361,
+            "lastCommitAt": "2025-10-10T08:13:25Z",
+            "license": null
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "7"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/joekndy/MarqueeText/HEAD/readme/demo.gif"
+        }
+      ]
+    },
+    {
+      "name": "Toast and Popup",
+      "slug": "toast-and-popup",
+      "libraries": [
+        {
+          "name": "Drops",
+          "url": "https://github.com/omaralbeik/Drops",
+          "description": "A µFramework for showing alerts like the one used when copying from pasteboard or connecting Apple pencil",
+          "github": {
+            "stars": 1043,
+            "lastCommitAt": "2024-10-11T16:52:22Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/omaralbeik/Drops/main/Assets/demo.gif"
+        },
+        {
+          "name": "ExytePopupView",
+          "url": "https://github.com/exyte/PopupView",
+          "description": "Toasts and popups library written with SwiftUI",
+          "github": {
+            "stars": 4066,
+            "lastCommitAt": "2026-12-12T06:43:46Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "17"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "17"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "10"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/exyte/media/master/PopupView/1.gif"
+        },
+        {
+          "name": "ToastUI",
+          "url": "https://github.com/quanshousio/ToastUI",
+          "description": "A simple way to show toast in SwiftUI.",
+          "github": {
+            "stars": 654,
+            "lastCommitAt": "2024-08-11T01:15:31Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "11"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "7"
+            }
+          ],
+          "preview": "https://user-images.githubusercontent.com/29722055/89260921-d4f74c00-d5f2-11ea-8a5d-31be17671139.gif"
+        },
+        {
+          "name": "SSToastMessage",
+          "url": "https://github.com/SimformSolutionsPvtLtd/SSToastMessage",
+          "description": "SSToastMessage is written purely in SwiftUI. It will add toast, alert, and floating message view over the top of any view. It is intended to be simple, lightweight, and easy to use. It will be a popup with a single line of code.",
+          "github": {
+            "stars": 520,
+            "lastCommitAt": "2024-05-30T09:40:08Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/SimformSolutionsPvtLtd/SSToastMessage/HEAD/screen_shots.png"
+        },
+        {
+          "name": "SimpleToast",
+          "url": "https://github.com/sanzaru/SimpleToast",
+          "description": "SimpleToast is a simple, lightweight and easy to use library to show toasts / pop-ups inside your iOS application in SwiftUI",
+          "github": {
+            "stars": 490,
+            "lastCommitAt": "2026-02-14T17:26:06Z",
+            "license": "Apache-2.0"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "16"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/sanzaru/SimpleToast.assets/master/video/modifier-slide.gif"
+        },
+        {
+          "name": "SwiftUI-Tooltip",
+          "url": "https://github.com/quassum/SwiftUI-Tooltip",
+          "description": "Easy Tooltip for your SwiftUI Project",
+          "github": {
+            "stars": 374,
+            "lastCommitAt": "2023-05-10T11:02:45Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "6"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/quassum/SwiftUI-Tooltip/HEAD/images/example_1.jpg"
+        },
+        {
+          "name": "MijickPopups",
+          "url": "https://github.com/Mijick/Popups",
+          "description": "Popups, popovers, sheets, alerts, toasts, banners, (...) presentation made simple. Written with and for SwiftUI",
+          "github": {
+            "stars": 1803,
+            "lastCommitAt": "2025-10-22T18:49:31Z",
+            "license": "Apache-2.0"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "14"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "12"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "15"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "7"
+            },
+            {
+              "name": "visionOS",
+              "minVersion": "1"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/Mijick/Assets/main/Popups/Gifs/Popups-1.gif"
+        },
+        {
+          "name": "LucidBanner",
+          "url": "https://github.com/marinofaggiana/LucidBanner",
+          "description": "Banners, toasts and progress HUDs written as SwiftUI views, presented above the whole app with queueing and live updates.",
+          "github": {
+            "stars": 5,
+            "lastCommitAt": "2026-12-07T10:39:32Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "17"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/marinofaggiana/LucidBanner/HEAD/Docs/screenshots/hud-light.png"
+        }
+      ]
+    },
+    {
+      "name": "Unit-testing",
+      "slug": "unit-testing",
+      "libraries": [
+        {
+          "name": "ViewInspector",
+          "url": "https://github.com/nalexn/ViewInspector",
+          "description": "Runtime introspection and unit testing of SwiftUI views",
+          "github": {
+            "stars": 2645,
+            "lastCommitAt": "2026-10-15T14:19:31Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "15"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "12"
+            },
+            {
+              "name": "tvOS",
+              "minVersion": "15"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "9"
+            },
+            {
+              "name": "visionOS",
+              "minVersion": "1"
+            }
+          ],
+          "preview": null
+        }
+      ]
+    },
+    {
+      "name": "Video",
+      "slug": "video",
+      "libraries": [
+        {
+          "name": "VideoPlayer",
+          "url": "https://github.com/wxxsw/VideoPlayer",
+          "description": "A video player for SwiftUI, support for caching, preload and custom control view",
+          "github": {
+            "stars": 777,
+            "lastCommitAt": "2025-06-21T12:36:44Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/wxxsw/VideoPlayer/master/Images/screenshot.png"
+        },
+        {
+          "name": "YouTubePlayerKit",
+          "url": "https://github.com/SvenTiigi/YouTubePlayerKit",
+          "description": "A Swift Package to easily play YouTube videos",
+          "github": {
+            "stars": 986,
+            "lastCommitAt": "2025-11-30T10:58:42Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "15"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "12"
+            },
+            {
+              "name": "visionOS",
+              "minVersion": "1"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/SvenTiigi/YouTubePlayerKit/HEAD/Assets/example-app.png"
+        },
+        {
+          "name": "SwiftUIBackgroundVideo",
+          "url": "https://github.com/ivan-magda/swiftui-background-video",
+          "description": "A SwiftUI view that loops a video behind your content without a gap",
+          "github": {
+            "stars": 6,
+            "lastCommitAt": "2026-12-17T12:17:14Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/ivan-magda/swiftui-background-video/HEAD/demo/demo-basic.gif"
+        }
+      ]
+    },
+    {
+      "name": "Whats New",
+      "slug": "whats-new",
+      "libraries": [
+        {
+          "name": "WhatsNewKit",
+          "url": "https://github.com/SvenTiigi/WhatsNewKit",
+          "description": "Showcase your awesome new app features",
+          "github": {
+            "stars": 4440,
+            "lastCommitAt": "2024-04-30T15:13:52Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "11"
+            },
+            {
+              "name": "visionOS",
+              "minVersion": "1"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/SvenTiigi/WhatsNewKit/HEAD/Assets/example.png"
+        }
+      ]
+    },
+    {
+      "name": "Web",
+      "slug": "web",
+      "libraries": [
+        {
+          "name": "BetterSafariView",
+          "url": "https://github.com/stleamist/BetterSafariView",
+          "description": "A better way to present a SFSafariViewController or start a ASWebAuthenticationSession in SwiftUI.",
+          "github": {
+            "stars": 640,
+            "lastCommitAt": "2023-10-29T17:06:33Z",
+            "license": "MIT"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            },
+            {
+              "name": "watchOS",
+              "minVersion": "6.2"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/stleamist/BetterSafariView/HEAD/Docs/Images/BetterSafariView-Cover.png"
+        },
+        {
+          "name": "Tokamak",
+          "url": "https://github.com/TokamakUI/Tokamak",
+          "description": "SwiftUI-compatible framework for building browser apps with WebAssembly and native apps for other platforms.",
+          "github": {
+            "stars": 2828,
+            "lastCommitAt": "2023-02-04T22:31:26Z",
+            "license": "Apache-2.0"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "11"
+            }
+          ],
+          "preview": null
+        },
+        {
+          "name": "SwiftWebUI",
+          "url": "https://github.com/carson-katri/SwiftWebUI",
+          "description": "SwiftUI with support for WebAssembly",
+          "github": {
+            "stars": 424,
+            "lastCommitAt": "2020-06-13T23:51:41Z",
+            "license": "Apache-2.0"
+          },
+          "platforms": [
+            {
+              "name": "iOS",
+              "minVersion": "13"
+            },
+            {
+              "name": "macOS",
+              "minVersion": "10.15"
+            }
+          ],
+          "preview": "https://raw.githubusercontent.com/carson-katri/SwiftWebUI/HEAD/docs/wasmgif.gif"
+        }
+      ]
+    }
+  ]
+}

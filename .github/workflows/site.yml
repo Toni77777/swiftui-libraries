@@ -1,0 +1,85 @@
+name: Site
+
+on:
+  push:
+    branches: [main]
+  # The daily commit to data/ is made with GITHUB_TOKEN, and such a push starts no
+  # workflows. So the site is also rebuilt after the workflow that makes it.
+  workflow_run:
+    workflows: [Update library data]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+  # Runs the linter and all tests and builds the site, publishes nothing.
+  pull_request:
+
+# Runs on main go one after another, so an older build never replaces a newer site.
+concurrency:
+  group: site-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm test
+
+      # Gives the base path of the published site: "/repository", or empty on a custom domain.
+      - name: Read GitHub Pages settings
+        if: github.ref == 'refs/heads/main'
+        id: pages
+        uses: actions/configure-pages@v6
+      - name: Build
+        run: npm run build
+        env:
+          NEXT_TELEMETRY_DISABLED: 1
+          SITE_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+
+      # The UI tests open the site that was just built, so a broken one is never published.
+      - run: npx playwright install --with-deps --only-shell chromium
+      - name: UI tests
+        run: npm run test:ui
+        env:
+          SITE_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: ui-test-results
+          path: test-results
+          if-no-files-found: ignore
+
+      - uses: actions/upload-pages-artifact@v5
+        if: github.ref == 'refs/heads/main'
+        with:
+          path: out
+
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
