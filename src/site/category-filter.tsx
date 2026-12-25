@@ -1,5 +1,5 @@
 import { type ReactNode, useState } from "react";
-import type { CategoryChip } from "./model/cards.ts";
+import type { CategoryChip } from "./model/categories.ts";
 
 /** The other categories are behind "+N more". */
 const TOP_CATEGORIES = 10;

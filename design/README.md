@@ -69,4 +69,15 @@ A real preview goes in the same field, centred, whole (`object-fit: contain`), u
 - Below 640 px the shortcut hint is hidden and the section links take a row of their own. Code and the table scroll sideways.
 - Preview art grows slightly on hover, except with reduced motion.
 
-The category page has no mockup of its own. It reuses the card grid and the comparison table.
+## Category page
+
+It has no mockup of its own. It reuses the blocks of the home page, in this order:
+
+- The first screen with a link back, the heading "SwiftUI Chart libraries" and the art of the category in its
+  field. Below 860 px the art is hidden, so that the cards start higher.
+- The card grid with all libraries, most stars first. When their number divides by four, the first card
+  does not span two columns: the rows are full without it.
+- The comparison table from the mockup, in the same order. It has no "may be abandoned" mark. An unknown value is
+  written out, such as "Not listed" for platforms.
+- Links to the other categories, which look like the chips of the filter. The home page has the same block under the
+  gallery.

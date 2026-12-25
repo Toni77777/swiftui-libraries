@@ -1,6 +1,6 @@
 import type { Platform, SiteData } from "../../catalog/types.ts";
 
-/** What a library card shows. */
+/** What a library card and a row of the comparison show. */
 export interface Card {
   /** Unique in the catalog: the same link may stand in two categories. */
   id: string;
@@ -13,14 +13,10 @@ export interface Card {
   lastCommitAt: string | null;
   /** Platforms the library lists in Package.swift, empty when that is unknown. */
   platforms: Platform[];
+  /** SPDX id, "Other" when GitHub can't name it, null when none is known. */
+  license: string | null;
   /** Address of a picture or GIF of the component, null for a placeholder. */
   preview: string | null;
-}
-
-export interface CategoryChip {
-  name: string;
-  slug: string;
-  count: number;
 }
 
 export function toCards(data: SiteData): Card[] {
@@ -35,14 +31,8 @@ export function toCards(data: SiteData): Card[] {
       stars: github?.stars ?? null,
       lastCommitAt: github?.lastCommitAt ?? null,
       platforms: platforms ?? [],
+      license: github?.license ?? null,
       preview,
     })),
   );
-}
-
-/** Largest categories first, equal ones in README.md order. */
-export function toChips(data: SiteData): CategoryChip[] {
-  return data.categories
-    .map(({ name, slug, libraries }) => ({ name, slug, count: libraries.length }))
-    .sort((a, b) => b.count - a.count);
 }

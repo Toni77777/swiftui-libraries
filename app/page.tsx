@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import data from "../data/data.json";
-import { LIST_URL } from "../src/catalog/source.ts";
 import type { SiteData } from "../src/catalog/types.ts";
 import { Art } from "../src/site/art.tsx";
 import { siteAddress } from "../src/site/base-path.ts";
 import { Catalog } from "../src/site/catalog.tsx";
-import { StarIcon } from "../src/site/icons.tsx";
-import { toCards, toChips } from "../src/site/model/cards.ts";
+import { CategoryLinks } from "../src/site/category-links.tsx";
+import { Footer } from "../src/site/footer.tsx";
+import { Header } from "../src/site/header.tsx";
+import { toCards } from "../src/site/model/cards.ts";
+import { pagedChips, toChips } from "../src/site/model/categories.ts";
 
 const MOSAIC = [
   { art: "calendar", tile: "blue x" },
@@ -33,20 +35,10 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <div className="page">
-      <div className="in">
-        <header className="top" id="top">
-          <a className="logo" href="#top">
-            Awesome SwiftUI Libraries
-          </a>
-          <nav aria-label="Sections">
-            <a href="#gallery">Gallery</a>
-          </nav>
-          <a className="btn solid" href={LIST_URL} target="_blank" rel="noopener">
-            <StarIcon />
-            Star on GitHub
-          </a>
-        </header>
-      </div>
+      <Header>
+        <a href="#gallery">Gallery</a>
+        <a href="#categories">Categories</a>
+      </Header>
       <main>
         <Catalog cards={cards} chips={chips}>
           <div className="mos" aria-hidden="true">
@@ -57,20 +49,9 @@ export default function Home() {
             ))}
           </div>
         </Catalog>
+        <CategoryLinks title="Compare by category" chips={pagedChips(site)} />
       </main>
-      <footer>
-        <div className="in">
-          <div className="fw">
-            <p className="fl">This site is generated from README.md. Spotted something missing?</p>
-            <a className="btn solid" href={LIST_URL} target="_blank" rel="noopener">
-              Add a library on GitHub
-            </a>
-          </div>
-          <p className="fine">
-            Not affiliated with Apple. Swift and SwiftUI are trademarks of Apple Inc.
-          </p>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 }

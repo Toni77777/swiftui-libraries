@@ -10,6 +10,8 @@ const site: SiteData = data;
 export const categories = site.categories.toSorted(
   (a, b) => b.libraries.length - a.libraries.length,
 );
+/** Those with a page of their own. */
+export const pagedCategories = categories.filter((category) => category.libraries.length >= 4);
 export const libraries = site.categories.flatMap((category) => category.libraries);
 
 /**
