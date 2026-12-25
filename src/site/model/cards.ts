@@ -1,4 +1,5 @@
 import type { Platform, SiteData } from "../../catalog/types.ts";
+import { type Activity, activityOf } from "./activity.ts";
 
 /** What a library card and a row of the comparison show. */
 export interface Card {
@@ -11,6 +12,8 @@ export interface Card {
   categorySlug: string;
   stars: number | null;
   lastCommitAt: string | null;
+  /** Null when the last commit is not known. */
+  activity: Activity | null;
   /** Platforms the library lists in Package.swift, empty when that is unknown. */
   platforms: Platform[];
   /** SPDX id, "Other" when GitHub can't name it, null when none is known. */
@@ -30,6 +33,7 @@ export function toCards(data: SiteData): Card[] {
       categorySlug: category.slug,
       stars: github?.stars ?? null,
       lastCommitAt: github?.lastCommitAt ?? null,
+      activity: activityOf(github?.lastCommitAt ?? null, data.updatedAt),
       platforms: platforms ?? [],
       license: github?.license ?? null,
       preview,
