@@ -59,7 +59,7 @@ by the site itself.
 `SITE_BASE_PATH` sets the path the site is served from, for example
 `SITE_BASE_PATH=/swiftui-libraries npm run build`. Without it the site
 expects to be at the root of a domain. `SITE_ORIGIN` is the rest of the address, for example
-`https://toni77777.github.io`. Only the tags of the social preview need it.
+`https://toni77777.github.io`. Full addresses need it, such as the one of the social preview.
 
 The "Site" workflow runs the type check, the linter, the unit tests, the build and the UI
 tests on every pull request. On `main` it also publishes to
