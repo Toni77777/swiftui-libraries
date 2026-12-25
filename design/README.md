@@ -8,6 +8,7 @@ works at any width.
 | `mockup.html` | static markup of the whole page |
 | `mockup.css` | all styles, light and dark |
 | `placeholders.json` | placeholder art and colour field for every category |
+| `social-preview.html` | source of the picture shown next to a shared link, 1200 by 630 px, always light |
 | `screenshots/` | the page at 1440 px and 390 px, light and dark |
 
 Names, links, descriptions and categories come from `data/libraries.json`. Stars, dates, versions, platforms,

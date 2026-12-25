@@ -40,7 +40,8 @@ jobs:
       - run: npm run lint
       - run: npm test
 
-      # Gives the base path of the published site: "/repository", or empty on a custom domain.
+      # Gives the address of the published site: the origin, such as "https://owner.github.io",
+      # and the base path, "/repository" or empty on a custom domain.
       - name: Read GitHub Pages settings
         if: github.ref == 'refs/heads/main'
         id: pages
@@ -49,6 +50,7 @@ jobs:
         run: npm run build
         env:
           NEXT_TELEMETRY_DISABLED: 1
+          SITE_ORIGIN: ${{ steps.pages.outputs.origin }}
           SITE_BASE_PATH: ${{ steps.pages.outputs.base_path }}
 
       # The UI tests open the site that was just built, so a broken one is never published.
@@ -56,6 +58,7 @@ jobs:
       - name: UI tests
         run: npm run test:ui
         env:
+          SITE_ORIGIN: ${{ steps.pages.outputs.origin }}
           SITE_BASE_PATH: ${{ steps.pages.outputs.base_path }}
       - uses: actions/upload-artifact@v7
         if: failure()
