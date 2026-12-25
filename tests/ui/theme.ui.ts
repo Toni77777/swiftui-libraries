@@ -1,5 +1,5 @@
 import type { Page } from "@playwright/test";
-import { expect, test } from "./site.ts";
+import { expect, pagedCategories, test } from "./site.ts";
 
 const THEMES = [
   { theme: "light", background: "rgb(255, 255, 255)" },
@@ -57,6 +57,12 @@ for (const { theme, background } of THEMES) {
     });
 
     test("has readable texts", async ({ page }) => {
+      expect(await faintTexts(page)).toEqual([]);
+    });
+
+    test("has readable texts on a category page", async ({ page }) => {
+      await page.goto(`./category/${pagedCategories[0]!.slug}/`);
+      await expect(page.locator("html")).toHaveCSS("background-color", background);
       expect(await faintTexts(page)).toEqual([]);
     });
   });

@@ -3,8 +3,9 @@ import data from "../data/data.json";
 import placeholders from "../design/placeholders.json";
 import type { SiteData, SiteLibrary } from "../src/catalog/types.ts";
 import { normalizeBasePath, siteAddress } from "../src/site/base-path.ts";
-import { toCards, toChips } from "../src/site/model/cards.ts";
-import { formatMonth, formatStars, platformBadge } from "../src/site/model/format.ts";
+import { toCards } from "../src/site/model/cards.ts";
+import { categoryCards, highlights, pagedChips, toChips } from "../src/site/model/categories.ts";
+import { formatDay, formatMonth, formatStars, minimumIos, platformBadge } from "../src/site/model/format.ts";
 import { type Filters, selectCards } from "../src/site/model/select.ts";
 import { isStatic } from "../src/site/still.ts";
 
@@ -78,6 +79,7 @@ describe("toCards", () => {
       stars: null,
       lastCommitAt: null,
       platforms: [],
+      license: null,
       preview: null,
     });
   });
@@ -108,6 +110,47 @@ describe("toChips", () => {
   });
 });
 
+describe("pagedChips", () => {
+  it("leaves out categories with fewer than four libraries", () => {
+    const four = ["a", "b", "c", "d"].map((name) => library(name, "", null));
+    const categories = [
+      { name: "Three", slug: "three", libraries: four.slice(1) },
+      { name: "Four", slug: "four", libraries: four },
+    ];
+    expect(pagedChips({ ...site, categories })).toEqual([{ name: "Four", slug: "four", count: 4 }]);
+  });
+});
+
+describe("categoryCards", () => {
+  it("takes one category, most stars first", () => {
+    expect(categoryCards(site, "chart").map(({ name }) => name)).toEqual(["Lines", "bars"]);
+  });
+});
+
+describe("highlights", () => {
+  it("names the most popular and the most recently updated library", () => {
+    expect(highlights(categoryCards(site, "chart"))).toBe(
+      "Lines has the most stars, bars has the latest commit.",
+    );
+  });
+
+  it("does not repeat the name and leaves out what is unknown", () => {
+    const [lines] = categoryCards(site, "chart");
+    expect(highlights([lines!])).toBe("Lines has the most stars and the latest commit.");
+    expect(highlights(categoryCards(site, "menu"))).toBe("Drawer has the most stars.");
+    expect(highlights(categoryCards(site, "map"))).toBe("");
+  });
+});
+
+describe("minimumIos", () => {
+  it("gives the version of iOS, not older than SwiftUI", () => {
+    expect(minimumIos([{ name: "macOS", minVersion: "14" }, { name: "iOS", minVersion: "16" }])).toBe("16+");
+    expect(minimumIos([{ name: "iOS", minVersion: "11" }])).toBe("13+");
+    expect(minimumIos([{ name: "macOS", minVersion: "14" }])).toBeNull();
+    expect(minimumIos([{ name: "iOS", minVersion: null }])).toBeNull();
+  });
+});
+
 describe("formatting", () => {
   it.each([
     [0, "0"],
@@ -121,6 +164,7 @@ describe("formatting", () => {
 
   it("shows the month in UTC", () => {
     expect(formatMonth("2026-08-31T23:30:00Z")).toBe("Aug 2026");
+    expect(formatDay("2026-08-31T23:30:00Z")).toBe("Aug 31, 2026");
   });
 });
 
@@ -184,5 +228,11 @@ describe("siteAddress", () => {
     [undefined, "repository/", "http://localhost:3000/repository/"],
   ])("joins %j and %j", (origin, basePath, address) => {
     expect(siteAddress(origin, basePath)).toBe(address);
+  });
+
+  it("adds the path of a page", () => {
+    expect(siteAddress("https://owner.github.io", "/repository", "/category/chart/")).toBe(
+      "https://owner.github.io/repository/category/chart/",
+    );
   });
 });

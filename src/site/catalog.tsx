@@ -3,7 +3,8 @@
 import { type ReactNode, useMemo, useRef, useState } from "react";
 import { CategoryFilter } from "./category-filter.tsx";
 import { LibraryCard } from "./library-card.tsx";
-import type { Card, CategoryChip } from "./model/cards.ts";
+import type { Card } from "./model/cards.ts";
+import type { CategoryChip } from "./model/categories.ts";
 import { type Sort, selectCards } from "./model/select.ts";
 import { SearchForm } from "./search-form.tsx";
 import { SortControl } from "./sort-control.tsx";

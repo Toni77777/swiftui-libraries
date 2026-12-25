@@ -15,20 +15,28 @@ const SWIFTUI_SINCE: Record<string, string> = {
   "Mac Catalyst": "13",
 };
 
-/**
- * The minimum version stands only on iOS, the others keep it in the hint. Some packages
- * list a version older than SwiftUI, the badge then shows the first one with SwiftUI.
- */
-export function platformBadge({ name, minVersion }: Platform): { label: string; hint: string } {
-  if (minVersion === null) return { label: name, hint: `${name}, from Package.swift` };
+/** Some packages list a version older than SwiftUI, the first one with SwiftUI then replaces it. */
+function raiseToSwiftUI(name: string, minVersion: string): { version: string; raised: boolean } {
   const first = SWIFTUI_SINCE[name];
   const raised =
     first !== undefined && minVersion.localeCompare(first, "en", { numeric: true }) < 0;
-  const version = raised ? first : minVersion;
+  return { version: raised ? first : minVersion, raised };
+}
+
+/** The minimum version stands only on iOS, the others keep it in the hint. */
+export function platformBadge({ name, minVersion }: Platform): { label: string; hint: string } {
+  if (minVersion === null) return { label: name, hint: `${name}, from Package.swift` };
+  const { version, raised } = raiseToSwiftUI(name, minVersion);
   return {
     label: name === "iOS" ? `iOS ${version}+` : name,
     hint: `${name} ${version} or later, ${raised ? "the first with SwiftUI" : "from Package.swift"}`,
   };
+}
+
+/** "15+", or null when Package.swift does not say. */
+export function minimumIos(platforms: Platform[]): string | null {
+  const minVersion = platforms.find(({ name }) => name === "iOS")?.minVersion ?? null;
+  return minVersion === null ? null : `${raiseToSwiftUI("iOS", minVersion).version}+`;
 }
 
 const MONTH = new Intl.DateTimeFormat("en-US", { month: "short", year: "numeric", timeZone: "UTC" });
@@ -36,4 +44,11 @@ const MONTH = new Intl.DateTimeFormat("en-US", { month: "short", year: "numeric"
 /** "2026-08-20T13:13:16Z" -> "Aug 2026". */
 export function formatMonth(date: string): string {
   return MONTH.format(new Date(date));
+}
+
+const DAY = new Intl.DateTimeFormat("en-US", { dateStyle: "medium", timeZone: "UTC" });
+
+/** "2026-08-20T13:13:16Z" -> "Aug 20, 2026". */
+export function formatDay(date: string): string {
+  return DAY.format(new Date(date));
 }

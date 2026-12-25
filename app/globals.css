@@ -343,6 +343,9 @@ kbd {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 .chip {
   min-height: 44px;
@@ -351,7 +354,12 @@ kbd {
   border-radius: 22px;
   background: var(--soft);
   font-weight: 600;
+  text-decoration: none;
   white-space: nowrap;
+}
+a.chip {
+  display: block;
+  line-height: 44px;
 }
 .chip .ct {
   color: var(--dim);
@@ -436,6 +444,10 @@ kbd {
 }
 .lib:first-child {
   grid-column: span 2;
+}
+/* On a category page four cards, or eight, fill the rows without a wide one. */
+.grid.even .lib:first-child:nth-last-child(4n) {
+  grid-column: auto;
 }
 .pv {
   position: relative;
@@ -561,6 +573,61 @@ kbd {
   background: var(--line);
 }
 
+/* Category page */
+.category .hero .t {
+  grid-column: auto;
+}
+.category .hero .art {
+  max-width: 380px;
+  margin: auto;
+}
+.crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+  color: var(--dim);
+  font-weight: 500;
+}
+.compare {
+  padding-bottom: 88px;
+}
+.compare h2,
+.cats h2 {
+  margin-bottom: 24px;
+}
+.cats {
+  padding-bottom: 88px;
+}
+.scroll {
+  overflow-x: auto;
+}
+.cmp {
+  width: 100%;
+  min-width: 820px;
+  border-spacing: 0;
+  text-align: left;
+}
+.cmp th,
+.cmp td {
+  padding: 15px 16px 15px 0;
+  border-bottom: 1px solid var(--line);
+  vertical-align: baseline;
+  white-space: nowrap;
+}
+.cmp td {
+  font-variant-numeric: tabular-nums;
+}
+.cmp thead th {
+  color: var(--dim);
+  font-weight: 500;
+}
+.note {
+  margin-top: 16px;
+  color: var(--dim);
+  font-size: 15px;
+}
+
 /* Footer */
 footer {
   background: var(--soft);
@@ -600,6 +667,9 @@ footer .in {
   .hero {
     grid-template-columns: minmax(0, 1fr);
     padding-block: 12px 40px;
+  }
+  .category .hero .t {
+    display: none;
   }
 }
 @container (max-width: 760px) {

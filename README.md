@@ -52,7 +52,7 @@ sites are blocked, pictures included.
 
 ## Site
 
-The page is in `app/`, its components are in `src/site/`. The design is in
+The pages are in `app/`, their components are in `src/site/`. The design is in
 [design/](design/README.md). Fonts come from Google Fonts during the build and are served
 by the site itself.
 
@@ -68,6 +68,14 @@ comes from the Pages settings, so another repository name or a custom domain nee
 change in the code.
 
 Publishing needs **Settings → Pages → Source: GitHub Actions**.
+
+### Category pages
+
+Every category with at least four libraries has a page, such as `/category/chart/`: its cards, a
+table that compares them, and links to the other categories. The pages, the links to them and
+their lines in `sitemap.xml` are made from `data/data.json` during the build. So a category gets
+its page on the day it gets the fourth library, and loses it when it has fewer. The limit is
+`MIN_LIBRARIES` in `src/site/model/categories.ts`.
 
 ### Social preview
 
@@ -172,10 +180,13 @@ until README.md is fixed.
 
 ## Search engines and AI assistants
 
-- Every library is in the HTML of the page, also those behind "Show N more". Crawlers don't
+- Every library is in the HTML of the home page, also those behind "Show N more". Crawlers don't
   press buttons, and most crawlers of AI assistants don't run scripts.
-- The page has a canonical link, and `sitemap.xml` is next to it. Both use `SITE_ORIGIN`.
+- Every page has a canonical link and stands in `sitemap.xml`. Both use `SITE_ORIGIN`.
   Submit the sitemap in Google Search Console and Bing Webmaster Tools.
+- The category pages answer searches such as "swiftui chart library". Their titles, descriptions
+  and texts are made from the data. The home page links to them with plain links, because
+  crawlers can't use the buttons of the filter.
 - There is no `robots.txt`: crawlers read it only at the root of a domain, so on github.io it
   would do nothing here. Without it everything may be crawled.
 - There is no `llms.txt`: Google

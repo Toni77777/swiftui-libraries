@@ -7,7 +7,14 @@ export function normalizeBasePath(value: string | undefined): string {
   return path === "" ? "" : `/${path}`;
 }
 
-/** Full address of the home page, which search engines need: "https://owner.github.io/repository/". */
-export function siteAddress(origin: string | undefined, basePath: string | undefined): string {
-  return new URL(`${normalizeBasePath(basePath)}/`, origin?.trim() || "http://localhost:3000").href;
+/**
+ * Full address of a page, which search engines need: "https://owner.github.io/repository/".
+ * `path` is the page inside the site, with slashes on both sides.
+ */
+export function siteAddress(
+  origin: string | undefined,
+  basePath: string | undefined,
+  path = "/",
+): string {
+  return new URL(`${normalizeBasePath(basePath)}${path}`, origin?.trim() || "http://localhost:3000").href;
 }

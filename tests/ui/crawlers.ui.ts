@@ -1,6 +1,7 @@
 import type { Page } from "@playwright/test";
 import { siteAddress } from "../../src/site/base-path.ts";
-import { expect, libraries, test } from "./site.ts";
+import { categoryPath } from "../../src/site/model/categories.ts";
+import { expect, libraries, pagedCategories, test } from "./site.ts";
 
 const address = siteAddress(process.env.SITE_ORIGIN, process.env.SITE_BASE_PATH);
 
@@ -36,7 +37,7 @@ test("the page may be indexed and names its address", async ({ page }) => {
   expect(robots).toBeUndefined();
 });
 
-test("the sitemap has the address of the page", async ({ page, request }) => {
+test("the sitemap has the addresses of the home page and of every category page", async ({ page, request }) => {
   const response = await request.get("./sitemap.xml");
   expect(response.ok()).toBe(true);
   const addresses = await page.evaluate(
@@ -46,5 +47,9 @@ test("the sitemap has the address of the page", async ({ page, request }) => {
       ),
     await response.text(),
   );
-  expect(addresses).toEqual([address]);
+  const { SITE_ORIGIN, SITE_BASE_PATH } = process.env;
+  const categoryAddresses = pagedCategories.map(({ slug }) =>
+    siteAddress(SITE_ORIGIN, SITE_BASE_PATH, categoryPath(slug)),
+  );
+  expect(addresses).toEqual([address, ...categoryAddresses]);
 });
