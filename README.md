@@ -58,15 +58,27 @@ by the site itself.
 
 `SITE_BASE_PATH` sets the path the site is served from, for example
 `SITE_BASE_PATH=/swiftui-libraries npm run build`. Without it the site
-expects to be at the root of a domain.
+expects to be at the root of a domain. `SITE_ORIGIN` is the rest of the address, for example
+`https://toni77777.github.io`. Full addresses need it, such as the one of the social preview.
 
 The "Site" workflow runs the type check, the linter, the unit tests, the build and the UI
 tests on every pull request. On `main` it also publishes to
-GitHub Pages: after each push and after each successful "Update library data" run. The base
-path comes from the Pages settings, so another repository name or a custom domain needs no
+GitHub Pages: after each push and after each successful "Update library data" run. The address
+comes from the Pages settings, so another repository name or a custom domain needs no
 change in the code.
 
 Publishing needs **Settings → Pages → Source: GitHub Actions**.
+
+### Social preview
+
+Chats and social networks show `app/opengraph-image.png` next to a link to the site. Its text
+for screen readers is in `app/opengraph-image.alt.txt`. The picture is a screenshot of
+`design/social-preview.html`. After a change there, take it again:
+
+```sh
+npx playwright screenshot --viewport-size=1200,630 --color-scheme=light \
+  design/social-preview.html app/opengraph-image.png
+```
 
 ## data/libraries.json
 
