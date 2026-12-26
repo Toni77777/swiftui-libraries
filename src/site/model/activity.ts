@@ -1,4 +1,6 @@
-export type Activity = "Active" | "Quiet" | "Unmaintained";
+export const ACTIVITIES = ["Active", "Quiet", "Unmaintained"] as const;
+
+export type Activity = (typeof ACTIVITIES)[number];
 
 /** The last commit is at most this many years old. Anything older is "Unmaintained". */
 const ACTIVE_YEARS = 1;

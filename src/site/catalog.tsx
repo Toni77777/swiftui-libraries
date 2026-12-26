@@ -3,9 +3,10 @@
 import { type ReactNode, useMemo, useRef, useState } from "react";
 import { CategoryFilter } from "./category-filter.tsx";
 import { LibraryCard } from "./library-card.tsx";
+import { LibraryFilters } from "./library-filters.tsx";
 import type { Card } from "./model/cards.ts";
 import type { CategoryChip } from "./model/categories.ts";
-import { type Sort, selectCards } from "./model/select.ts";
+import { type FilterOptions, type Filters, NO_FILTERS, isFiltered, selectCards } from "./model/select.ts";
 import { SearchForm } from "./search-form.tsx";
 import { SortControl } from "./sort-control.tsx";
 import { SuggestLink } from "./suggest-link.tsx";
@@ -18,30 +19,28 @@ interface Props {
   cards: Card[];
   /** Largest first. */
   chips: CategoryChip[];
+  options: FilterOptions;
   /** Pictures next to the heading. */
   children: ReactNode;
 }
 
-export function Catalog({ cards, chips, children }: Props) {
-  const [query, setQuery] = useState("");
-  const [category, setCategory] = useState<string | null>(null);
-  const [sort, setSort] = useState<Sort>("stars");
+export function Catalog({ cards, chips, options, children }: Props) {
+  const [filters, setFilters] = useState(NO_FILTERS);
   const [showAll, setShowAll] = useState(false);
   const search = useRef<HTMLInputElement>(null);
   const gallery = useRef<HTMLElement>(null);
   useScrollingClass();
 
-  const found = useMemo(
-    () => selectCards(cards, { query, category, sort }),
-    [cards, query, category, sort],
-  );
-  const filtered = category !== null || query.trim() !== "";
-  const shown = filtered || showAll ? found.length : Math.min(found.length, FIRST_PAGE);
+  const found = useMemo(() => selectCards(cards, filters), [cards, filters]);
+  const shown = isFiltered(filters) || showAll ? found.length : Math.min(found.length, FIRST_PAGE);
   const hidden = found.length - shown;
 
+  function change(part: Partial<Filters>) {
+    setFilters((current) => ({ ...current, ...part }));
+  }
+
   function clear() {
-    setQuery("");
-    setCategory(null);
+    change({ ...NO_FILTERS, sort: filters.sort });
     search.current?.focus();
   }
 
@@ -56,8 +55,8 @@ export function Catalog({ cards, chips, children }: Props) {
           </p>
           <SearchForm
             inputRef={search}
-            query={query}
-            onChange={setQuery}
+            query={filters.query}
+            onChange={(query) => change({ query })}
             // On a phone the results are below the pictures.
             onSubmit={() => gallery.current?.scrollIntoView()}
           />
@@ -66,12 +65,17 @@ export function Catalog({ cards, chips, children }: Props) {
         {children}
       </section>
       <section className="in gallery" id="gallery" aria-label="Gallery" ref={gallery}>
-        <CategoryFilter chips={chips} selected={category} onSelect={setCategory} />
+        <CategoryFilter
+          chips={chips}
+          selected={filters.category}
+          onSelect={(category) => change({ category })}
+        />
+        <LibraryFilters options={options} value={filters} onChange={change} />
         <div className="bar">
           <p className="count" aria-live="polite">
             <b>{shown}</b> of {cards.length} libraries
           </p>
-          <SortControl value={sort} onChange={setSort} />
+          <SortControl value={filters.sort} onChange={(sort) => change({ sort })} />
         </div>
         {found.length > 0 ? (
           <div className="grid">
@@ -83,7 +87,7 @@ export function Catalog({ cards, chips, children }: Props) {
         ) : (
           <div className="empty">
             <h2>Nothing matches these filters</h2>
-            <p>Try another category or clear the search. Know a library that fits? Suggest it.</p>
+            <p>Remove a filter or change the search. Know a library that fits? Suggest it.</p>
             <div className="acts">
               <button type="button" className="btn solid" onClick={clear}>
                 Clear filters

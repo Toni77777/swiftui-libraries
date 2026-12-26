@@ -9,6 +9,7 @@ import { Footer } from "../src/site/footer.tsx";
 import { Header } from "../src/site/header.tsx";
 import { toCards } from "../src/site/model/cards.ts";
 import { pagedChips, toChips } from "../src/site/model/categories.ts";
+import { toFilterOptions } from "../src/site/model/select.ts";
 
 const MOSAIC = [
   { art: "calendar", tile: "blue x" },
@@ -23,6 +24,7 @@ const MOSAIC = [
 const site: SiteData = data;
 const cards = toCards(site);
 const chips = toChips(site);
+const options = toFilterOptions(cards);
 const largest = chips.slice(0, 3).map(({ name }) => name);
 
 export const metadata: Metadata = {
@@ -40,7 +42,7 @@ export default function Home() {
         <a href="#categories">Categories</a>
       </Header>
       <main>
-        <Catalog cards={cards} chips={chips}>
+        <Catalog cards={cards} chips={chips} options={options}>
           <div className="mos" aria-hidden="true">
             {MOSAIC.map(({ art, tile }) => (
               <div key={art} className={`t ${tile}`}>

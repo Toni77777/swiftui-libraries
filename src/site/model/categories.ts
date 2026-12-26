@@ -1,6 +1,6 @@
 import type { SiteData } from "../../catalog/types.ts";
 import { type Card, toCards } from "./cards.ts";
-import { selectCards } from "./select.ts";
+import { NO_FILTERS, selectCards } from "./select.ts";
 
 export interface CategoryChip {
   name: string;
@@ -28,13 +28,13 @@ export const categoryPath = (slug: string) => `/category/${slug}/`;
 
 /** Cards of one category, most stars first. */
 export function categoryCards(data: SiteData, slug: string): Card[] {
-  return selectCards(toCards(data), { query: "", category: slug, sort: "stars" });
+  return selectCards(toCards(data), { ...NO_FILTERS, category: slug });
 }
 
 /** "A has the most stars, B has the latest commit." Empty while GitHub has not answered. */
 export function highlights(cards: Card[]): string {
-  const [popular] = selectCards(cards, { query: "", category: null, sort: "stars" });
-  const [fresh] = selectCards(cards, { query: "", category: null, sort: "updated" });
+  const [popular] = selectCards(cards, NO_FILTERS);
+  const [fresh] = selectCards(cards, { ...NO_FILTERS, sort: "updated" });
   const stars = popular && popular.stars !== null ? popular : null;
   const commit = fresh && fresh.lastCommitAt !== null ? fresh : null;
   if (stars && stars === commit) return `${stars.name} has the most stars and the latest commit.`;

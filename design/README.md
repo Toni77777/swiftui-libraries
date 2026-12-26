@@ -51,12 +51,17 @@ A real preview goes in the same field, centred, whole (`object-fit: contain`), u
 ## Behaviour
 
 - Grid: 4 columns, 3 below 1100 px, 2 below 860 px, 1 below 560 px. The first card spans two columns, so
-  11 cards fill the grid at every width. "Show N more" opens the rest. With a search or a category, all matches
+  11 cards fill the grid at every width. "Show N more" opens the rest. With a search or any filter, all matches
   are shown.
 - A library is a card on `--soft`, unlike in the mockup, where the text stands on the page. The preview fills its top
   edge to edge, the button and the platform badges are on `--bg`. The gap between cards is the same both ways. No shadows.
 - Chips: "All" and the 10 largest categories, then "+N more" for the rest. One chip is active. Pressing it again
   returns to "All". A category picked from the full list stays visible after the list is closed.
+- Under the categories stand the filters by state, platform and minimum iOS, which are not in the mockup. The states
+  are chips with the dot of their label, one is active, pressing it again turns it off. Platform and minimum iOS are
+  native lists that look like chips, solid while a value is chosen. "iOS 15 or lower" shows the libraries that run on
+  iOS 15. A library that does not list its platforms is hidden while one of these two lists is in use. All filters
+  work together with the category and the search.
 - Sort: Stars (default), Recently updated, Name.
 - Platforms are badges on `--bg` next to the category, not plain text as in the mockup: "iOS 15+", "macOS",
   "tvOS". Only iOS shows its minimum version, the others have it in the hint. A version older than
@@ -67,7 +72,7 @@ A real preview goes in the same field, centred, whole (`object-fit: contain`), u
   never depends on the colour alone. The rule is in the hint. Without a known last commit there is no label.
 - "Copy SPM URL" reads "URL copied" for two seconds.
 - "Add" becomes "Added" with a solid fill, pressing again removes the library.
-- Empty result: "Nothing matches these filters", "Try another category or clear the search. Know a library that
+- Empty result: "Nothing matches these filters", "Remove a filter or change the search. Know a library that
   fits? Suggest it." and a "Clear filters" button, in place of the grid.
 - "Suggest a library" opens the form on GitHub. It is a quiet button in the header, the solid button in the footer
   instead of "Add a library on GitHub" from the mockup, and stands next to "Clear filters" in the empty result.
