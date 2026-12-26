@@ -1,7 +1,7 @@
 [
   {
     "kind": "not-repository-root",
-    "line": 80,
+    "line": 82,
     "category": "Animation",
     "name": "SwiftUIPathAnimations",
     "url": "https://github.com/adellibovi/SwiftUI-PathAnimations/blob/master/Package.swift",
@@ -9,7 +9,7 @@
   },
   {
     "kind": "broken-link",
-    "line": 140,
+    "line": 143,
     "category": "Chart",
     "name": "stock-charts",
     "url": "https://github.com/denniscm190/stock-charts",
@@ -17,7 +17,7 @@
   },
   {
     "kind": "broken-link",
-    "line": 274,
+    "line": 277,
     "category": "Navigation",
     "name": "Helm",
     "url": "https://github.com/valentinradu/Helm",
@@ -25,7 +25,7 @@
   },
   {
     "kind": "name-mismatch",
-    "line": 308,
+    "line": 311,
     "category": "Preview",
     "name": "ZeplinPreviewSwiftUI",
     "url": "https://github.com/eDeniska/figma-preview-swiftui",
@@ -33,15 +33,15 @@
   },
   {
     "kind": "duplicate-url",
-    "line": 308,
+    "line": 311,
     "category": "Preview",
     "name": "ZeplinPreviewSwiftUI",
     "url": "https://github.com/eDeniska/figma-preview-swiftui",
-    "detail": "Same link as FigmaPreviewSwiftUI on line 307"
+    "detail": "Same link as FigmaPreviewSwiftUI on line 310"
   },
   {
     "kind": "name-mismatch",
-    "line": 314,
+    "line": 317,
     "category": "QRCode",
     "name": "CodeScanner",
     "url": "https://github.com/eDeniska/zeplin-preview-swiftui",
@@ -49,7 +49,7 @@
   },
   {
     "kind": "broken-link",
-    "line": 353,
+    "line": 356,
     "category": "Sheet",
     "name": "ActionOver",
     "url": "https://github.com/AndreaMiotto/ActionOver",

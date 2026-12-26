@@ -51,6 +51,11 @@
           "description": "Pure SwiftUI Navigation animated transitions"
         },
         {
+          "name": "Pow",
+          "url": "https://github.com/emergetools/Pow",
+          "description": "Delightful SwiftUI transitions and effects"
+        },
+        {
           "name": "ShipSwift",
           "url": "https://github.com/signerlabs/ShipSwift",
           "description": "SwiftUI animations, Metal shader backgrounds, charts and UI components from shipped apps. iOS 18+."
@@ -663,7 +668,7 @@
         {
           "name": "DotGlobe",
           "url": "https://github.com/inventhq/dot-globe",
-          "description": "A Library to that draws a dotted earth map to a globe and allows you to interract with it"
+          "description": "A Library to that draws a dotted earth map to a globe and allows you to interact with it"
         },
         {
           "name": "ImmersiveMap",
