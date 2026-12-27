@@ -4,6 +4,13 @@ The site is https://toni77777.github.io/swiftui-libraries/. It shows the librari
 [awesome-swiftui-libraries](https://github.com/Toni77777/awesome-swiftui-libraries).
 Its README.md is the only source of the list.
 
+<a href="https://toni77777.github.io/swiftui-libraries/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/screenshot-dark.png">
+    <img src="docs/screenshot-light.png" alt="The home page of the site: a search field, category chips and filters by state, platform and minimum iOS">
+  </picture>
+</a>
+
 Stack: TypeScript, Next.js with static export, Vitest, Playwright.
 
 ```sh
@@ -100,6 +107,19 @@ for screen readers is in `app/opengraph-image.alt.txt`. The picture is a screens
 ```sh
 npx playwright screenshot --viewport-size=1200,630 --color-scheme=light \
   design/social-preview.html app/opengraph-image.png
+```
+
+### Screenshots in this README
+
+The pictures at the top are the first screen of the published site, `docs/screenshot-light.png` and
+`docs/screenshot-dark.png`. GitHub shows the one that fits the reader's theme. After a visible change
+to the first screen is published, take them again:
+
+```sh
+for theme in light dark; do
+  npx playwright screenshot --viewport-size=1440,980 --color-scheme=$theme --wait-for-timeout=3000 \
+    https://toni77777.github.io/swiftui-libraries/ docs/screenshot-$theme.png
+done
 ```
 
 ## Suggesting a library
