@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T10:12:58.122Z",
+  "updatedAt": "2026-12-27T10:26:45.144Z",
   "categories": [
     {
       "name": "Alert",
@@ -83,7 +83,7 @@
           "url": "https://github.com/amosgyamfi/swiftui-animation-library",
           "description": "SwiftUI Animation Library. Useful SwiftUI animations including Loading/progress, Looping, On-off, Enter, Exit, Fade, Spin and Background animations that you can directly implement in your next iOS application or project. The library also contains huge examples of spring animations such as Inertial Bounce, Shake, Twirl, Jelly, Jiggle, Rubber Band…",
           "github": {
-            "stars": 5714,
+            "stars": 5715,
             "lastCommitAt": "2026-08-14T21:11:39Z",
             "license": "Unlicense"
           },
@@ -186,7 +186,7 @@
           "url": "https://github.com/emergetools/Pow",
           "description": "Delightful SwiftUI transitions and effects",
           "github": {
-            "stars": 4450,
+            "stars": 4451,
             "lastCommitAt": "2026-02-20T15:10:51Z",
             "license": "MIT"
           },
@@ -976,7 +976,7 @@
           "description": "Real-time charts for telemetry and prices with scrubbing, zoom and VoiceOver.",
           "github": {
             "stars": 33,
-            "lastCommitAt": "2026-12-26T06:08:56Z",
+            "lastCommitAt": "2026-12-26T16:34:16Z",
             "license": "MIT"
           },
           "platforms": [
@@ -1001,7 +1001,7 @@
               "minVersion": "1"
             }
           ],
-          "preview": "https://raw.githubusercontent.com/ParthJadhav/liveline-swift/HEAD/Media/readme/charts/line-basic-dark.png"
+          "preview": "https://raw.githubusercontent.com/ParthJadhav/liveline-swift/HEAD/Media/readme/liveline.png"
         },
         {
           "name": "DSFSparkline",
@@ -1239,7 +1239,7 @@
           "url": "https://github.com/simibac/ConfettiSwiftUI",
           "description": "SwiftUI Package for Configurable Confetti Animation",
           "github": {
-            "stars": 2475,
+            "stars": 2476,
             "lastCommitAt": "2026-01-05T21:41:19Z",
             "license": "MIT"
           },
@@ -2317,7 +2317,7 @@
           "url": "https://github.com/gonzalezreal/MarkdownUI",
           "description": "Render Markdown text in SwiftUI",
           "github": {
-            "stars": 3947,
+            "stars": 3948,
             "lastCommitAt": "2025-12-28T07:33:47Z",
             "license": "MIT"
           },
