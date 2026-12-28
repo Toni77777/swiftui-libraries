@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T10:26:45.144Z",
+  "updatedAt": "2026-12-28T11:44:21.898Z",
   "categories": [
     {
       "name": "Alert",
@@ -83,7 +83,7 @@
           "url": "https://github.com/amosgyamfi/swiftui-animation-library",
           "description": "SwiftUI Animation Library. Useful SwiftUI animations including Loading/progress, Looping, On-off, Enter, Exit, Fade, Spin and Background animations that you can directly implement in your next iOS application or project. The library also contains huge examples of spring animations such as Inertial Bounce, Shake, Twirl, Jelly, Jiggle, Rubber Band…",
           "github": {
-            "stars": 5715,
+            "stars": 5717,
             "lastCommitAt": "2026-08-14T21:11:39Z",
             "license": "Unlicense"
           },
@@ -186,7 +186,7 @@
           "url": "https://github.com/emergetools/Pow",
           "description": "Delightful SwiftUI transitions and effects",
           "github": {
-            "stars": 4451,
+            "stars": 4452,
             "lastCommitAt": "2026-02-20T15:10:51Z",
             "license": "MIT"
           },
@@ -215,7 +215,7 @@
           "url": "https://github.com/signerlabs/ShipSwift",
           "description": "SwiftUI animations, Metal shader backgrounds, charts and UI components from shipped apps. iOS 18+.",
           "github": {
-            "stars": 3317,
+            "stars": 3320,
             "lastCommitAt": "2026-12-24T00:23:18Z",
             "license": "MIT"
           },
@@ -976,7 +976,7 @@
           "description": "Real-time charts for telemetry and prices with scrubbing, zoom and VoiceOver.",
           "github": {
             "stars": 33,
-            "lastCommitAt": "2026-12-26T16:34:16Z",
+            "lastCommitAt": "2026-12-28T02:38:05Z",
             "license": "MIT"
           },
           "platforms": [
@@ -1033,7 +1033,7 @@
           "url": "https://github.com/AppPear/ChartView",
           "description": "ChartView made in SwiftUI",
           "github": {
-            "stars": 5649,
+            "stars": 5648,
             "lastCommitAt": "2026-03-02T08:41:32Z",
             "license": "MIT"
           },
@@ -1403,7 +1403,7 @@
           "url": "https://github.com/SwiftUIX/SwiftUIX",
           "description": "An extension to the standard SwiftUI library.",
           "github": {
-            "stars": 8214,
+            "stars": 8215,
             "lastCommitAt": "2026-08-20T13:13:16Z",
             "license": "MIT"
           },
@@ -2220,7 +2220,7 @@
           "url": "https://github.com/haplollc/ThinkingOrbs",
           "description": "Dotted, honestly-3D loading indicators for AI and agent interfaces. Nine hand-tuned designs in two tuned sizes.",
           "github": {
-            "stars": 449,
+            "stars": 451,
             "lastCommitAt": "2026-11-06T00:49:56Z",
             "license": "MIT"
           },
@@ -2317,7 +2317,7 @@
           "url": "https://github.com/gonzalezreal/MarkdownUI",
           "description": "Render Markdown text in SwiftUI",
           "github": {
-            "stars": 3948,
+            "stars": 3949,
             "lastCommitAt": "2025-12-28T07:33:47Z",
             "license": "MIT"
           },
@@ -2441,7 +2441,7 @@
           "description": "A native Swift + Metal vector-tile map engine for SwiftUI with a 3D globe, starfield and labels",
           "github": {
             "stars": 304,
-            "lastCommitAt": "2026-12-26T06:44:21Z",
+            "lastCommitAt": "2026-12-28T10:34:36Z",
             "license": "MIT"
           },
           "platforms": [
@@ -4087,7 +4087,7 @@
           "url": "https://github.com/joekndy/MarqueeText",
           "description": "Marquee or \"scrolling text\" effect in SwiftUI",
           "github": {
-            "stars": 361,
+            "stars": 360,
             "lastCommitAt": "2025-10-10T08:13:25Z",
             "license": null
           },
@@ -4139,7 +4139,7 @@
           "url": "https://github.com/exyte/PopupView",
           "description": "Toasts and popups library written with SwiftUI",
           "github": {
-            "stars": 4066,
+            "stars": 4065,
             "lastCommitAt": "2026-12-12T06:43:46Z",
             "license": "MIT"
           },
@@ -4218,7 +4218,7 @@
           "url": "https://github.com/sanzaru/SimpleToast",
           "description": "SimpleToast is a simple, lightweight and easy to use library to show toasts / pop-ups inside your iOS application in SwiftUI",
           "github": {
-            "stars": 490,
+            "stars": 489,
             "lastCommitAt": "2026-02-14T17:26:06Z",
             "license": "Apache-2.0"
           },
