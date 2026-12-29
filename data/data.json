@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T11:44:21.898Z",
+  "updatedAt": "2026-12-29T11:13:29.620Z",
   "categories": [
     {
       "name": "Alert",
@@ -10,7 +10,7 @@
           "url": "https://github.com/elai950/AlertToast",
           "description": "Create Apple-like alerts & toasts using SwiftUI",
           "github": {
-            "stars": 2444,
+            "stars": 2443,
             "lastCommitAt": "2024-11-12T11:46:40Z",
             "license": "MIT"
           },
@@ -83,7 +83,7 @@
           "url": "https://github.com/amosgyamfi/swiftui-animation-library",
           "description": "SwiftUI Animation Library. Useful SwiftUI animations including Loading/progress, Looping, On-off, Enter, Exit, Fade, Spin and Background animations that you can directly implement in your next iOS application or project. The library also contains huge examples of spring animations such as Inertial Bounce, Shake, Twirl, Jelly, Jiggle, Rubber Band…",
           "github": {
-            "stars": 5717,
+            "stars": 5718,
             "lastCommitAt": "2026-08-14T21:11:39Z",
             "license": "Unlicense"
           },
@@ -186,7 +186,7 @@
           "url": "https://github.com/emergetools/Pow",
           "description": "Delightful SwiftUI transitions and effects",
           "github": {
-            "stars": 4452,
+            "stars": 4454,
             "lastCommitAt": "2026-02-20T15:10:51Z",
             "license": "MIT"
           },
@@ -653,7 +653,7 @@
           "url": "https://github.com/Mijick/Camera",
           "description": "Camera made simple. Fully customizable camera library that significantly reduces implementation time and effort. Written with and for SwiftUI.",
           "github": {
-            "stars": 662,
+            "stars": 661,
             "lastCommitAt": "2025-09-30T15:17:18Z",
             "license": "Apache-2.0"
           },
@@ -976,7 +976,7 @@
           "description": "Real-time charts for telemetry and prices with scrubbing, zoom and VoiceOver.",
           "github": {
             "stars": 33,
-            "lastCommitAt": "2026-12-28T02:38:05Z",
+            "lastCommitAt": "2026-12-28T19:32:04Z",
             "license": "MIT"
           },
           "platforms": [
@@ -1033,7 +1033,7 @@
           "url": "https://github.com/AppPear/ChartView",
           "description": "ChartView made in SwiftUI",
           "github": {
-            "stars": 5648,
+            "stars": 5647,
             "lastCommitAt": "2026-03-02T08:41:32Z",
             "license": "MIT"
           },
@@ -1064,7 +1064,7 @@
           "url": "https://github.com/JWAutumn/ACarousel",
           "description": "A carousel view for SwiftUI",
           "github": {
-            "stars": 537,
+            "stars": 539,
             "lastCommitAt": "2021-10-12T01:52:02Z",
             "license": "MIT"
           },
@@ -1239,7 +1239,7 @@
           "url": "https://github.com/simibac/ConfettiSwiftUI",
           "description": "SwiftUI Package for Configurable Confetti Animation",
           "github": {
-            "stars": 2476,
+            "stars": 2477,
             "lastCommitAt": "2026-01-05T21:41:19Z",
             "license": "MIT"
           },
@@ -1403,7 +1403,7 @@
           "url": "https://github.com/SwiftUIX/SwiftUIX",
           "description": "An extension to the standard SwiftUI library.",
           "github": {
-            "stars": 8215,
+            "stars": 8218,
             "lastCommitAt": "2026-08-20T13:13:16Z",
             "license": "MIT"
           },
@@ -1651,7 +1651,7 @@
           "url": "https://github.com/paololeonardi/WaterfallGrid",
           "description": "A waterfall grid layout view for SwiftUI.",
           "github": {
-            "stars": 2660,
+            "stars": 2661,
             "lastCommitAt": "2024-07-25T22:20:42Z",
             "license": "MIT"
           },
@@ -2157,7 +2157,7 @@
           "url": "https://github.com/ninjaprox/LoaderUI",
           "description": "NVActivityIndicatorView implemented in SwiftUI",
           "github": {
-            "stars": 245,
+            "stars": 246,
             "lastCommitAt": "2026-06-28T07:36:09Z",
             "license": "MIT"
           },
@@ -2317,7 +2317,7 @@
           "url": "https://github.com/gonzalezreal/MarkdownUI",
           "description": "Render Markdown text in SwiftUI",
           "github": {
-            "stars": 3949,
+            "stars": 3950,
             "lastCommitAt": "2025-12-28T07:33:47Z",
             "license": "MIT"
           },
@@ -2440,8 +2440,8 @@
           "url": "https://github.com/artembobkin/ImmersiveMap",
           "description": "A native Swift + Metal vector-tile map engine for SwiftUI with a 3D globe, starfield and labels",
           "github": {
-            "stars": 304,
-            "lastCommitAt": "2026-12-28T10:34:36Z",
+            "stars": 308,
+            "lastCommitAt": "2026-12-29T10:49:15Z",
             "license": "MIT"
           },
           "platforms": [
@@ -3666,7 +3666,7 @@
           "url": "https://github.com/haplollc/Scrubbers",
           "description": "Twelve sliders you'll want to touch: Liquid Glass, jelly, elastic, fluid, squiggle, thermostat, swing, mood and more.",
           "github": {
-            "stars": 33,
+            "stars": 34,
             "lastCommitAt": "2026-11-06T00:49:18Z",
             "license": "MIT"
           },
@@ -4410,7 +4410,7 @@
           "description": "A SwiftUI view that loops a video behind your content without a gap",
           "github": {
             "stars": 6,
-            "lastCommitAt": "2026-12-17T12:17:14Z",
+            "lastCommitAt": "2026-12-29T09:41:32Z",
             "license": "MIT"
           },
           "platforms": [
@@ -4419,7 +4419,7 @@
               "minVersion": "13"
             }
           ],
-          "preview": "https://raw.githubusercontent.com/ivan-magda/swiftui-background-video/HEAD/demo/demo-basic.gif"
+          "preview": "https://raw.githubusercontent.com/ivan-magda/swiftui-background-video/HEAD/.github/demo/poster.png"
         }
       ]
     },
@@ -4488,7 +4488,7 @@
           "url": "https://github.com/TokamakUI/Tokamak",
           "description": "SwiftUI-compatible framework for building browser apps with WebAssembly and native apps for other platforms.",
           "github": {
-            "stars": 2828,
+            "stars": 2829,
             "lastCommitAt": "2023-02-04T22:31:26Z",
             "license": "Apache-2.0"
           },
