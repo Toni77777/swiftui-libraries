@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T10:53:14.374Z",
+  "updatedAt": "2026-12-31T11:10:22.819Z",
   "categories": [
     {
       "name": "Alert",
@@ -83,7 +83,7 @@
           "url": "https://github.com/amosgyamfi/swiftui-animation-library",
           "description": "SwiftUI Animation Library. Useful SwiftUI animations including Loading/progress, Looping, On-off, Enter, Exit, Fade, Spin and Background animations that you can directly implement in your next iOS application or project. The library also contains huge examples of spring animations such as Inertial Bounce, Shake, Twirl, Jelly, Jiggle, Rubber Band…",
           "github": {
-            "stars": 5717,
+            "stars": 5718,
             "lastCommitAt": "2026-08-14T21:11:39Z",
             "license": "Unlicense"
           },
@@ -215,7 +215,7 @@
           "url": "https://github.com/signerlabs/ShipSwift",
           "description": "SwiftUI animations, Metal shader backgrounds, charts and UI components from shipped apps. iOS 18+.",
           "github": {
-            "stars": 3321,
+            "stars": 3322,
             "lastCommitAt": "2026-12-24T00:23:18Z",
             "license": "MIT"
           },
@@ -598,7 +598,7 @@
           "url": "https://github.com/rorodriguez116/Camera-SwiftUI",
           "description": "A lightweight camera library for quick integration with SwiftUI - iOS/iPadOS only",
           "github": {
-            "stars": 266,
+            "stars": 265,
             "lastCommitAt": "2023-09-23T16:09:35Z",
             "license": null
           },
@@ -1755,7 +1755,7 @@
           "url": "https://github.com/exyte/Grid",
           "description": "The most powerful Grid container missed in SwiftUI",
           "github": {
-            "stars": 2130,
+            "stars": 2131,
             "lastCommitAt": "2026-11-06T09:50:48Z",
             "license": "MIT"
           },
@@ -2220,7 +2220,7 @@
           "url": "https://github.com/haplollc/ThinkingOrbs",
           "description": "Dotted, honestly-3D loading indicators for AI and agent interfaces. Nine hand-tuned designs in two tuned sizes.",
           "github": {
-            "stars": 451,
+            "stars": 453,
             "lastCommitAt": "2026-11-06T00:49:56Z",
             "license": "MIT"
           },
@@ -2441,7 +2441,7 @@
           "description": "A native Swift + Metal vector-tile map engine for SwiftUI with a 3D globe, starfield and labels",
           "github": {
             "stars": 308,
-            "lastCommitAt": "2026-12-30T09:28:16Z",
+            "lastCommitAt": "2026-12-30T22:00:58Z",
             "license": "MIT"
           },
           "platforms": [
@@ -2554,7 +2554,7 @@
           "url": "https://github.com/johnpatrickmorgan/FlowStacks",
           "description": "FlowStacks allows you to hoist SwiftUI navigation and presentation state into a Coordinator",
           "github": {
-            "stars": 969,
+            "stars": 968,
             "lastCommitAt": "2025-10-10T23:18:06Z",
             "license": "MIT"
           },
@@ -3629,7 +3629,7 @@
           "url": "https://github.com/kieranb662/Sliders-SwiftUI",
           "description": "Collection of unique fully customizable SwiftUI sliders, joysticks, trackpads and more",
           "github": {
-            "stars": 746,
+            "stars": 747,
             "lastCommitAt": "2026-03-13T22:16:15Z",
             "license": "MIT"
           },
@@ -4328,7 +4328,7 @@
           "url": "https://github.com/nalexn/ViewInspector",
           "description": "Runtime introspection and unit testing of SwiftUI views",
           "github": {
-            "stars": 2645,
+            "stars": 2646,
             "lastCommitAt": "2026-10-15T14:19:31Z",
             "license": "MIT"
           },
