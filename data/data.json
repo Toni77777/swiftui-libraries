@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T11:10:22.819Z",
+  "updatedAt": "2027-01-01T11:17:31.163Z",
   "categories": [
     {
       "name": "Alert",
@@ -83,7 +83,7 @@
           "url": "https://github.com/amosgyamfi/swiftui-animation-library",
           "description": "SwiftUI Animation Library. Useful SwiftUI animations including Loading/progress, Looping, On-off, Enter, Exit, Fade, Spin and Background animations that you can directly implement in your next iOS application or project. The library also contains huge examples of spring animations such as Inertial Bounce, Shake, Twirl, Jelly, Jiggle, Rubber Band…",
           "github": {
-            "stars": 5718,
+            "stars": 5716,
             "lastCommitAt": "2026-08-14T21:11:39Z",
             "license": "Unlicense"
           },
@@ -976,7 +976,7 @@
           "description": "Real-time charts for telemetry and prices with scrubbing, zoom and VoiceOver.",
           "github": {
             "stars": 33,
-            "lastCommitAt": "2026-12-29T20:10:39Z",
+            "lastCommitAt": "2027-01-01T05:32:28Z",
             "license": "MIT"
           },
           "platforms": [
@@ -1239,7 +1239,7 @@
           "url": "https://github.com/simibac/ConfettiSwiftUI",
           "description": "SwiftUI Package for Configurable Confetti Animation",
           "github": {
-            "stars": 2477,
+            "stars": 2476,
             "lastCommitAt": "2026-01-05T21:41:19Z",
             "license": "MIT"
           },
@@ -1403,7 +1403,7 @@
           "url": "https://github.com/SwiftUIX/SwiftUIX",
           "description": "An extension to the standard SwiftUI library.",
           "github": {
-            "stars": 8218,
+            "stars": 8219,
             "lastCommitAt": "2026-08-20T13:13:16Z",
             "license": "MIT"
           },
@@ -2157,7 +2157,7 @@
           "url": "https://github.com/ninjaprox/LoaderUI",
           "description": "NVActivityIndicatorView implemented in SwiftUI",
           "github": {
-            "stars": 246,
+            "stars": 245,
             "lastCommitAt": "2026-06-28T07:36:09Z",
             "license": "MIT"
           },
@@ -2317,7 +2317,7 @@
           "url": "https://github.com/gonzalezreal/MarkdownUI",
           "description": "Render Markdown text in SwiftUI",
           "github": {
-            "stars": 3950,
+            "stars": 3949,
             "lastCommitAt": "2025-12-28T07:33:47Z",
             "license": "MIT"
           },
@@ -2441,7 +2441,7 @@
           "description": "A native Swift + Metal vector-tile map engine for SwiftUI with a 3D globe, starfield and labels",
           "github": {
             "stars": 308,
-            "lastCommitAt": "2026-12-30T22:00:58Z",
+            "lastCommitAt": "2027-01-01T11:09:33Z",
             "license": "MIT"
           },
           "platforms": [
@@ -2815,7 +2815,7 @@
           "url": "https://github.com/fredyshox/PageView",
           "description": "SwiftUI view enabling navigation between pages of content, imitating the behaviour of UIPageViewController for iOS and watchOS",
           "github": {
-            "stars": 653,
+            "stars": 652,
             "lastCommitAt": "2023-03-11T22:53:50Z",
             "license": "MIT"
           },
@@ -4509,7 +4509,7 @@
           "url": "https://github.com/carson-katri/SwiftWebUI",
           "description": "SwiftUI with support for WebAssembly",
           "github": {
-            "stars": 424,
+            "stars": 423,
             "lastCommitAt": "2020-06-13T23:51:41Z",
             "license": "Apache-2.0"
           },
