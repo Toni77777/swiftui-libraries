@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T11:17:31.163Z",
+  "updatedAt": "2027-01-02T10:31:28.597Z",
   "categories": [
     {
       "name": "Alert",
@@ -83,7 +83,7 @@
           "url": "https://github.com/amosgyamfi/swiftui-animation-library",
           "description": "SwiftUI Animation Library. Useful SwiftUI animations including Loading/progress, Looping, On-off, Enter, Exit, Fade, Spin and Background animations that you can directly implement in your next iOS application or project. The library also contains huge examples of spring animations such as Inertial Bounce, Shake, Twirl, Jelly, Jiggle, Rubber Band…",
           "github": {
-            "stars": 5716,
+            "stars": 5717,
             "lastCommitAt": "2026-08-14T21:11:39Z",
             "license": "Unlicense"
           },
@@ -186,7 +186,7 @@
           "url": "https://github.com/emergetools/Pow",
           "description": "Delightful SwiftUI transitions and effects",
           "github": {
-            "stars": 4454,
+            "stars": 4455,
             "lastCommitAt": "2026-02-20T15:10:51Z",
             "license": "MIT"
           },
@@ -1514,7 +1514,7 @@
           "description": "In-app feature request and feedback board where users submit and vote on features",
           "github": {
             "stars": 200,
-            "lastCommitAt": "2026-10-06T19:29:34Z",
+            "lastCommitAt": "2027-01-02T08:14:33Z",
             "license": "MIT"
           },
           "platforms": [
@@ -1651,7 +1651,7 @@
           "url": "https://github.com/paololeonardi/WaterfallGrid",
           "description": "A waterfall grid layout view for SwiftUI.",
           "github": {
-            "stars": 2661,
+            "stars": 2660,
             "lastCommitAt": "2024-07-25T22:20:42Z",
             "license": "MIT"
           },
@@ -2441,7 +2441,7 @@
           "description": "A native Swift + Metal vector-tile map engine for SwiftUI with a 3D globe, starfield and labels",
           "github": {
             "stars": 308,
-            "lastCommitAt": "2027-01-01T11:09:33Z",
+            "lastCommitAt": "2027-01-01T18:01:09Z",
             "license": "MIT"
           },
           "platforms": [
@@ -2485,7 +2485,7 @@
           "description": "A SwiftUI chat UI component with stable prepending for loading older messages without scroll jumps.",
           "github": {
             "stars": 92,
-            "lastCommitAt": "2026-06-24T10:12:01Z",
+            "lastCommitAt": "2027-01-01T13:23:58Z",
             "license": "Apache-2.0"
           },
           "platforms": [
@@ -3629,7 +3629,7 @@
           "url": "https://github.com/kieranb662/Sliders-SwiftUI",
           "description": "Collection of unique fully customizable SwiftUI sliders, joysticks, trackpads and more",
           "github": {
-            "stars": 747,
+            "stars": 748,
             "lastCommitAt": "2026-03-13T22:16:15Z",
             "license": "MIT"
           },
@@ -4384,7 +4384,7 @@
           "url": "https://github.com/SvenTiigi/YouTubePlayerKit",
           "description": "A Swift Package to easily play YouTube videos",
           "github": {
-            "stars": 986,
+            "stars": 987,
             "lastCommitAt": "2025-11-30T10:58:42Z",
             "license": "MIT"
           },
